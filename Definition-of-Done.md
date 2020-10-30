@@ -1,5 +1,7 @@
 # Definition of Done
 
+## d20 Framework
+
 * all code committed to VCS
 * all tests green
 * number of tests: 400, ignored: 7
@@ -17,3 +19,26 @@
 * maven install
 * send Know-How links to OnlineKnowHowList project
 * move ideas to backlog (E:\projects\DnDFramework\Projektmanagement\d20Framework_Backlog.docx)
+
+## d20 Character Sheet app
+* check release notes in strings.xml
+* all code changes committed
+* all unit and instrumentation tests are green
+* number of tests: 239 / 123
+* JUnit test coverage com.android.ash.charactersheet
+  * Class: 23% | Method: 9% | Line: 10%
+* number of @SuppressWarnings: 11 (ignoring ToDo.txt)
+* inspect code (scope: No SQL)
+  * Android: 13 warnings
+  * Java 16 warnings 4 weak warnings
+  * Kotlin 2 warning
+  * Spelling 707 typos
+  * XML 6 warnings
+* squashed to one commit
+* merged into master branch!!!
+  * AFTER MERGE: deleted feature branch
+* released version from master branch (remove *SNAPSHOT from version name in build.gradle(app))
+* pushed to GitHub
+* turned requirements into features of version (E:\projects\DnDFramework\Projektmanagement\d20cs_Versions.docx)
+* send Know*How links to OnlineKnowHowList project
+* move ideas to backlog (E:\projects\DnDFramework\Projektmanagement\ToDos_CharacterSheet_Backlog.docx)
