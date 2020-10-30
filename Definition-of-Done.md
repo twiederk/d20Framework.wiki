@@ -1,6 +1,6 @@
 # Definition of Done
 
-## d20 Framework
+## d20 framework
 
 * all code committed to VCS
 * all tests green
@@ -20,7 +20,7 @@
 * send Know-How links to OnlineKnowHowList project
 * move ideas to backlog (E:\projects\DnDFramework\Projektmanagement\d20Framework_Backlog.docx)
 
-## d20 Character Sheet app
+## d20 character cheet app
 * check release notes in strings.xml
 * all code changes committed
 * all unit and instrumentation tests are green
