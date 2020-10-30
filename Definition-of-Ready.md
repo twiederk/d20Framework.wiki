@@ -7,7 +7,7 @@
 * commit
 * push to GitHub
 
-## d20 character cheet app
+## d20 character sheet app
 * create branch for next release
 * version
   * update versionName with *SNAPSHOT in build.gradle(app)
