@@ -1,0 +1,19 @@
+# Content
+
+.Books
+
+|===
+|Book|supported|races|classes|number of spells
+
+|Core Rulebook         
+|yes       
+|Dwarf, Elf, Gnome, Half-Elf, Half-Orc, Halfling, Human
+|Barbarian, Bard, Cleric, Druid, Fighter, Monk, Paladin, Ranger, Rogue, Sorcerer, Wizard, Arcane Archer, Arcane Trickster, Assassin, Dragon Disciple, Duelist, Eldritch Knight, Loremaster, Mystic Theurge, Pathfinder Chronicler, Shadowdancer
+|623
+         
+|Advanced Player Guide
+|yes 
+|3
+|?
+|?
+|===
