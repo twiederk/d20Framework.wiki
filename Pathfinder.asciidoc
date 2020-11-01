@@ -14,7 +14,7 @@
 |yes 
 |Eidolon - Quadruped, Eidolon - Biped, Eidolon - Serpentine
 |Alchemist, Cavalier, Inquisitor, Oracle, Summoner, Witch, Battle Herald, Holy Vindicator, Horizon Walker, Master Chymist, Master Spy, Nature Warden, Rage Prophet, Stalwart Defender, Eidolon - Quadruped, Eidolon - Biped, Eidolon - Serpentine
-|?
+|266
 |===
 
 
