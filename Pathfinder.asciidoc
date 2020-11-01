@@ -13,7 +13,7 @@
          
 |Advanced Player Guide
 |yes 
-|3
+|Eidolon - Quadruped, Eidolon - Biped, Eidolon - Serpentine
 |?
 |?
 |===
