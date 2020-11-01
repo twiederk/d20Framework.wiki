@@ -1,7 +1,6 @@
 # Content
 
 .Books
-
 |===
 |Book|supported|races|classes|number of spells
 
@@ -16,4 +15,29 @@
 |Eidolon - Quadruped, Eidolon - Biped, Eidolon - Serpentine
 |Alchemist, Cavalier, Inquisitor, Oracle, Summoner, Witch, Battle Herald, Holy Vindicator, Horizon Walker, Master Chymist, Master Spy, Nature Warden, Rage Prophet, Stalwart Defender, Eidolon - Quadruped, Eidolon - Biped, Eidolon - Serpentine
 |?
+|===
+
+
+
+is processed.
+ 
+[cols="1,2a"]
+|===
+| Col 1 | Col 2
+ 
+| Cell 1.1
+| Cell 1.2
+ 
+| Cell 2.1
+| Cell 2.2
+ 
+[cols="2,1"]
+!===
+! Col1 ! Col2
+ 
+! C11
+! C12
+ 
+!===
+ 
 |===
