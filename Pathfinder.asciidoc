@@ -1,43 +1,83 @@
 # Content
 
+[%header,cols="1,1,1a,1a,1"]
 .Books
 |===
-|Book|supported|races|classes|number of spells
+|Book
+|supported
+|races
+|classes
+|number of spells
 
 |Core Rulebook         
 |yes       
-|Dwarf, Elf, Gnome, Half-Elf, Half-Orc, Halfling, Human
-|Barbarian, Bard, Cleric, Druid, Fighter, Monk, Paladin, Ranger, Rogue, Sorcerer, Wizard, Arcane Archer, Arcane Trickster, Assassin, Dragon Disciple, Duelist, Eldritch Knight, Loremaster, Mystic Theurge, Pathfinder Chronicler, Shadowdancer
+|
+[cols="1"]
+!===
+!Dwarf
+!Elf
+!Gnome
+!Half-Elf
+!Half-Orc
+!Halfling
+!Human
+!===
+|
+[cols="1"]
+!===
+!Barbarian
+!Bard
+!Cleric
+!Druid
+!Fighter
+!Monk
+!Paladin
+!Ranger
+!Rogue
+!Sorcerer
+!Wizard
+!Arcane Archer
+!Arcane Trickster
+!Assassin
+!Dragon Disciple
+!Duelist
+!Eldritch Knight
+!Loremaster
+!Mystic Theurge
+!Pathfinder Chronicler
+!Shadowdancer
+!===
 |623
          
 |Advanced Player Guide
 |yes 
-|Eidolon - Quadruped, Eidolon - Biped, Eidolon - Serpentine
-|Alchemist, Cavalier, Inquisitor, Oracle, Summoner, Witch, Battle Herald, Holy Vindicator, Horizon Walker, Master Chymist, Master Spy, Nature Warden, Rage Prophet, Stalwart Defender, Eidolon - Quadruped, Eidolon - Biped, Eidolon - Serpentine
+|
+[cols="1"]
+!===
+!Eidolon - Quadruped
+!Eidolon - Biped
+!Eidolon - Serpentine
+!===
+|
+[cols="1"]
+!===
+!Alchemist
+!Cavalier
+!Inquisitor
+!Oracle
+!Summoner
+!Witch
+!Battle Herald
+!Holy Vindicator
+!Horizon Walker
+!Master Chymist
+!Master Spy
+!Nature Warden
+!Rage Prophet
+!Stalwart Defender
+!Eidolon - Quadruped
+!Eidolon - Biped
+!Eidolon - Serpentine
+!===
 |266
-|===
-
-
-
-is processed.
- 
-[cols="1,2a"]
-|===
-| Col 1 | Col 2
- 
-| Cell 1.1
-| Cell 1.2
- 
-| Cell 2.1
-| Cell 2.2
- 
-[cols="2,1"]
-!===
-! Col1 ! Col2
- 
-! C11
-! C12
- 
-!===
- 
 |===
