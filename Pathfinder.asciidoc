@@ -12,6 +12,9 @@
 |Core Rulebook         
 |yes       
 |
+[%collapsible]
+.7 races (click for details)
+====
 [cols="1"]
 !===
 !Dwarf
@@ -22,7 +25,11 @@
 !Halfling
 !Human
 !===
+====
 |
+[%collapsible]
+.21 classes (click for details)
+====
 [cols="1"]
 !===
 !Barbarian
@@ -47,18 +54,26 @@
 !Pathfinder Chronicler
 !Shadowdancer
 !===
+====
 |623
          
 |Advanced Player Guide
 |yes 
 |
+[%collapsible]
+.3 races (click for details)
+====
 [cols="1"]
 !===
 !Eidolon - Quadruped
 !Eidolon - Biped
 !Eidolon - Serpentine
 !===
+====
 |
+[%collapsible]
+.17 classes (click for details)
+====
 [cols="1"]
 !===
 !Alchemist
@@ -79,5 +94,6 @@
 !Eidolon - Biped
 !Eidolon - Serpentine
 !===
+====
 |266
 |===
