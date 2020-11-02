@@ -36,6 +36,40 @@
 !Deep Halfling
 !===
 ====
-|classes
-|spells
+|
+[%collapsible]
+.18 races (click for details)
+====
+[cols="1"]
+!===
+!Barbarian
+!Bard
+!Cleric
+!Druid
+!Fighter
+!Monk
+!Paladin
+!Ranger
+!Rogue
+!Sorcerer
+!Wizard
+!Arcane Archer
+!Arcane Trickster
+!Archmage
+!Assassin
+!Blackguard
+!Dragon Disciple
+!Duelist
+!Dwarven Defender
+!Eldritch Knight
+!Hierophant
+!Horizon Walker
+!Loremaster
+!Mystic Theurge
+!Red Wizard
+!Shadowdancer
+!Thaumaturgist
+!===
+====
+|606
 |===
