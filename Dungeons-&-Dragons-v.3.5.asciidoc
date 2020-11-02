@@ -1,0 +1,41 @@
+[%header,cols="1,1,1a,1a,1"]
+.Books
+|===
+|Book
+|supported
+|races
+|classes
+|number of spells
+
+|Player Handbook
+|yes
+|
+[%collapsible]
+.18 races (click for details)
+====
+[cols="1"]
+!===
+!Human
+!Hill Dwarf
+!High Elf
+!Rock Gnome
+!Half-Elf
+!Half-Orc
+!Lightfeet
+!Deep Dwarf
+!Mountain Dwarf
+!Duergar
+!Aquatic Elf
+!Drow
+!Gray Elf
+!Wild Elf
+!Wood Elf
+!Svirfneblin
+!Forest Gnome
+!Tallfellows
+!Deep Halfling
+!===
+====
+|classes
+|spells
+|===
