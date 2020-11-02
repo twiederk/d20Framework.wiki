@@ -1,0 +1,33 @@
+# Books
+
+[%header,cols="1,1,1a,1a,1"]
+.Books
+|===
+|Book
+|supported
+|races
+|classes
+|number of spells
+
+|Player Handbook
+|no
+|
+[%collapsible]
+.9 races (click for details)
+====
+[cols="1"]
+!===
+!Tiefling
+!Dragonborn
+!Dwarf
+!Elf
+!Gnome
+!Half-Elf
+!Half-Orc
+!Halfling
+!Human
+====
+
+|classes
+|number of spells
+|===
