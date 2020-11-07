@@ -273,5 +273,19 @@
 ====
 |47
 
+|Ultimate Wilderness
+|no       
+|none
+|
+[%collapsible]
+.1 classes (click for details)
+====
+[cols="1"]
+!===
+!Shifter
+!===
+====
+|57
+
 
 |===
