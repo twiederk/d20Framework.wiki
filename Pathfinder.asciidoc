@@ -96,4 +96,19 @@
 !===
 ====
 |266
+
+|Ultimate Magic         
+|no       
+|none
+|
+[%collapsible]
+.1 class (click for details)
+====
+[cols="1"]
+!===
+!Magnus
+!===
+====
+|231
+
 |===
