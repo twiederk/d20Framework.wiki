@@ -180,4 +180,27 @@
 ====
 |Mythic: 270 Standard: 9
 
+|Advanced Class Guide
+|no       
+|none
+|
+[%collapsible]
+.10 classes (click for details)
+====
+[cols="1"]
+!===
+!Arcanist
+!Bloodrager
+!Brawler
+!Hunter
+!Investigator
+!Shaman
+!Skald
+!Slayer
+!Swashbuckler
+!Warpriest
+!===
+====
+|134
+
 |===
