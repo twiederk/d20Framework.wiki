@@ -220,4 +220,10 @@
 ====
 |none
 
+|Ultimate Equipment
+|no       
+|none
+|none
+|none
+
 |===
