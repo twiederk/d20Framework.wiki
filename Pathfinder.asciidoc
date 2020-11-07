@@ -226,4 +226,23 @@
 |none
 |none
 
+|Occult Adventures
+|no       
+|none
+|
+[%collapsible]
+.6 classes (click for details)
+====
+[cols="1"]
+!===
+!Kineticist
+!Medium
+!Mesmerist
+!Occultist
+!Psychic
+!Spiritualist
+!===
+====
+|143
+
 |===
