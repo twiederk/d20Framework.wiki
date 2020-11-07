@@ -112,7 +112,7 @@
 |231
 
 |Advanced Race Guide         
-|yes       
+|no
 |
 [%collapsible]
 .37 races (click for details)
@@ -160,5 +160,24 @@
 ====
 |none
 |92
+
+|Mythic Adventures         
+|no       
+|none
+|
+[%collapsible]
+.6 classes (click for details)
+====
+[cols="1"]
+!===
+!Archmage
+!Champion
+!Guardian
+!Hierophant
+!Marshal
+!Trickster
+!===
+====
+|Mythic: 270 Standard: 9
 
 |===
