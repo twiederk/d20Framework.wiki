@@ -245,4 +245,18 @@
 ====
 |143
 
+|Ultimate Intrigue
+|no       
+|none
+|
+[%collapsible]
+.11 classes (click for details)
+====
+[cols="1"]
+!===
+!Vigilante
+!===
+====
+|101
+
 |===
