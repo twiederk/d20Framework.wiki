@@ -203,4 +203,21 @@
 ====
 |134
 
+|Pathfinder Unchained
+|no       
+|none
+|
+[%collapsible]
+.4 classes (click for details)
+====
+[cols="1"]
+!===
+!Barbarian (Unchained)
+!Monk (Unchained)
+!Rogue (Unchained)
+!Summoner (Unchained)
+!===
+====
+|none
+
 |===
