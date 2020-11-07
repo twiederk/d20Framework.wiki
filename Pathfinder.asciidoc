@@ -259,4 +259,19 @@
 ====
 |101
 
+|Adventurer's Guide
+|no       
+|none
+|
+[%collapsible]
+.25 classes (click for details)
+====
+[cols="1"]
+!===
+!Prestige Classes
+!===
+====
+|47
+
+
 |===
