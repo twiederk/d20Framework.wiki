@@ -9,54 +9,29 @@
 |classes
 |number of spells
 
-|Core Rulebook         
-|yes       
+|Advanced Class Guide
+|no       
+|none
 |
 [%collapsible]
-.7 races (click for details)
+.10 classes (click for details)
 ====
 [cols="1"]
 !===
-!Dwarf
-!Elf
-!Gnome
-!Half-Elf
-!Half-Orc
-!Halfling
-!Human
+!Arcanist
+!Bloodrager
+!Brawler
+!Hunter
+!Investigator
+!Shaman
+!Skald
+!Slayer
+!Swashbuckler
+!Warpriest
 !===
 ====
-|
-[%collapsible]
-.21 classes (click for details)
-====
-[cols="1"]
-!===
-!Barbarian
-!Bard
-!Cleric
-!Druid
-!Fighter
-!Monk
-!Paladin
-!Ranger
-!Rogue
-!Sorcerer
-!Wizard
-!Arcane Archer
-!Arcane Trickster
-!Assassin
-!Dragon Disciple
-!Duelist
-!Eldritch Knight
-!Loremaster
-!Mystic Theurge
-!Pathfinder Chronicler
-!Shadowdancer
-!===
-====
-|623
-         
+|134
+
 |Advanced Player Guide
 |yes 
 |
@@ -96,20 +71,6 @@
 !===
 ====
 |266
-
-|Ultimate Magic         
-|no       
-|none
-|
-[%collapsible]
-.1 class (click for details)
-====
-[cols="1"]
-!===
-!Magnus
-!===
-====
-|231
 
 |Advanced Race Guide         
 |no
@@ -161,6 +122,68 @@
 |none
 |92
 
+|Adventurer's Guide
+|no       
+|none
+|
+[%collapsible]
+.25 classes (click for details)
+====
+[cols="1"]
+!===
+!Prestige Classes
+!===
+====
+|47
+
+|Core Rulebook         
+|yes       
+|
+[%collapsible]
+.7 races (click for details)
+====
+[cols="1"]
+!===
+!Dwarf
+!Elf
+!Gnome
+!Half-Elf
+!Half-Orc
+!Halfling
+!Human
+!===
+====
+|
+[%collapsible]
+.21 classes (click for details)
+====
+[cols="1"]
+!===
+!Barbarian
+!Bard
+!Cleric
+!Druid
+!Fighter
+!Monk
+!Paladin
+!Ranger
+!Rogue
+!Sorcerer
+!Wizard
+!Arcane Archer
+!Arcane Trickster
+!Assassin
+!Dragon Disciple
+!Duelist
+!Eldritch Knight
+!Loremaster
+!Mystic Theurge
+!Pathfinder Chronicler
+!Shadowdancer
+!===
+====
+|623
+         
 |Mythic Adventures         
 |no       
 |none
@@ -180,28 +203,24 @@
 ====
 |Mythic: 270 Standard: 9
 
-|Advanced Class Guide
+|Occult Adventures
 |no       
 |none
 |
 [%collapsible]
-.10 classes (click for details)
+.6 classes (click for details)
 ====
 [cols="1"]
 !===
-!Arcanist
-!Bloodrager
-!Brawler
-!Hunter
-!Investigator
-!Shaman
-!Skald
-!Slayer
-!Swashbuckler
-!Warpriest
+!Kineticist
+!Medium
+!Mesmerist
+!Occultist
+!Psychic
+!Spiritualist
 !===
 ====
-|134
+|143
 
 |Pathfinder Unchained
 |no       
@@ -226,25 +245,6 @@
 |none
 |none
 
-|Occult Adventures
-|no       
-|none
-|
-[%collapsible]
-.6 classes (click for details)
-====
-[cols="1"]
-!===
-!Kineticist
-!Medium
-!Mesmerist
-!Occultist
-!Psychic
-!Spiritualist
-!===
-====
-|143
-
 |Ultimate Intrigue
 |no       
 |none
@@ -259,19 +259,19 @@
 ====
 |101
 
-|Adventurer's Guide
+|Ultimate Magic         
 |no       
 |none
 |
 [%collapsible]
-.25 classes (click for details)
+.1 class (click for details)
 ====
 [cols="1"]
 !===
-!Prestige Classes
+!Magnus
 !===
 ====
-|47
+|231
 
 |Ultimate Wilderness
 |no       
@@ -287,5 +287,5 @@
 ====
 |57
 
-
 |===
+
