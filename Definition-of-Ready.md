@@ -12,13 +12,6 @@
 * version
   * update versionName with *SNAPSHOT in build.gradle(app)
   * update versionCode in build.gradle(app)
-* database
-  * res/raw add files:
-    * dndv35_upgrade_<old version>_to_<new version>.sql
-    * pathfinder_upgrade_<old version>_to_<new version>.sql
-  * GameSystemType add constants
-    * Pathfinder.UPDATE_SCRIPTS
-    * DnDv35.UPDATE_SCRIPTS
 * release notes
   * strings.xml: add new string resource to end of Release Notes list
   * ReleaseNotes.kt: add new entry to releaseNotes array
