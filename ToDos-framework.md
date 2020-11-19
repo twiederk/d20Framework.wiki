@@ -6,6 +6,8 @@
 + structure resources directory (image, sql, db)
 - rename tests using database to ITTest or DBTest
 - maven compile fails after maven clean
+- move ToDos from Google Drive to d20Framework Wiki
+  - move ideas to backlock (E:\projects\DnDFramework\Projektmanagement\d20Framework_Backlog.docx)
 
 
 
