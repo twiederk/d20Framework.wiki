@@ -12,7 +12,7 @@
 
 
 # ToDos
-- add racial traits
+- add racial traits for races (19/30)
 - store tab/table and columns explainations
 - move files from myDrive to wiki
   - ToDo files
