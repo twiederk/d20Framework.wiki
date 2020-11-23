@@ -13,6 +13,7 @@
 
 # ToDos
 - add racial traits for races (19/30)
+  - check latest excel file from Mike. Look for gaps in ability ids!!!
 - store tab/table and columns explainations
 - move files from myDrive to wiki
   - ToDo files
