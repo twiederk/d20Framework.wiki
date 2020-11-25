@@ -12,17 +12,8 @@
 
 
 # ToDos
-- add racial traits for races (19/30)
-  - check latest excel file from Mike. Look for gaps in ability ids!!!
+- clean up requirement for this release
+- clean up text of abilities (check old conversion desciption text files)
 - store tab/table and columns explainations
-- move files from myDrive to wiki
-  - ToDo files
-- merge abilities
-  - Slow
-  - Normal speed
-  - Medium
-  - Small
-  - Native Outsider
-  - Light Sensitivity
 
 
