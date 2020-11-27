@@ -13,7 +13,11 @@
 
 # ToDos
 - clean up requirement for this release
+- update release plan on homepage
+  - races of ARG
+  - Flatfooted (AC without DEX) and "Touch AC" (AC with DEX only)
 - clean up text of abilities (check old conversion desciption text files)
+- query races with abilites from SQLite database and request review from Mike
 - store tab/table and columns explainations
 
 
