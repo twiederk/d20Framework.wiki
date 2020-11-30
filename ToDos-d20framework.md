@@ -9,7 +9,8 @@
 
 
 # ToDos
-- recreate pathfinder_arg_db with ALL data
+- move *.sql from test to java
+- Use names of scripts instead for resourcesIds in app
 - store tab/table and columns explainations
 
 
