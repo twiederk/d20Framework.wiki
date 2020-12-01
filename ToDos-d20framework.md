@@ -9,7 +9,6 @@
 
 
 # ToDos
-- move *.sql from test to java
 - use names of scripts instead for resourcesIds in app
 - new app creates database with ARG data
 - update existing app database with ARG data
