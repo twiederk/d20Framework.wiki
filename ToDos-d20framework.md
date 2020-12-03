@@ -16,3 +16,7 @@
 - use com.d20charactersheet:framework:3.3.0 in d20cs gradle.build dependencies
 
 
+
+# Ideas
+- add test DBHelper.createDatabase to check executed sql scripts for each game system. Extract Database Access from DBHelper to be able to mock execution of scripts.
+- DBHelper is prepared to load sql scripts with given name (String) from classpath (d20framework), but Android has problems with executing long sql scripts. It is necessary to devide the existing sql scripts in smaller once. Suggestion: create a new directory structure, based on books belonging to a game system. <gamesystem> / <book>. Example: sqls/pathfinder/advanced_player_book
