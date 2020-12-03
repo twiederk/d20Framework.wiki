@@ -9,8 +9,6 @@
 
 
 # ToDos
-- use names of scripts instead for resourcesIds in app
-- new app creates database with ARG data
 - update existing app database with ARG data
 - store tab/table and columns explainations
 - use com.d20charactersheet:framework:3.3.0 in d20cs gradle.build dependencies
