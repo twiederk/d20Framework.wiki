@@ -4,12 +4,13 @@
 
 * all code committed to VCS
 * all tests green
-* number of tests: 400, ignored: 7
+* number of tests: 402, ignored: 7
 * check test coverage
   * Class: 76% | Method: 74% | Line: 67% | Branch: 43%
 * checked code with IntelliJ code inspection
-  * Java 2 warnings
-  * XML 136 errors 7 warnings
+  * Java 4 warnings
+  * Kotlin 5 warnings
+  * XML 135 errors 7 warnings
 * squashed to one commit
 * merged into master branch
   * deleted feature branch
