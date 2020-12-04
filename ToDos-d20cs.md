@@ -4,7 +4,6 @@
 
 
 # ToDos
-- update dependencies (in both build.gradle files)
 - update gradle plugin
   - install jdk from laptop
 - store tab/table and columns explainations
