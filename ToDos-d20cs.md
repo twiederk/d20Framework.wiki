@@ -4,7 +4,9 @@
 
 
 # ToDos
-- use com.d20charactersheet:framework:3.3.0 in d20cs gradle.build dependencies
+- update dependencies (in both build.gradle files)
+- update gradle plugin
+  - install jdk from laptop
 - store tab/table and columns explainations
 - prepare survey
   - ask Mike for help
