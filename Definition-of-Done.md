@@ -28,7 +28,7 @@
 * number of tests: 239 / 125
 * JUnit test coverage com.android.ash.charactersheet
   * Class: 23% | Method: 9% | Line: 10%
-* number of @SuppressWarnings: 11 (ignoring ToDo.txt)
+* number of @SuppressWarnings: 10
 * inspect code (scope: No SQL)
   * Android: 13 warnings
   * Java 18 warnings 4 weak warnings
