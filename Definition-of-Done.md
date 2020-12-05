@@ -38,7 +38,7 @@
 * squashed to one commit
 * merged into master branch!!!
   * AFTER MERGE: deleted feature branch
-* released version from master branch (remove *SNAPSHOT from version name in build.gradle(app))
+* released version from master branch (remove -SNAPSHOT from version name in build.gradle(app))
 * pushed to GitHub
 * turned requirements into features of version (E:\projects\DnDFramework\Projektmanagement\d20cs_Versions.docx)
 * send Know*How links to OnlineKnowHowList project
