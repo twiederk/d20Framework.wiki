@@ -25,16 +25,16 @@
 * check release notes in strings.xml
 * all code changes committed
 * all unit and instrumentation tests are green
-* number of tests: 239 / 125
+* number of tests: 239 / 126
 * JUnit test coverage com.android.ash.charactersheet
   * Class: 23% | Method: 9% | Line: 10%
 * number of @SuppressWarnings: 10
 * inspect code (scope: No SQL)
-  * Android: 13 warnings
+  * Android: 14 warnings
   * Java 18 warnings 4 weak warnings
-  * Kotlin 3 warning
-  * Spelling 704 typos
-  * XML 6 warnings
+  * Kotlin 4 warning
+  * Spelling 706 typos
+  * XML 5 warnings
 * squashed to one commit
 * merged into master branch!!!
   * AFTER MERGE: deleted feature branch
