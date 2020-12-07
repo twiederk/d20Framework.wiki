@@ -1,5 +1,7 @@
 # Requirements
 + move content from Ideas_CharacterSheetAndroidClient.txt to backlog (E:\projects\DnDFramework\Projektmanagement\d20Framework_Backlog.docx)
+- move from drive to Wiki (asciidoc toc)
+- store tab/table and columns explainations (see Emails to Mike (slaydan@hotmail.com))
 - update gradle plugin
   - https://stackoverflow.com/questions/64853355/cannot-build-a-project-due-to-play-services-base-17-1-0-aar-transformation-error/65126098
   - https://stackoverflow.com/questions/64890769/android-studio-4-1-1-where-i-get-detal-about-error-a-failure-occurred-while-exe
