@@ -1,5 +1,6 @@
 # Requirements
 + move content from Ideas_CharacterSheetAndroidClient.txt to backlog (E:\projects\DnDFramework\Projektmanagement\d20Framework_Backlog.docx)
+- add or remove promo codes for this year
 - move from drive to Wiki (asciidoc toc)
 - store tab/table and columns explainations (see Emails to Mike (slaydan@hotmail.com))
 - update gradle plugin
