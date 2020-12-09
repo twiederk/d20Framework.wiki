@@ -1,8 +1,9 @@
 # Requirements
 + move content from Ideas_CharacterSheetAndroidClient.txt to backlog (E:\projects\DnDFramework\Projektmanagement\d20Framework_Backlog.docx)
-- analyse crashes for 3.1.6 and 3.3.0
-- add or remove promo codes for this year
 - move from drive to Wiki (asciidoc toc)
+- analyse crashes for 3.1.6 and 3.3.0
+  - remove empty catch-block
+- remove promo codes for this year
 - store tab/table and columns explainations (see Emails to Mike (slaydan@hotmail.com))
 - update gradle plugin
   - https://stackoverflow.com/questions/64853355/cannot-build-a-project-due-to-play-services-base-17-1-0-aar-transformation-error/65126098
