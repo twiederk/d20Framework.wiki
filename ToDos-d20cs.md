@@ -1,8 +1,9 @@
 # Requirements
 + move content from Ideas_CharacterSheetAndroidClient.txt to backlog (E:\projects\DnDFramework\Projektmanagement\d20Framework_Backlog.docx)
-- analyse crashes for 3.1.6 and 3.3.0
-  => remove empty catch-block
+- analyse crashes for 3.1.6 and 3.3.0 => remove empty catch-block
 - remove promo codes for this year
+- remove log statements from Billing
+- remove Billing.clearHistory
 - move from drive to Wiki (asciidoc toc)
 - store tab/table and columns explainations (see Emails to Mike (slaydan@hotmail.com))
 - update gradle plugin
