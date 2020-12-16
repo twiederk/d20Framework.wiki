@@ -19,4 +19,4 @@
 
 
 # Ideas
-
+* use -ktx libs (check gradle.build files)
