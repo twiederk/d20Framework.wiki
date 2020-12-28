@@ -2,8 +2,9 @@
 + move content from Ideas_CharacterSheetAndroidClient.txt to backlog (E:\projects\DnDFramework\Projektmanagement\d20Framework_Backlog.docx)
 + analyse crashes for 3.1.6 and 3.3.0 => remove empty catch-block
 + remove Billing.clearHistory
-- remove log statements from Billing
 - remove promo codes for this year
+- remove log statements from Billing
+
 
 - different skills are hard to identify in lists => increase the text size of skill name in SkillEditActivity, SkillFragment
 - move from drive to Wiki (asciidoc toc)
