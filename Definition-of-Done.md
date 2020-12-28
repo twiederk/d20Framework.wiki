@@ -9,8 +9,8 @@
   * Class: 76% | Method: 74% | Line: 67% | Branch: 43%
 * checked code with IntelliJ code inspection
   * Java 4 warnings
-  * Kotlin 5 warnings
-  * XML 135 errors 7 warnings
+  * Kotlin 9 warnings 2 infos 1 weak warning
+  * XML 136 errors 7 warnings
 * squashed to one commit
 * merged into master branch
   * deleted feature branch
