@@ -4,7 +4,7 @@
 + remove Billing.clearHistory
 + remove promo codes for this year
 + print log statements from Billing to Android log instead to device display
-- different skills are hard to identify in lists => increase the text size of skill name in SkillEditActivity, SkillFragment
++ different skills are hard to identify in lists => increase the text size of skill name in SkillEditActivity, SkillFragment
 - move from drive to Wiki (asciidoc toc)
 - store tab/table and columns explainations (see Emails to Mike (slaydan@hotmail.com))
 - update gradle plugin
@@ -16,6 +16,10 @@
 
 
 # ToDos
+- move from drive to Wiki (asciidoc toc)
+  - d20cs/Projektmanagement/Publishing.txt
+  - d20cs/Projektmanagement/UpdateTest.txt
+  - d20cs/Projektmanagement/ClickThroughTest.txt
 
 
 
