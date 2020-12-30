@@ -1,4 +1,4 @@
-= //Backup database
+= _//Backup database_
 
 * _//Open Backup & Restore_
 * _//Select Dungeons & Dragons v.3.5_
@@ -23,7 +23,7 @@
 
 = Start d20cs on device to run SQL Scripts to create database
 
-= //DB restore from last version
+= _//DB restore from last version_
 
 * _//Copy backups of last version from `E:\projects\DnDFramework\Technik\db\backup\Abschlusstest` to Download directory on device_
 * _//Start d20cs_
