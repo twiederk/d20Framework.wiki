@@ -12,14 +12,14 @@
 
 = Install last version
 == APK
-`adb install E:\projects\DnDFramework\Projektmanagement\Deployment\Version_3.1.4\release\app-release.apk`
+`adb install E:\projects\DnDFramework\Projektmanagement\Deployment\Version_3.3.0\release\app-release.apk`
 
-`adb install C:\Users\simone\projects\DnDFramework\Projektmanagement\Deployment\Version_3.1.4\release\app-release.apk`
+`adb install C:\Users\simone\projects\DnDFramework\Projektmanagement\Deployment\Version_3.3.0\release\app-release.apk`
 
 == Bundle
-`java -jar D:\Bundletool\bundletool-all-1.3.0.jar install-apks --apks=E:\projects\DnDFramework\Projektmanagement\Deployment\Version_3.2.0\release\app-release.apks`
+`java -jar D:\Bundletool\bundletool-all-1.3.0.jar install-apks --apks=E:\projects\DnDFramework\Projektmanagement\Deployment\Version_3.3.0\release\app-release.apks`
 
-`java -jar "C:\Program Files\Bundletool\bundletool-all-1.3.0.jar" install-apks --apks=C:\Users\simone\projects\DnDFramework\Projektmanagement\Deployment\Version_3.2.0\release\app-release.apks`
+`java -jar "C:\Program Files\Bundletool\bundletool-all-1.3.0.jar" install-apks --apks=C:\Users\simone\projects\DnDFramework\Projektmanagement\Deployment\Version_3.3.0\release\app-release.apks`
 
 = Start d20cs on device to run SQL Scripts to create database
 
@@ -36,20 +36,20 @@
 
 = Install new version
 == APK
-`adb install -r E:\projects\DnDFramework\Projektmanagement\Deployment\Version_3.2.0\release\app-release.aab`
+`adb install -r E:\projects\DnDFramework\Projektmanagement\Deployment\Version_3.3.1\release\app-release.aab`
 
-`adb install -r C:\Users\simone\projects\DnDFramework\Projektmanagement\Deployment\Version_3.2.0\release\app-release.aab`
+`adb install -r C:\Users\simone\projects\DnDFramework\Projektmanagement\Deployment\Version_3.3.1\release\app-release.aab`
 
 == Bundle
 requires keystore and alias password!!!
 
-`java -jar D:\Bundletool\bundletool-all-1.3.0.jar build-apks --bundle=E:\projects\DnDFramework\Projektmanagement\Deployment\Version_3.3.0\release\app-release.aab --output=E:\projects\DnDFramework\Projektmanagement\Deployment\Version_3.3.0\release\app-release.apks --ks=E:\projects\DnDFramework\Technik\KeyStore\AndroidAsh.keystore --ks-key-alias=androidashreleaskey --local-testing --connected-device`
+`java -jar D:\Bundletool\bundletool-all-1.3.0.jar build-apks --bundle=E:\projects\DnDFramework\Projektmanagement\Deployment\Version_3.3.1\release\app-release.aab --output=E:\projects\DnDFramework\Projektmanagement\Deployment\Version_3.3.1\release\app-release.apks --ks=E:\projects\DnDFramework\Technik\KeyStore\AndroidAsh.keystore --ks-key-alias=androidashreleaskey --local-testing --connected-device`
 
-`java -jar D:\Bundletool\bundletool-all-1.3.0.jar install-apks --apks=E:\projects\DnDFramework\Projektmanagement\Deployment\Version_3.3.0\release\app-release.apks`
+`java -jar D:\Bundletool\bundletool-all-1.3.0.jar install-apks --apks=E:\projects\DnDFramework\Projektmanagement\Deployment\Version_3.3.1\release\app-release.apks`
 
-`java -jar "C:\Program Files\Bundletool\bundletool-all-1.3.0.jar" build-apks --bundle=C:\Users\simone\projects\DnDFramework\Projektmanagement\Deployment\Version_3.3.0\release\app-release.aab --output=C:\Users\simone\projects\DnDFramework\Projektmanagement\Deployment\Version_3.3.0\release\app-release.apks --ks=C:\Users\simone\projects\DnDFramework\Technik\KeyStore\AndroidAsh.keystore --ks-key-alias=androidashreleaskey --local-testing --connected-device`
+`java -jar "C:\Program Files\Bundletool\bundletool-all-1.3.0.jar" build-apks --bundle=C:\Users\simone\projects\DnDFramework\Projektmanagement\Deployment\Version_3.3.1\release\app-release.aab --output=C:\Users\simone\projects\DnDFramework\Projektmanagement\Deployment\Version_3.3.1\release\app-release.apks --ks=C:\Users\simone\projects\DnDFramework\Technik\KeyStore\AndroidAsh.keystore --ks-key-alias=androidashreleaskey --local-testing --connected-device`
 
-`java -jar "C:\Program Files\Bundletool\bundletool-all-1.3.0.jar" install-apks --apks=C:\Users\simone\projects\DnDFramework\Projektmanagement\Deployment\Version_3.3.0\release\app-release.apks`
+`java -jar "C:\Program Files\Bundletool\bundletool-all-1.3.0.jar" install-apks --apks=C:\Users\simone\projects\DnDFramework\Projektmanagement\Deployment\Version_3.3.1\release\app-release.apks`
 
 = Test
 
