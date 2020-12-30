@@ -7,10 +7,21 @@
 
 = Test
 * Update-Test
-* _// Click-Through-Test_
+* _//Click-Through-Test_
 
 = Homepage
 * update feature list (`index.html`)
 * update versions (`history.html`)
-* _// update manual (`faq.html`, `manual.html` (screenshots and text))_
+* _//update manual (`faq.html`, `manual.html` (screenshots and text))_
+
+= Google Play Store
+* `https://play.google.com/apps/publish/?account=8029813858307115445#AppListPlace)`
+* _//update screenshots (480x800, `E:\projects\DnDFramework\Marketing\AndroidMarket\Screenshots`)_
+* _//update description (`E:\projects\DnDFramework\Marketing\PressReleases\AndroidMarket`)_
+* _//update marketing text (`E:\projects\DnDFramework\Marketing\PressReleases\AndroidMarket`)_
+* _//update prices_
+* update last changes (`E:\projects\DnDFramework\Marketing\PressReleases\AndroidMarket`)
+* upload signed app bundle (aab) and publish
+* CHECK VERSION IN DEVELOPER CONSOLE
+
 
