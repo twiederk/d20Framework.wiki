@@ -17,7 +17,7 @@
 
 = App Stores
 == Google Play Store
-* `https://play.google.com/apps/publish/)`
+* `https://play.google.com/apps/publish/`
 * _//update screenshots (480x800, `E:\projects\DnDFramework\Marketing\AndroidMarket\Screenshots`)_
 * _//update description (`E:\projects\DnDFramework\Marketing\PressReleases\AndroidMarket`)_
 * _//update marketing text (`E:\projects\DnDFramework\Marketing\PressReleases\AndroidMarket`)_
@@ -27,7 +27,7 @@
 * CHECK VERSION IN DEVELOPER CONSOLE
 
 == //Amazon Appstore for Android
-* _//`https://developer.amazon.com/settings/console/home?`)_
+* _//`https://developer.amazon.com/settings/console/home?`_
 * _//add upcoming version_
 * _//add release notes_
 * _//uploade APK_
