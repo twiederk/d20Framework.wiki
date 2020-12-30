@@ -42,4 +42,4 @@
 * pushed to GitHub
 * turned requirements into features of version (E:\projects\DnDFramework\Projektmanagement\d20cs_Versions.docx)
 * send Know*How links to OnlineKnowHowList project
-* move ideas to backlog (E:\projects\DnDFramework\Projektmanagement\ToDos_CharacterSheet_Backlog.docx)
+* move ideas to backlog (E:\projects\DnDFramework\Projektmanagement\d20cs_Backlog.docx)
