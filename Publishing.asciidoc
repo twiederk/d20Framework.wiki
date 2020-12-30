@@ -4,3 +4,8 @@
 * Destination Folder: `E:\projects\DnDFramework\Projektmanagement\Deployment\<versionName>`
 * Destination Folder: `C:\Users\simone\projects\DnDFramework\Projektmanagement\<versionName>`
 * Build Variants: debug and release
+
+= Test
+* Update-Test
+* _// Click-Through-Test_
+
