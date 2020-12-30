@@ -36,7 +36,7 @@
 * _//public press releases (E:\projects\DnDFramework\Marketing\PressReleases)_
 * _//enworld.org_
 
-= statistics
+= Statistics
 * add effort query (`E:\projects\DnDFramework\Projektmanagement\d20cs.mdb`)
 * update release plan (`E:\projects\DnDFramework\Marketing\Releaseplan.xlsx`)
 * add new version statistics (`E:\projects\DnDFramework\Vertrieb\Statistik.xlsx`)
