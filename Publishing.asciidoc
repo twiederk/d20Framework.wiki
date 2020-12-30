@@ -9,3 +9,8 @@
 * Update-Test
 * _// Click-Through-Test_
 
+= Homepage
+* update feature list (`index.html`)
+* update versions (`history.html`)
+* _// update manual (`faq.html`, `manual.html` (screenshots and text))_
+
