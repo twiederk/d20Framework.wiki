@@ -1,0 +1,8 @@
+= //Backup database
+
+* _//Open Backup & Restore_
+* _//Select Dungeons & Dragons v.3.5_
+* _//Select Pathfinder_
+* _//Click Backup to File_
+* _//Send exported back files via email_
+* _//Store them in `E:\projects\DnDFramework\Technik\db\backup\N7_database`_
