@@ -51,7 +51,20 @@ requires keystore and alias password!!!
 
 `java -jar "C:\Program Files\Bundletool\bundletool-all-1.3.0.jar" install-apks --apks=C:\Users\simone\projects\DnDFramework\Projektmanagement\Deployment\Version_3.3.0\release\app-release.apks`
 
+= Test
 
+* start new version
+* check release notes
+* check logcat
+* check version on AboutActivity
+* switch game system
+* check new features
 
-
-
+= Backup database
+* _//Open Backup & Restore_
+* _//Select Dungeons & Dragons v.3.5_
+* _//Select Pathfinder_
+* _//Click Backup to File_
+* _//Send exported back files via email_
+* _//Copy to character_db to Copy `E:\projects\DnDFramework\Technik\db\backup\Abschlusstest\character_db__<major>_<minor>_<patch>`_
+* _//Copy to pathfinder_db to Copy `E:\projects\DnDFramework\Technik\db\backup\Abschlusstest\pathfinder_db__<major>_<minor>_<patch>`_
