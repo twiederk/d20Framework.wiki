@@ -1,0 +1,6 @@
+= Generate Signed Bundle
+
+* Android Studio Build/Generate Signed Bundle (aab)
+* Destination Folder: `E:\projects\DnDFramework\Projektmanagement\Deployment\<versionName>`
+* Destination Folder: `C:\Users\simone\projects\DnDFramework\Projektmanagement\<versionName>`
+* Build Variants: debug and release
