@@ -60,7 +60,7 @@ requires keystore and alias password!!!
 * switch game system
 * check new features
 
-= Backup database
+= _//Backup database_
 * _//Open Backup & Restore_
 * _//Select Dungeons & Dragons v.3.5_
 * _//Select Pathfinder_
