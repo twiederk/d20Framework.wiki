@@ -30,11 +30,11 @@
   * Class: 23% | Method: 9% | Line: 9%
 * number of @SuppressWarnings: 11
 * inspect code (scope: No SQL)
-  * Android: 14 warnings
-  * Java 18 warnings 4 weak warnings
+  * Android: 13 warnings
+  * Java 19 warnings 4 weak warnings
   * Kotlin 4 warning
-  * Spelling 706 typos
-  * XML 5 warnings
+  * Proofreading 61 typos
+  * XML 6 warnings
 * squashed to one commit
 * merged into master branch!!!
   * AFTER MERGE: deleted feature branch
