@@ -4,6 +4,7 @@
 
 # ToDos
 - update versions (history.html)
+- push to GitHub
 - upload and CHECK homepage!!!
 - update last changes (E:\projects\DnDFramework\Marketing\PressReleases\AndroidMarket)
 - add effort query (E:\projects\DnDFramework\Projektmanagement\d20cs.mdb)
