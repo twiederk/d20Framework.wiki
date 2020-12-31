@@ -3,7 +3,8 @@
 - update Kotlin to current version
 - fix dictionary on laptop
 - rename RuleService.getArmorClass/.getInitative/.getSpeed usw. to RuleService.calculateArmorClass/.calculateInitative/.calculateSpeed
-- zero IntelliJ warnings
+- fix IntelliJ warnings
+  - set to zero using configuration
 
 
 # ToDos
