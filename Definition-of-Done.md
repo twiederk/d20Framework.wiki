@@ -29,7 +29,7 @@
 * number of @SuppressWarnings: 11
 * inspect code (scope: No SQL)
   * Android: 13 warnings
-  * Java 19 warnings 4 weak warnings
+  * Java 16 warnings 4 weak warnings
   * Kotlin 4 warning
   * Proofreading 61 typos
   * XML 6 warnings
