@@ -2,7 +2,7 @@
 + update Kotlin to current version
 + fix IntelliJ warnings
 + add flat fooded and touch armor to combat
-- fix dictionary on laptop
++ fix dictionary on laptop
 
 
 
