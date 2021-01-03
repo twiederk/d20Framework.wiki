@@ -7,8 +7,9 @@
 
 
 # ToDos
-- DoD
-  - turned requirements into features of version (E:\projects\DnDFramework\Projektmanagement\d20Framework_Versions.docx)
+- turned requirements into features of version (E:\projects\DnDFramework\Projektmanagement\d20Framework_Versions.docx)
+- move ideas to backlog (E:\projects\DnDFramework\Projektmanagement\d20Framework_Backlog.docx)
+
 
 
 # Ideas
