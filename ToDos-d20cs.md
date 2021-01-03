@@ -6,7 +6,7 @@
 
 # ToDos
 - turned requirements into features of version (E:\projects\DnDFramework\Projektmanagement\d20cs_Versions.docx)
-- publish
+- upload and CHECK homepage!!!
 
 
 
