@@ -1,14 +1,14 @@
 # Requirements
-+ add flat footed and touch armor to combat
-+ update Kotlin to current version
-+ fix ALL IntelliJ warnings
-+ fix dictionary on laptop
++ added flat footed and touch armor to combat
++ updated Kotlin to current version
++ fixed ALL IntelliJ warnings
++ fixed dictionary on laptop
 
 
 
 # ToDos
 - DoD
-
+  - turned requirements into features of version (E:\projects\DnDFramework\Projektmanagement\d20Framework_Versions.docx)
 
 
 # Ideas
