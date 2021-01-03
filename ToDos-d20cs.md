@@ -5,6 +5,8 @@
 
 
 # ToDos
+- DoD
+- publish
 
 
 
