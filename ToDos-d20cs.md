@@ -1,5 +1,5 @@
 # Requirements
-- add flat fooded and touch armor to combat
++ add flat fooded and touch armor to combat
 - analyse crashes of 3.3.1
 
 
