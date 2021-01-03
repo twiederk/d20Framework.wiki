@@ -1,7 +1,7 @@
 # Requirements
-+ update Kotlin to current version
-+ fix IntelliJ warnings
 + add flat fooded and touch armor to combat
++ update Kotlin to current version
++ fix ALL IntelliJ warnings
 + fix dictionary on laptop
 
 
