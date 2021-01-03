@@ -14,3 +14,4 @@
 
 # Ideas
 - rename RuleService.getArmorClass/.getInitative/.getSpeed usw. to RuleService.calculateArmorClass/.calculateInitative/.calculateSpeed
+- remove all Proofreading findings
