@@ -3,6 +3,7 @@
 + analyse character creator of 5th edition
 + analyse character creation in DnDv35 rule book
 + analyse character creation in Pathfinder core rule book
++ analyse character creation in Pathfinder beginners book
 - analyse character creation in d20cs
 - analyse other character creator apps
 - ask Mike for help
