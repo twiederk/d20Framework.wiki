@@ -4,6 +4,8 @@
 + analyse character creation in DnDv35 rule book
 - analyse character creation in Pathfinder core rule book
 - analyse character creation in d20cs
+- analyse other character creator apps
+- ask Mike for help
 - develop mockup for own character creation
 - find requirements for MVP of character creation
 - analyse used races in firebase, checking use of ARG
@@ -54,6 +56,29 @@
 8. add equipment (starter package or roll gold and buy equipment)
 9. calculate hit points, armor class, initative, attacks, saves
 10. details: gender, alignment, age, appearance
+
+## Pathfinder core rule book
+Step 1 - Determine Ability Scores
+- roll dice according to method mentioned below
+  - standard
+  - classic
+  - heroic
+  - dice pool
+  - purchase
+Step 2 - Pick your race
+- select race
+- ability modifiers
+- racial traits
+- languages
+Step 3 - Pick your class
+- select class
+Step 4 - Pick Skills and Select Feats
+- determine ranks
+- spend ranks on skills
+Step 5 - Buy Equipment
+- amount of gold to buy equipmenz
+Step 6 - Finishing details
+- hit points, armor class, saves, initative, attacks, name, alignment, appearance, age, personality traits
 
 
 
