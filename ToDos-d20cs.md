@@ -19,7 +19,7 @@
 
 # Ideas
 - add character generator
-## 5th Edition
+## 5th Edition app
   - step 1: manual or generator
     - add decision between manual and generator supported character creation
   - step 2: select race and class
@@ -44,6 +44,7 @@
     - ranged weapon (simple weapon)
     - goods
   - step 8 finish creation
+
 ## DnDv35 player handbook
 1. roll attribute values(4d6, drop lowest result)
 2. select class and race
@@ -96,7 +97,21 @@ Step 6 - Finishing details
 - personality traits
 
 
-
+## Pathfinder - Beginner Box
+1. choose your race
+2. choose your class
+3. think about the ability scores
+4. roll your six ability scores
+5. figure out your ability modifiers
+6. choose an alignment
+7. choose a character name and gender
+8. write your racial traits
+9. write your class features
+10. either pick the suggested skills
+11. either pick the suggested feats
+12. either pick the suggested equipment
+13. do the finishing touches
+14. if you are a cleric or wizard, pick which spells you prepare
 
       
     
