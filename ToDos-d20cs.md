@@ -1,7 +1,7 @@
 # Requirements
-- analyse events in firebase for fire creation
-- analyse character creator of 5th edition
-- analyse character creation in DnDv35 rule book
++ analyse events in firebase for fire creation
++ analyse character creator of 5th edition
++ analyse character creation in DnDv35 rule book
 - analyse character creation in Pathfinder core rule book
 - analyse character creation in d20cs
 - develop mockup for own character creation
@@ -17,6 +17,7 @@
 
 # Ideas
 - add character generator
+## 5th Edition
   - step 1: manual or generator
     - add decision between manual and generator supported character creation
   - step 2: select race and class
@@ -41,6 +42,18 @@
     - ranged weapon (simple weapon)
     - goods
   - step 8 finish creation
+## DnDv35 player handbook
+1. roll attribute values(4d6, drop lowest result)
+2. select class and race
+3. assign die roll results from step 1 to attributes, add racial bonus, display modifier, remember imporant attributes of choosen class
+4. review/assing starter package containing feats, skills and equipment
+5. select race and class abilities
+5. add ranks to skills
+6. select feat
+7. add description
+8. add equipment (starter package or roll gold and buy equipment)
+9. calculate hit points, armor class, initative, attacks, saves
+10. details: gender, alignment, age, appearance
 
 
 
