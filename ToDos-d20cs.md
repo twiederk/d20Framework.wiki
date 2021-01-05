@@ -2,7 +2,7 @@
 + analyse events in firebase for fire creation
 + analyse character creator of 5th edition
 + analyse character creation in DnDv35 rule book
-- analyse character creation in Pathfinder core rule book
++ analyse character creation in Pathfinder core rule book
 - analyse character creation in d20cs
 - analyse other character creator apps
 - ask Mike for help
@@ -65,20 +65,36 @@ Step 1 - Determine Ability Scores
   - heroic
   - dice pool
   - purchase
+
 Step 2 - Pick your race
 - select race
 - ability modifiers
 - racial traits
 - languages
+
 Step 3 - Pick your class
 - select class
+
 Step 4 - Pick Skills and Select Feats
 - determine ranks
 - spend ranks on skills
+
 Step 5 - Buy Equipment
-- amount of gold to buy equipmenz
+
+- amount of gold to buy equipment
+
 Step 6 - Finishing details
-- hit points, armor class, saves, initative, attacks, name, alignment, appearance, age, personality traits
+- hit points
+- armor class
+- saves
+- initative
+- attacks
+- name
+- alignment
+- appearance
+- age
+- personality traits
+
 
 
 
