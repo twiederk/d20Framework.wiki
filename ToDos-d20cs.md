@@ -4,12 +4,13 @@
 + analyse character creation in DnDv35 rule book
 + analyse character creation in Pathfinder core rule book
 + analyse character creation in Pathfinder beginners book
++ analyse used races in firebase, checking use of ARG
++ analyse other character creator apps
 - analyse character creation in d20cs
-- analyse other character creator apps
 - ask Mike for help
 - develop mockup for own character creation
 - find requirements for MVP of character creation
-- analyse used races in firebase, checking use of ARG
+
 
 
 
@@ -113,6 +114,9 @@ Step 6 - Finishing details
 12. either pick the suggested equipment
 13. do the finishing touches
 14. if you are a cleric or wizard, pick which spells you prepare
+
+- implement character generator using MAD-Skills
+  - starting with Navigation
 
       
     
