@@ -6,8 +6,8 @@
 + analyse character creation in Pathfinder beginners book
 + analyse used races in firebase, checking use of ARG
 + analyse other character creator apps
-- analyse character creation in d20cs
-- ask Mike for help
++ analyse character creation in d20cs
+- ask Mike and Simone for help (review)
 - develop mockup for own character creation
 - find requirements for MVP of character creation
 
@@ -16,6 +16,7 @@
 
 
 # ToDos
+- develop mockup for own character creation
 - install Balsamiq on Laptop
 - make mockups available anywhere (wiki)
 
