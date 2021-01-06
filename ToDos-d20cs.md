@@ -16,6 +16,8 @@
 
 
 # ToDos
+- install Balsamiq on Laptop
+- make mockups available anywhere (wiki)
 
 
 
