@@ -19,7 +19,7 @@
 - develop mockup for own character creation
 - install Balsamiq on Laptop
 - make mockups available anywhere (wiki)
-  - clone wiki (
+  - clone wiki (https://github.com/twiederk/d20Framework.wiki.git)
   - add pdf of mockup (https://gist.github.com/subfuzion/0d3f19c4f780a7d75ba2)
 
 
