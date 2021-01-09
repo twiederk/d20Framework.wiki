@@ -1,15 +1,8 @@
 # Requirements
-+ analyse events in firebase for fire creation
-+ analyse character creator of 5th edition
-+ analyse character creation in DnDv35 rule book
-+ analyse character creation in Pathfinder core rule book
-+ analyse character creation in Pathfinder beginners book
-+ analyse used races in firebase, checking use of ARG
-+ analyse other character creator apps
-+ analyse character creation in d20cs
-- ask Mike and Simone for help (review)
-- develop mockup for own character creation
-- find requirements for MVP of character creation
++ analyse use of ARG
++ analyse character creator of DnDv35, Pathfinder and other apps
++ develop mockup for own [character creation](files/CharacterCreator.pdf "Mockup of Character Creator")
+- implement one additional fragment using MAD Skills - Navigation
 + Know-How
   - MAD Skills - Navigation (https://www.youtube.com/watch?v=fiQiMy0HzsY&list=PLWz5rJ2EKKc9VpBMZUS9geQtc5RJ2RsUd)
   - Navigation Getting Started - https://developer.android.com/guide/navigation/navigation-getting-started
@@ -17,14 +10,11 @@
 
 
 
-
-
 # ToDos
-- develop mockup for own [character creation](files/CharacterCreator.pdf "Mockup of Character Creator")
+- ask Mike and Simone for help (review)
+- analyse character creation in d20cs
+- implement one additional fragment using MAD Skills - Navigation
 - install Balsamiq on Laptop
-- make mockups available anywhere (wiki)
-  - clone wiki (https://github.com/twiederk/d20Framework.wiki.git)
-  - add pdf of mockup (https://gist.github.com/subfuzion/0d3f19c4f780a7d75ba2)
 
 
 
