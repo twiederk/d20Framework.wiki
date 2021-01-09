@@ -14,6 +14,7 @@
 - ask Mike and Simone for help (review)
 - analyse character creation in d20cs
 - implement one additional fragment using MAD Skills - Navigation
+  - read Navigation Getting Started - https://developer.android.com/guide/navigation/navigation-getting-started
 - install Balsamiq on Laptop
 
 
