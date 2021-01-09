@@ -20,7 +20,7 @@
 
 
 # ToDos
-- develop mockup for own character creation
+- develop mockup for own [character creation](files/CharacterCreator.pdf "Mockup of Character Creator")
 - install Balsamiq on Laptop
 - make mockups available anywhere (wiki)
   - clone wiki (https://github.com/twiederk/d20Framework.wiki.git)
