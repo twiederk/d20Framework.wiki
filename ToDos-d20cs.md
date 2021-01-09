@@ -10,6 +10,10 @@
 - ask Mike and Simone for help (review)
 - develop mockup for own character creation
 - find requirements for MVP of character creation
++ Know-How
+  - MAD Skills - Navigation (https://www.youtube.com/watch?v=fiQiMy0HzsY&list=PLWz5rJ2EKKc9VpBMZUS9geQtc5RJ2RsUd)
+  - Navigation Getting Started - https://developer.android.com/guide/navigation/navigation-getting-started
+  - Sample Donut App - https://github.com/android/architecture-components-samples/tree/main/MADSkillsNavigationSample
 
 
 
