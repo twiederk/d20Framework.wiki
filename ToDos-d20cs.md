@@ -7,6 +7,9 @@
   - MAD Skills - Navigation (https://www.youtube.com/watch?v=fiQiMy0HzsY&list=PLWz5rJ2EKKc9VpBMZUS9geQtc5RJ2RsUd)
   - Navigation Getting Started - https://developer.android.com/guide/navigation/navigation-getting-started
   - Sample Donut App - https://github.com/android/architecture-components-samples/tree/main/MADSkillsNavigationSample
+  - Navigating navigation by Ian Lake (https://www.youtube.com/watch?v=09qjn706ITA&t=3s)
+  - Single activity: Why, when, and how by Ian Lake (https://www.youtube.com/watch?v=2k8x8V77CrU&feature=youtu.be)
+  - Test your fragments (https://developer.android.com/guide/fragments/test)
 
 
 
@@ -18,7 +21,6 @@
 - install Balsamiq on Laptop
 - Know-How
   - see Q&A video
-  - talk about navigation mention in intro video of Getting Started (https://www.youtube.com/watch?v=2k8x8V77CrU&feature=youtu.be)
 
 
 # Ideas
