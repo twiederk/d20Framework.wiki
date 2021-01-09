@@ -18,7 +18,7 @@
 - install Balsamiq on Laptop
 - Know-How
   - see Q&A video
-  - talk about navigation mention in intro video of Getting Started
+  - talk about navigation mention in intro video of Getting Started (https://www.youtube.com/watch?v=2k8x8V77CrU&feature=youtu.be)
 
 
 # Ideas
