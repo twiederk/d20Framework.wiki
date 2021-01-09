@@ -16,7 +16,9 @@
 - implement one additional fragment using MAD Skills - Navigation
   - read Navigation Getting Started - https://developer.android.com/guide/navigation/navigation-getting-started
 - install Balsamiq on Laptop
-
+- Know-How
+  - see Q&A video
+  - talk about navigation mention in intro video of Getting Started
 
 
 # Ideas
