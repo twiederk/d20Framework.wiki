@@ -3,20 +3,21 @@
 + analyse character creator of DnDv35, Pathfinder and other apps
 + develop mockup for own [character creation](files/CharacterCreator.pdf "Mockup of Character Creator")
 - implement one additional fragment using MAD Skills - Navigation
-+ Know-How
-  - MAD Skills - Navigation (https://www.youtube.com/watch?v=fiQiMy0HzsY&list=PLWz5rJ2EKKc9VpBMZUS9geQtc5RJ2RsUd)
++ Know-How  
   - Navigation Getting Started - https://developer.android.com/guide/navigation/navigation-getting-started
   - Sample Donut App - https://github.com/android/architecture-components-samples/tree/main/MADSkillsNavigationSample
+  - Test your fragments (https://developer.android.com/guide/fragments/test)
+  - MAD Skills - Navigation (https://www.youtube.com/watch?v=fiQiMy0HzsY&list=PLWz5rJ2EKKc9VpBMZUS9geQtc5RJ2RsUd)
   - Navigating navigation by Ian Lake (https://www.youtube.com/watch?v=09qjn706ITA&t=3s)
   - Single activity: Why, when, and how by Ian Lake (https://www.youtube.com/watch?v=2k8x8V77CrU&feature=youtu.be)
-  - Test your fragments (https://developer.android.com/guide/fragments/test)
+  - Fragments: Past, present, and future (Android Dev Summit '19) by Ian Lake (https://youtu.be/RS1IACnZLy4)
 
 
 
 # ToDos
 - ask Mike and Simone for help (review)
 - analyse character creation in d20cs
-- implement one additional fragment using MAD Skills - Navigation
+- implement **one** additional fragment using MAD Skills - Navigation
   - read Navigation Getting Started - https://developer.android.com/guide/navigation/navigation-getting-started
 - install Balsamiq on Laptop
 - Know-How
