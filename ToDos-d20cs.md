@@ -18,7 +18,13 @@
 - ask Mike and Simone for help (review)
 - analyse character creation in d20cs
 - implement **one** additional fragment using MAD Skills - Navigation
-  - read Navigation Getting Started - https://developer.android.com/guide/navigation/navigation-getting-started
+  - arrange create and next button in first_fragment.xml
+  - create ability scores fragment reusing second_fragment.xml
+  - fragments should have same size in all steps of the character creator
+  - where to handle toolbar (activity or fragments)?
+  - where to handle create-button (activity or fragments)?
+  - check handling of back button in character creator
+  - rename and move all code copied from NavBasicActivity to d20cs
 - install Balsamiq on Laptop
 - Know-How
   - see Q&A video
