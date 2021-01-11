@@ -18,11 +18,11 @@
 - ask Mike and Simone for help (review)
 - analyse character creation in d20cs
 - implement **one** additional fragment using MAD Skills - Navigation
-  - use ScrollView for content of fragments
   - create ability scores fragment reusing second_fragment.xml
   - check handling of back button in character creator
   - rename and move all code copied from NavBasicActivity to d20cs
 - install Balsamiq on Laptop
+- store analyse result of character creator on wiki page
 - Know-How
   - see Q&A video
 
