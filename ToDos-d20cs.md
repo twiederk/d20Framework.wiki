@@ -18,8 +18,6 @@
 - ask Mike and Simone for help (review)
 - analyse character creation in d20cs
 - implement **one** additional fragment using MAD Skills - Navigation
-  - align label with spinners
-  - fix width of all labels
   - use ScrollView for content of fragments
   - create ability scores fragment reusing second_fragment.xml
   - check handling of back button in character creator
