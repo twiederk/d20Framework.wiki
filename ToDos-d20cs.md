@@ -18,14 +18,12 @@
 - ask Mike and Simone for help (review)
 - analyse character creation in d20cs
 - implement **one** additional fragment using MAD Skills - Navigation
-  - arrange create and next button in first_fragment.xml
-  - create ability scores fragment reusing second_fragment.xml
-  - fragments should have same size in all steps of the character creator
   - align label with spinners
   - fix width of all labels
+  - use ScrollView for content of fragments
+  - create ability scores fragment reusing second_fragment.xml
   - check handling of back button in character creator
   - rename and move all code copied from NavBasicActivity to d20cs
-  - use ScrollView for content of fragments?
 - install Balsamiq on Laptop
 - Know-How
   - see Q&A video
