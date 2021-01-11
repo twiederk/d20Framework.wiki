@@ -17,6 +17,8 @@
 # ToDos
 - ask Mike and Simone for help (review)
 - analyse character creation in d20cs
+- Check current tests
+- add test for first and second fragment
 - implement **one** additional fragment using MAD Skills - Navigation
   - create ability scores fragment reusing second_fragment.xml
   - check handling of back button in character creator
