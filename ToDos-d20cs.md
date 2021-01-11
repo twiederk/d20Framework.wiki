@@ -25,6 +25,7 @@
   - where to handle create-button (activity or fragments)?
   - check handling of back button in character creator
   - rename and move all code copied from NavBasicActivity to d20cs
+  - use ScrollView for content of fragments?
 - install Balsamiq on Laptop
 - Know-How
   - see Q&A video
