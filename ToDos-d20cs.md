@@ -19,6 +19,8 @@
 - analyse character creation in d20cs
 - check current tests
 - add test for first and second fragment
+- decide which screen to implement next
+- decide start screen: race & class or ability scores
 - implement **one** additional fragment using MAD Skills - Navigation
   - create ability scores fragment reusing second_fragment.xml
   - check handling of back button in character creator
@@ -32,6 +34,7 @@
 - use properties to set version used by more than one dependency
   -  def nav_version = "2.3.2"; implementation "androidx.navigation:navigation-fragment:$nav_version"
 - move *.doc files from d20cs to wiki
+- create attack based on equipment selected in character creation
 
       
     
