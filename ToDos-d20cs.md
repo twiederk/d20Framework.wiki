@@ -17,21 +17,21 @@
 # ToDos
 - ask Mike and Simone for help (review)
 - analyse character creation in d20cs
-- Check current tests
+- check current tests
 - add test for first and second fragment
 - implement **one** additional fragment using MAD Skills - Navigation
   - create ability scores fragment reusing second_fragment.xml
   - check handling of back button in character creator
   - rename and move all code copied from NavBasicActivity to d20cs
-- install Balsamiq on Laptop
-- store analyse result of character creator on wiki page
 - Know-How
   - see Q&A video
+
 
 
 # Ideas
 - use properties to set version used by more than one dependency
   -  def nav_version = "2.3.2"; implementation "androidx.navigation:navigation-fragment:$nav_version"
+- move *.doc files from d20cs to wiki
 
       
     
