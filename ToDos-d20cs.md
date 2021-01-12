@@ -17,8 +17,6 @@
 # ToDos
 - ask Mike and Simone for help (review)
 - analyse character creation in d20cs
-- check current tests
-- add test for first and second fragment
 - decide which screen to implement next
 - decide start screen: race & class or ability scores
 - implement **one** additional fragment using MAD Skills - Navigation
