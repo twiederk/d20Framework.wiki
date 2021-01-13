@@ -18,10 +18,12 @@
 - ask Mike and Simone for help (review)
   - print mockup (5th edtion and d20cs)
 - analyse character creation in d20cs
-- implement ability scores additional fragment using MAD Skills - Navigation
-  - create ability scores fragment reusing second_fragment.xml
-  - where and how to display title
+- implement ability scores fragment
+  - fix CharacterCreateActivity.newCharacter()
+    - content of fragment must be stored in character by navigating to another fragment and by pressing create
   - check handling of back button in character creator
+  - create ability scores fragment
+  - arrange navigation and create buttons
   - delete code copied from NavBasicActivity to d20cs
     - MainActivity, activity_main.xml, content_main.xml
     - rename action from first fragment to second fragment
