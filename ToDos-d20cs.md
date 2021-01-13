@@ -22,6 +22,9 @@
   - fix CharacterCreateActivity.newCharacter()
     - content of fragment must be stored in character by navigating to another fragment and by pressing create
   - check handling of back button in character creator
+    - https://developer.android.com/guide/navigation/navigation-principles
+    - https://developer.android.com/guide/navigation/navigation-custom-back
+    - https://stackoverflow.com/questions/51043428/handling-back-button-in-android-navigation-component
   - create ability scores fragment
   - arrange navigation and create buttons
   - delete code copied from NavBasicActivity to d20cs
