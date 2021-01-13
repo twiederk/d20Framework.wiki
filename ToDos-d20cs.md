@@ -22,12 +22,15 @@
   - move setToolbarSubtitle in extension function to CreateCharacterActivity
   - fix CharacterCreateActivity.newCharacter()
     - content of fragment must be stored in character by navigating to another fragment and by pressing create
+    - add CharacterCreator object to Koin context and use in all fragments and activity
   - check handling of back button in character creator
     - https://developer.android.com/guide/navigation/navigation-principles
     - https://developer.android.com/guide/navigation/navigation-custom-back
     - https://stackoverflow.com/questions/51043428/handling-back-button-in-android-navigation-component
   - create ability scores fragment
   - arrange navigation and create buttons
+    - prev and next button above create button sharing the space equally
+    - create button always at bottom using the whole width
   - delete code copied from NavBasicActivity to d20cs
     - MainActivity, activity_main.xml, content_main.xml
     - rename action from first fragment to second fragment
