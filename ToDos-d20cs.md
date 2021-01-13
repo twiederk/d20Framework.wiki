@@ -20,6 +20,7 @@
 - analyse character creation in d20cs
 - implement ability scores additional fragment using MAD Skills - Navigation
   - create ability scores fragment reusing second_fragment.xml
+  - where and how to display title
   - check handling of back button in character creator
   - delete code copied from NavBasicActivity to d20cs
     - MainActivity, activity_main.xml, content_main.xml
