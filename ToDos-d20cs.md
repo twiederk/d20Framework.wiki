@@ -16,10 +16,9 @@
 
 # ToDos
 - ask Mike and Simone for help (review)
+  - print mockup (5th edtion and d20cs)
 - analyse character creation in d20cs
-- decide which screen to implement next
-- decide start screen: race & class or ability scores
-- implement **one** additional fragment using MAD Skills - Navigation
+- implement ability scores additional fragment using MAD Skills - Navigation
   - create ability scores fragment reusing second_fragment.xml
   - check handling of back button in character creator
   - delete code copied from NavBasicActivity to d20cs
