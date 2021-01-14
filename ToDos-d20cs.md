@@ -34,6 +34,7 @@
   - delete code copied from NavBasicActivity to d20cs
     - MainActivity, activity_main.xml, content_main.xml
     - rename action from first fragment to second fragment
+  - convert CharacterCreateActivity to Kotlin
 
 - Know-How
   - see Q&A video
