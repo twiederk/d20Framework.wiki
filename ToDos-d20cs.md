@@ -19,7 +19,9 @@
   - print mockup (5th edtion and d20cs)
 - analyse character creation in d20cs
 - implement ability scores fragment
-  - fix CharacterCreateActivity.newCharacter()
+  - get CharacterCreatorEspressoTest.createCharacter_allFieldsFilledProperly_createNewCharacter() running
+    1. get CharacterCreatorTest.createCharacter_everythingIsFine_createNewCharacter running
+    2. read data from GUI elements in RaceAndClassFragment
     - content of fragment must be stored in character by navigating to another fragment and by pressing create
     - add CharacterCreator object to Koin context and use in all fragments and activity
   - check handling of back button in character creator
