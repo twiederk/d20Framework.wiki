@@ -24,6 +24,8 @@
     2. read data from GUI elements in RaceAndClassFragment
     - content of fragment must be stored in character by navigating to another fragment and by pressing create
       OR should I use ViewModel here? => requiring Know-How
+      - https://developer.android.com/topic/libraries/architecture/viewmodel
+      - https://medium.com/androiddevelopers/viewmodels-a-simple-example-ed5ac416317e
     - add CharacterCreator object to Koin context and use in all fragments and activity
   - check handling of back button in character creator
     - https://developer.android.com/guide/navigation/navigation-principles
