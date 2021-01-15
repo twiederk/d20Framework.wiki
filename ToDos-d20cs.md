@@ -19,7 +19,6 @@
   - print mockup (5th edtion and d20cs)
 - analyse character creation in d20cs
 - implement ability scores fragment
-  - move setToolbarSubtitle in extension function to CreateCharacterActivity
   - fix CharacterCreateActivity.newCharacter()
     - content of fragment must be stored in character by navigating to another fragment and by pressing create
     - add CharacterCreator object to Koin context and use in all fragments and activity
@@ -35,6 +34,8 @@
     - MainActivity, activity_main.xml, content_main.xml
     - rename action from first fragment to second fragment
   - convert CharacterCreateActivity to Kotlin
+    - move extension function setToolbarSubtitle from RaceAndClassFragment to CreateCharacterActivity
+
 
 - Know-How
   - see Q&A video
