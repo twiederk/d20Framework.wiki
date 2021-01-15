@@ -23,6 +23,7 @@
     1. get CharacterCreatorTest.createCharacter_everythingIsFine_createNewCharacter running
     2. read data from GUI elements in RaceAndClassFragment
     - content of fragment must be stored in character by navigating to another fragment and by pressing create
+      OR should I use ViewModel here? => requiring Know-How
     - add CharacterCreator object to Koin context and use in all fragments and activity
   - check handling of back button in character creator
     - https://developer.android.com/guide/navigation/navigation-principles
