@@ -30,7 +30,9 @@
     - https://developer.android.com/guide/navigation/navigation-principles
     - https://developer.android.com/guide/navigation/navigation-custom-back
     - https://stackoverflow.com/questions/51043428/handling-back-button-in-android-navigation-component
+  
   - create ability scores fragment
+  - complete CharacterCreator.createCharacter() see out commented code in the file
   - arrange navigation and create buttons
     - prev and next button above create button sharing the space equally
     - create button always at bottom using the whole width
