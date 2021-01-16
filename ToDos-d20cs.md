@@ -22,11 +22,9 @@
 - analyse character creation in d20cs
 - implement ability scores fragment
   - get CharacterCreatorEspressoTest.createCharacter_allFieldsFilledProperly_createNewCharacter() running
-    1. get CharacterCreatorTest.createCharacter_everythingIsFine_createNewCharacter running
-    2. read data from GUI elements in RaceAndClassFragment
-    - content of fragment must be stored in character by navigating to another fragment and by pressing create
-    - add CharacterCreator object to Koin context and use in all fragments and activity
   - fix import of launchFragmentInContainer
+  - content of fragment must be stored in character by navigating to another fragment and by pressing create
+  - remove xpTable from CharacterData and RaceAndClassFragment. It is only required in CharacterCreate.createCharacter()
   - remove GUI components as instance variables from RaceAndClassFragment
   - check handling of back button in character creator
     - https://developer.android.com/guide/navigation/navigation-principles
@@ -50,6 +48,7 @@
 
 
 # Ideas
+- configure IntelliJ errors and warnings to 0
 - use properties to set version used by more than one dependency
   -  def nav_version = "2.3.2"; implementation "androidx.navigation:navigation-fragment:$nav_version"
 - move *.doc files from d20cs to wiki
