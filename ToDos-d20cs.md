@@ -26,12 +26,12 @@
     2. read data from GUI elements in RaceAndClassFragment
     - content of fragment must be stored in character by navigating to another fragment and by pressing create
     - add CharacterCreator object to Koin context and use in all fragments and activity
+  - fix import of launchFragmentInContainer
   - remove GUI components as instance variables from RaceAndClassFragment
   - check handling of back button in character creator
     - https://developer.android.com/guide/navigation/navigation-principles
     - https://developer.android.com/guide/navigation/navigation-custom-back
     - https://stackoverflow.com/questions/51043428/handling-back-button-in-android-navigation-component
-  
   - create ability scores fragment
   - complete CharacterCreator.createCharacter() see out commented code in the file
   - arrange navigation and create buttons
