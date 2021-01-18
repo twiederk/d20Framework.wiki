@@ -51,6 +51,7 @@
   -  def nav_version = "2.3.2"; implementation "androidx.navigation:navigation-fragment:$nav_version"
 - move *.doc files from d20cs to wiki
 - create attack based on equipment selected in character creation
+- use Funnels to track user activity (character creator)
 
       
     
