@@ -21,24 +21,21 @@
   - print mockup (5th edtion and d20cs)
 - analyse character creation in d20cs
 - implement ability scores fragment
-  - get CharacterCreatorEspressoTest.createCharacter_allFieldsFilledProperly_createNewCharacter() running
-    - what mocks are required by CharacterCreator
-    - can CharacterSheetActivity start with these mocks?
-  - content of fragment must be stored in character by navigating to another fragment and by pressing create
+  - convert CharacterCreateActivity to Kotlin
   - remove GUI components as instance variables from RaceAndClassFragment
-  - check handling of back button in character creator
-    - https://developer.android.com/guide/navigation/navigation-principles
-    - https://developer.android.com/guide/navigation/navigation-custom-back
-    - https://stackoverflow.com/questions/51043428/handling-back-button-in-android-navigation-component
   - create ability scores fragment
+  - content of fragment must be stored in character by navigating to another fragment and by pressing create
   - arrange navigation and create buttons
     - prev and next button above create button sharing the space equally
     - create button always at bottom using the whole width
+  - check handling of back button in character creator
+    - What happends if back buttoon is pressed on RaceAndClassFragment?
+    - https://developer.android.com/guide/navigation/navigation-principles
+    - https://developer.android.com/guide/navigation/navigation-custom-back
+    - https://stackoverflow.com/questions/51043428/handling-back-button-in-android-navigation-component
   - delete code copied from NavBasicActivity to d20cs
     - MainActivity, activity_main.xml, content_main.xml
     - rename action from first fragment to second fragment
-  - convert CharacterCreateActivity to Kotlin
-    - move extension function setToolbarSubtitle from RaceAndClassFragment to CreateCharacterActivity
 - Know-How
   - see Q&A video
 
