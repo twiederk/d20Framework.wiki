@@ -24,7 +24,6 @@
   - get CharacterCreatorEspressoTest.createCharacter_allFieldsFilledProperly_createNewCharacter() running
     - what mocks are required by CharacterCreator
     - can CharacterSheetActivity start with these mocks?
-  - fix subtitle for fragments AGAIN
   - content of fragment must be stored in character by navigating to another fragment and by pressing create
   - remove GUI components as instance variables from RaceAndClassFragment
   - check handling of back button in character creator
