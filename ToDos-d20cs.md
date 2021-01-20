@@ -19,10 +19,7 @@
 # ToDos
 - ask Mike and Simone for help (review)
   - print mockup (5th edtion and d20cs)
-- analyse character creation in d20cs
 - implement ability scores fragment
-  - convert CharacterCreateActivity to Kotlin
-  - remove GUI components as instance variables from RaceAndClassFragment
   - create ability scores fragment
   - content of fragment must be stored in character by navigating to another fragment and by pressing create
   - arrange navigation and create buttons
