@@ -21,10 +21,8 @@
   - print mockup (5th edtion and d20cs)
 - implement ability scores fragment
   - create ability scores fragment
-  - content of fragment must be stored in character by navigating to another fragment and by pressing create
-  - arrange navigation and create buttons
-    - prev and next button above create button sharing the space equally
-    - create button always at bottom using the whole width
+    - implement create button
+    - implement navigation to race and class fragment
   - check handling of back button in character creator
     - What happends if back buttoon is pressed on RaceAndClassFragment?
     - https://developer.android.com/guide/navigation/navigation-principles
