@@ -21,7 +21,7 @@
   - print mockup (5th edtion and d20cs)
 - implement ability scores fragment
   - create ability scores fragment
-    - extract duplicate code to base class
+    - move all code about MassageManager to CharacterCreatorFragment
     - implement GUI
     - implement updateCharacterData
     - implement navigation to race and class fragment
