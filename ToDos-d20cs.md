@@ -36,8 +36,6 @@
   - delete code copied from NavBasicActivity to d20cs
     - MainActivity, activity_main.xml, content_main.xml
     - rename action from first fragment to second fragment
-- Know-How
-  - see Q&A video
 
 
 
@@ -48,6 +46,7 @@
 - move *.doc files from d20cs to wiki
 - create attack based on equipment selected in character creation
 - use Funnels to track user activity (character creator)
+- fix database link in d20cs.mdb
 
       
     
