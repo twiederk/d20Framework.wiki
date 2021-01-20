@@ -21,8 +21,9 @@
   - print mockup (5th edtion and d20cs)
 - implement ability scores fragment
   - create ability scores fragment
-    - implement create button
-      - extract dublicate code to base class
+    - extract duplicate code to base class
+    - implement GUI
+    - implement updateCharacterData
     - implement navigation to race and class fragment
   - check handling of back button in character creator
     - What happends if back buttoon is pressed on RaceAndClassFragment?
