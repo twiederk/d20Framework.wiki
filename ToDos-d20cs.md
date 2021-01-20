@@ -21,7 +21,11 @@
   - print mockup (5th edtion and d20cs)
 - implement ability scores fragment
   - create ability scores fragment
-    - move all code about MassageManager to CharacterCreatorFragment
+    - CharacterCreatorFragment.onViewCreated
+      - instanciate MessageManager
+      - setClickListener of create button => createCharacter private?
+      - Does the MessageManager constructor need a reference to context?
+      - Is MessageManager needed at all?
     - implement GUI
     - implement updateCharacterData
     - implement navigation to race and class fragment
