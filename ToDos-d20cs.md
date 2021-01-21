@@ -33,6 +33,8 @@
     - https://developer.android.com/guide/navigation/navigation-principles
     - https://developer.android.com/guide/navigation/navigation-custom-back
     - https://stackoverflow.com/questions/51043428/handling-back-button-in-android-navigation-component
+- add firebase events to each fragment and to CharacterCreateActivity
+- configure funnels to track user activity
 
 
 
@@ -42,7 +44,7 @@
   -  def nav_version = "2.3.2"; implementation "androidx.navigation:navigation-fragment:$nav_version"
 - move *.doc files from d20cs to wiki
 - create attack based on equipment selected in character creation
-- use Funnels to track user activity (character creator)
+- use Funnels to track user activity before uninstalling the app
 - fix database link in d20cs.mdb
 - does the MessageManager constructor need a reference to context?
 
