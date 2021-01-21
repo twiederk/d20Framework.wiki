@@ -2,7 +2,7 @@
 + analyse use of ARG
 + analyse character creator of DnDv35, Pathfinder and other apps
 + develop mockup for own [character creation](files/CharacterCreator.pdf "Mockup of Character Creator")
-- implement one additional fragment using MAD Skills - Navigation
+- implement ability scores fragment using MAD Skills - Navigation
 + Know-How  
   - Navigation Getting Started - https://developer.android.com/guide/navigation/navigation-getting-started
   - Sample Donut App - https://github.com/android/architecture-components-samples/tree/main/MADSkillsNavigationSample
