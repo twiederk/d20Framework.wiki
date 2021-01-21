@@ -3,16 +3,6 @@
 + analyse character creator of DnDv35, Pathfinder and other apps
 + develop mockup for own [character creation](files/CharacterCreator.pdf "Mockup of Character Creator")
 - implement ability scores fragment using MAD Skills - Navigation
-+ Know-How  
-  - Navigation Getting Started - https://developer.android.com/guide/navigation/navigation-getting-started
-  - Sample Donut App - https://github.com/android/architecture-components-samples/tree/main/MADSkillsNavigationSample
-  - Test your fragments (https://developer.android.com/guide/fragments/test)
-  - MAD Skills - Navigation (https://www.youtube.com/watch?v=fiQiMy0HzsY&list=PLWz5rJ2EKKc9VpBMZUS9geQtc5RJ2RsUd)
-  - Navigating navigation by Ian Lake (https://www.youtube.com/watch?v=09qjn706ITA&t=3s)
-  - Single activity: Why, when, and how by Ian Lake (https://www.youtube.com/watch?v=2k8x8V77CrU&feature=youtu.be)
-  - Fragments: Past, present, and future (Android Dev Summit '19) by Ian Lake (https://youtu.be/RS1IACnZLy4)
-  - ViewModel Overview (https://developer.android.com/topic/libraries/architecture/viewmodel)
-  - ViewModels : A Simple Example (https://medium.com/androiddevelopers/viewmodels-a-simple-example-ed5ac416317e)
 
 
 
