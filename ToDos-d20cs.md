@@ -22,6 +22,8 @@
 - implement ability scores fragment
   - create ability scores fragment
     - implement GUI
+      - assign TextViews to baseline of EditTexts
+      - complete AbilityScoresFragmentEspressoTest.fillAbilityScores_readDataFromCharacterData_displayProperAbilitySores()
     - implement updateCharacterData
   - check handling of back button in character creator
     - What happends if back buttoon is pressed on RaceAndClassFragment?
