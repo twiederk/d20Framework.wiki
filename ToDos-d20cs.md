@@ -21,14 +21,8 @@
   - print mockup (5th edtion and d20cs)
 - implement ability scores fragment
   - create ability scores fragment
-    - CharacterCreatorFragment.onViewCreated
-      - instanciate MessageManager
-      - setClickListener of create button => createCharacter private?
-      - Does the MessageManager constructor need a reference to context?
-      - Is MessageManager needed at all?
     - implement GUI
     - implement updateCharacterData
-    - implement navigation to race and class fragment
   - check handling of back button in character creator
     - What happends if back buttoon is pressed on RaceAndClassFragment?
     - https://developer.android.com/guide/navigation/navigation-principles
@@ -45,6 +39,7 @@
 - create attack based on equipment selected in character creation
 - use Funnels to track user activity (character creator)
 - fix database link in d20cs.mdb
+- does the MessageManager constructor need a reference to context?
 
       
     
