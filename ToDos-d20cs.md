@@ -13,6 +13,8 @@
   - create ability scores fragment
     - implement rolling of ability scores with standard method (4d6)
       - implement standard method in framework (4d6)
+        - create new version/branch
+      - use framework in gui
   - check handling of back button in character creator
     - What happends if back buttoon is pressed on RaceAndClassFragment?
     - https://developer.android.com/guide/navigation/navigation-principles
