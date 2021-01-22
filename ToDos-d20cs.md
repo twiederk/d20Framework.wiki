@@ -12,10 +12,10 @@
 - implement ability scores fragment
   - create ability scores fragment
     - implement GUI
-      - assign TextViews to baseline of EditTexts
       - complete AbilityScoresFragmentEspressoTest.fillAbilityScores_readDataFromCharacterData_displayProperAbilitySores()
     - implement updateCharacterData
     - improve test of character creation on AbilityScoresFragment with typed in ability scores (10, 11, 12, 13, 14, 15)
+    - check input values for attributes (1 - 20)
     - implement rolling of ability scores with standard method (4d6)
       - implement standard method in framework (4d6)
   - check handling of back button in character creator
