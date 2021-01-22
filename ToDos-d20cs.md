@@ -11,11 +11,6 @@
   - print mockup (5th edtion and d20cs)
 - implement ability scores fragment
   - create ability scores fragment
-    - implement GUI
-      - complete AbilityScoresFragmentEspressoTest.fillAbilityScores_readDataFromCharacterData_displayProperAbilitySores()
-    - implement updateCharacterData
-    - improve test of character creation on AbilityScoresFragment with typed in ability scores (10, 11, 12, 13, 14, 15)
-    - check input values for attributes (1 - 20)
     - implement rolling of ability scores with standard method (4d6)
       - implement standard method in framework (4d6)
   - check handling of back button in character creator
@@ -26,7 +21,9 @@
 - add firebase events to each fragment and to CharacterCreateActivity
 - configure funnels to track user activity
 
-
+# Know-How
+  - https://developer.android.com/reference/android/widget/NumberPicker NumberPicker
+  - https://medium.com/@sc71/android-numberpickers-3ef535c45487 Android NumberPickers
 
 # Ideas
 - configure IntelliJ errors and warnings to 0
@@ -37,6 +34,6 @@
 - use Funnels to track user activity before uninstalling the app
 - fix database link in d20cs.mdb
 - does the MessageManager constructor need a reference to context?
-
+- Character Creator: AbilityScoresFragment use NumberPicker for attribute values
       
     
