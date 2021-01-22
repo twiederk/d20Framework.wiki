@@ -32,10 +32,13 @@
 - use properties to set version used by more than one dependency
   -  def nav_version = "2.3.2"; implementation "androidx.navigation:navigation-fragment:$nav_version"
 - move *.doc files from d20cs to wiki
-- create attack based on equipment selected in character creation
 - use Funnels to track user activity before uninstalling the app
 - fix database link in d20cs.mdb
 - does the MessageManager constructor need a reference to context?
 - Character Creator: AbilityScoresFragment use NumberPicker for attribute values
+- Character Creator: create attack based on equipment selected in character creation
+- ask Holger Trapp and Zhacrie White to join the project
+- ask Melanie to join the project after integration of DnD5e
+- DnD5e Starter Set: What is the content? Buy?
       
     
