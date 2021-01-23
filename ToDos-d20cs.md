@@ -31,8 +31,13 @@
 - use Funnels to track user activity before uninstalling the app
 - fix database link in d20cs.mdb
 - does the MessageManager constructor need a reference to context?
-- Character Creator: AbilityScoresFragment use NumberPicker for attribute values
-- Character Creator: create attack based on equipment selected in character creation
+- Character Creator
+  - AbilityScoresFragment
+    - use NumberPicker for attribute values
+    - display modifier
+    - display attribute values including racial attribute bonus
+    - display racial bonus as text
+  - create attack based on equipment selected in character creation
 - ask Holger Trapp and Zhacrie White to join the project
 - ask Melanie to join the project after integration of DnD5e
 - DnD5e Starter Set: What is the content? Buy?
