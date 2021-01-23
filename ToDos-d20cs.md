@@ -9,6 +9,7 @@
 # ToDos
 - implement ability scores fragment
   - use latest version of framework
+    - release d20framework first
   - tear down of rollDice_newRandomAbilityScores_characterDataAndGuiHoldNewAbilityScores should always be executed (finally?)
   - check handling of back button in character creator
     - What happends if back buttoon is pressed on RaceAndClassFragment?
