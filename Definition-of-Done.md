@@ -8,7 +8,7 @@
 * check test coverage
   * Class: 76% | Method: 74% | Line: 67% | Branch: 43%
 * checked code with IntelliJ code inspection (scope: noXML)
-  * Proofreading: 1.260
+  * Proofreading: 1.467
 * squashed to one commit
 * merged into master branch
   * deleted feature branch
