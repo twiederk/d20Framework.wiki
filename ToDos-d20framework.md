@@ -3,9 +3,7 @@
 
 
 # ToDos
-- DoD
-- publish
-
+- turned requirements into features of version (E:\projects\DnDFramework\Projektmanagement\d20Framework_Versions.docx)
 
 
 # Ideas
