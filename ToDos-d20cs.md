@@ -2,13 +2,13 @@
 + analyse use of ARG
 + analyse character creator of DnDv35, Pathfinder and other apps
 + develop mockup for own [character creation](files/CharacterCreator.pdf "Mockup of Character Creator")
-- implement ability scores fragment using MAD Skills - Navigation
++ implement ability scores fragment using MAD Skills - Navigation
 
 
 
 # ToDos
-- add firebase events to each fragment and to CharacterCreateActivity
-  - document new events
+- DoD
+- publish
 - configure funnels to track user activity
 - set color schema on laptop
 
