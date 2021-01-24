@@ -7,16 +7,6 @@
 
 
 # ToDos
-- implement ability scores fragment
-  - use latest version of framework
-    - release d20framework first
-  - tear down of rollDice_newRandomAbilityScores_characterDataAndGuiHoldNewAbilityScores should always be executed (finally?)
-  - check handling of back button in character creator
-    - What happends if back buttoon is pressed on RaceAndClassFragment?
-    - https://developer.android.com/guide/navigation/navigation-principles
-    - https://developer.android.com/guide/navigation/navigation-custom-back
-    - https://stackoverflow.com/questions/51043428/handling-back-button-in-android-navigation-component
-- update firebase-analytics dependency
 - add firebase events to each fragment and to CharacterCreateActivity
 - configure funnels to track user activity
 
