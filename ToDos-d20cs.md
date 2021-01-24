@@ -34,6 +34,8 @@
 - does the MessageManager constructor need a reference to context?
 - Character Creator
   - AbilityScoresFragment
+    -      Roll  Race  Score  Mod
+      Str    18    +2     20   +5
     - use NumberPicker for attribute values
     - display modifier
     - display attribute values including racial attribute bonus
