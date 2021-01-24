@@ -8,6 +8,18 @@
 
 # ToDos
 - add firebase events to each fragment and to CharacterCreateActivity
+  - add events to onResume of fragments
+       private val firebaseAnalytics: FirebaseAnalytics by inject()
+
+
+    override fun onResume() {
+        super.onResume()
+        val bundle = Bundle()
+        bundle.putString(FirebaseAnalytics.Param.SCREEN_NAME, "race_and_class_fragment")
+        bundle.putString(FirebaseAnalytics.Param.SCREEN_CLASS, "RaceAndClassFragment")
+        firebaseAnalytics.logEvent(FirebaseAnalytics.Event.SCREEN_VIEW, bundle)
+    }
+
   - document new events
 - configure funnels to track user activity
 - set color schema on laptop
