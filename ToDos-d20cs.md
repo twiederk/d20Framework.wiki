@@ -8,7 +8,9 @@
 
 # ToDos
 - add firebase events to each fragment and to CharacterCreateActivity
+  - document new events
 - configure funnels to track user activity
+- set color schema on laptop
 
 # Know-How
   - https://developer.android.com/reference/android/widget/NumberPicker NumberPicker
