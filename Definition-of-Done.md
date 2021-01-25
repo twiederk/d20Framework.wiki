@@ -31,7 +31,7 @@
   * Android: 13 warnings
   * Java 16 warnings 4 weak warnings
   * Kotlin 4 warning
-  * Proofreading 61 typos
+  * Proofreading 67 typos
   * XML 6 warnings
 * squashed to one commit
 * merged into master branch!!!
