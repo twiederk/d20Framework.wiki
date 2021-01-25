@@ -1,18 +1,10 @@
 # Requirements
-+ analyse use of ARG
-+ analyse character creator of DnDv35, Pathfinder and other apps
-+ develop mockup for own [character creation](files/CharacterCreator.pdf "Mockup of Character Creator")
-+ implement ability scores fragment using MAD Skills - Navigation
 
 
 
 # ToDos
-- publish
-- turned requirements into features of version (E:\projects\DnDFramework\Projektmanagement\d20cs_Versions.docx)
 - move ideas to backlog (E:\projects\DnDFramework\Projektmanagement\d20cs_Backlog.docx)
 - update last changes (E:\projects\DnDFramework\Marketing\PressReleases\AndroidMarket)
-- upload know-how.html to homepage
-- upload history.html to homepage
 - add effort query (E:\projects\DnDFramework\Projektmanagement\d20cs.mdb)
 - update release plan (E:\projects\DnDFramework\Marketing\Releaseplan.xlsx)
 - add new version statistics (E:\projects\DnDFramework\Vertrieb\Statistik.xlsx)
