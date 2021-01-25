@@ -4,9 +4,7 @@
 
 # ToDos
 - move ideas to backlog (E:\projects\DnDFramework\Projektmanagement\d20cs_Backlog.docx)
-- update last changes (E:\projects\DnDFramework\Marketing\PressReleases\AndroidMarket)
 - add effort query (E:\projects\DnDFramework\Projektmanagement\d20cs.mdb)
-- update release plan (E:\projects\DnDFramework\Marketing\Releaseplan.xlsx)
 - add new version statistics (E:\projects\DnDFramework\Vertrieb\Statistik.xlsx)
 - configure funnels to track user activity
 
