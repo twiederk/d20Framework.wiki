@@ -13,6 +13,7 @@
 
 
 # Ideas
+- automate steps in update test
 
       
     
