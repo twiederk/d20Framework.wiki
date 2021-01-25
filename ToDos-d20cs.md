@@ -10,8 +10,10 @@
 - publish
 - turned requirements into features of version (E:\projects\DnDFramework\Projektmanagement\d20cs_Versions.docx)
 - move ideas to backlog (E:\projects\DnDFramework\Projektmanagement\d20cs_Backlog.docx)
+- update last changes (E:\projects\DnDFramework\Marketing\PressReleases\AndroidMarket)
 - upload know-how.html to homepage
 - upload history.html to homepage
+
 - configure funnels to track user activity
 
 
