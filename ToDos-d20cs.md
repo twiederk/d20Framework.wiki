@@ -13,7 +13,9 @@
 - update last changes (E:\projects\DnDFramework\Marketing\PressReleases\AndroidMarket)
 - upload know-how.html to homepage
 - upload history.html to homepage
-
+- add effort query (E:\projects\DnDFramework\Projektmanagement\d20cs.mdb)
+- update release plan (E:\projects\DnDFramework\Marketing\Releaseplan.xlsx)
+- add new version statistics (E:\projects\DnDFramework\Vertrieb\Statistik.xlsx)
 - configure funnels to track user activity
 
 
