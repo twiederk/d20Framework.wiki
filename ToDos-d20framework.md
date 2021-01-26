@@ -1,9 +1,11 @@
 # Requirements
-- add standard method (4d6) to roll attributes 
+- reduced findings for spelling by 200
+- fix maven build
+
 
 
 # ToDos
-- turned requirements into features of version (E:\projects\DnDFramework\Projektmanagement\d20Framework_Versions.docx)
+
 
 
 # Ideas
