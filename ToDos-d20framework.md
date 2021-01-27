@@ -19,6 +19,17 @@
 
 # Ideas
 - DnD5e
+  - DnD5e: add content of player handbook
+  - release step by step (check release notes of old versions)
+  - check functionality of Fifth Edition Character App
+  - What about archetypes?
+  - What about background
+  - What about initial equipment?
+  - DnD5eRuleService
+  - Rules
+    - skills have no Rank, they have proficiency instead
+    - advantage/disadvantage roll two dice and choose one
+    - saves are based on abilities
   - add [1.level fighter](files/DnD5e/charactersheets/Serio_Custode.jpg) (human or dwarf) 
   - create character using 5th edition app
 
