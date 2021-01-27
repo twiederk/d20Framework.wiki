@@ -7,6 +7,13 @@
 # ToDos
 
 
+# Kow-How
+- https://5thsrd.org/
+- http://5e.d20srd.org/
+- https://www.5esrd.com/
+- https://dnd.wizards.com/articles/features/systems-reference-document-srd
+
+
 
 # Ideas
 - DnD5e
