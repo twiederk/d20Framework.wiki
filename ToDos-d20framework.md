@@ -17,6 +17,8 @@
 
 # Ideas
 - DnD5e
-  - add 1.level fighter (humand or dwarf)
+  - add 1.level fighter (human or dwarf) [Serio_Custode]files/DnD5e/charactersheets/Serio_Custode.jpg)
   - check character sheets, if they contain a 1.level fighter
   - create character using 5th edition app
+
+[character creation](files/CharacterCreator.pdf "Mockup of Character Creator")
