@@ -9,7 +9,7 @@
 
 # Kow-How
 - [SRD-OGL_V5.1](files/DnD5e/books/SRD-OGL_V5.1.pdf)
-- [Excel](files/DnD5e.xlsx)
+- [Excel](files/DnD5e/DnD5e.xlsx)
 - https://5thsrd.org/
 - http://5e.d20srd.org/
 - https://www.5esrd.com/
