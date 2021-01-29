@@ -7,7 +7,6 @@
 - remove CharacterListActivity.renameDnDv35Database
 
 # ToDos
-- check backlog for quick wins
 
 
 
