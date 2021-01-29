@@ -39,4 +39,8 @@
     - skills have no Rank, they have proficiency instead
     - advantage/disadvantage roll two dice and choose one
     - saves are based on abilities
+  - d20cs
+    - switch game system
+    - display message in empty tabs (coming soon)
+    - LayoutService for different GameSystems like RuleService
 
