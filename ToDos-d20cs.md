@@ -6,7 +6,19 @@
 
 ## ToDos
 - DoR
+  - create branch from master
+  - versionCode: +2
+  - versionName: 4.0.0-SNAPSHOT
 - add DnD5e as new GameSystemType
+- start app
+- display character list
+- open character
+- check all page fragments
+- concentrate on sheet fragment
+  - remove saves
+  - display saves next to attributes
+  - display number of hit dice
+  - display proficiency bonus
 
 
 
