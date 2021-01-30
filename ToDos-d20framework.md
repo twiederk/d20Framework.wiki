@@ -11,8 +11,8 @@
   - what data is missing?
     - subrace, also missing on paper sheet
     - classes
-    - racial bonus for attributes
     - background
+    - racial bonus for attributes
     - skills (ordered by attribute)
     - fighting style
     - proficiency
