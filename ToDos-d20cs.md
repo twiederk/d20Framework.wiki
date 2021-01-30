@@ -10,15 +10,6 @@
 
 
 
-# Know-How
-- https://developer.android.com/kotlin/ktx/extensions-list List of KTX extensions
-
-
-
-# Ideas
-
-
-
 # feature/firebase_event_for_roll_standard_method
 ## Requirements
 + use ktx-libs
@@ -32,3 +23,12 @@
 ## ToDos
 You recently used a password to access the repository at twiederk/CharacterSheetAndroidClient with git using git/2.21.0.windows.1.
 Basic authentication using a password to Git is deprecated and will soon no longer work. Visit https://github.blog/2020-12-15-token-authentication-requirements-for-git-operations/ for more information around suggested workarounds and removal dates.
+
+
+
+# Know-How
+- https://developer.android.com/kotlin/ktx/extensions-list List of KTX extensions
+
+
+
+# Ideas
