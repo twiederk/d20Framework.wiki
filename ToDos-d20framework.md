@@ -10,6 +10,7 @@
 - create character using 5th edition app
   - missing in d20cs
     - subrace, also missing on paper sheet
+    - racial bonus for attributes
     - background
     - skills (ordered by attribute)
     - fighting style
