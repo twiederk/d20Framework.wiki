@@ -6,19 +6,16 @@
 
 
 # ToDos
-- print [1.level fighter](files/DnD5e/charactersheets/Serio_Custode.jpg) (human or dwarf) 
-- create character using DnD5e_Character.xlsx
-  - what data is missing?
-    - subrace, also missing on paper sheet
-    - classes
-    - background
-    - racial bonus for attributes
-    - skills (ordered by attribute)
-    - fighting style
-    - proficiency
-    - hit dice
-    - save per attribute  - ignore missing DnD5e rules
-  => add classes
+- print [1.level fighter](files/DnD5e/charactersheets/Serio_Custode.jpg) (human or dwarf)
+- missing data
+  - subrace, also missing on paper sheet
+  - background
+  - racial bonus for attributes
+  - skills (ordered by attribute)
+  - fighting style
+  - proficiency
+  - hit dice
+  - save per attribute  - ignore missing DnD5e rules
 
 
 
