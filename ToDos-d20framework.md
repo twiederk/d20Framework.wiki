@@ -8,6 +8,14 @@
 # ToDos
 - print [1.level fighter](files/DnD5e/charactersheets/Serio_Custode.jpg) (human or dwarf) 
 - create character using 5th edition app
+  - missing in d20cs
+    - subrace, also missing on paper sheet
+    - background
+    - skills (ordered by attribute)
+    - fighting style
+    - proficiency
+    - hit dice
+    - save per attribute
 - create character using DnD5e_Character.xlsx
   - what data is missing?
   - ignore missing DnD5e rules
