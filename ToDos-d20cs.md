@@ -5,7 +5,6 @@
 
 
 ## ToDos
-- add DnD5e as new GameSystemType
 - start app
 - display character list
 - open character
