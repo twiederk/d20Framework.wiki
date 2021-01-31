@@ -5,6 +5,10 @@
 
 
 ## ToDos
+- replace
+    <string name="character_list_wait_create_dndv35_database">Create DnD v.3.5 Database</string> with "Create databases"
+    <string name="character_list_wait_create_pathfinder_database">Create Pathfinder Database</string> with load game systems
+
 - start app
 - display character list
 - open character
