@@ -8,9 +8,8 @@
 - replace
     <string name="character_list_wait_create_dndv35_database">Create DnD v.3.5 Database</string> with "Create databases"
     <string name="character_list_wait_create_pathfinder_database">Create Pathfinder Database</string> with "Load game systems"
-- display character list
-  - fix missing class level
 - open character
+  - fix crash
 - check all page fragments
 - concentrate on sheet fragment
   - remove saves
