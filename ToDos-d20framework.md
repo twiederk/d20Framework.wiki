@@ -1,12 +1,15 @@
 # Requirements
-- reduced findings for spelling by 200
-- fix maven build
 - DnD5e
+- fix maven build
+- reduced findings for spelling by 200
 
 
 
 # ToDos
-- print [1.level fighter](files/DnD5e/charactersheets/Serio_Custode.jpg) (human or dwarf)
+- Serio should use id:2, because id:1 is required by Belvador
+- books of DnD5e should be only part of framework and not copied to d20cs
+  => use hierachical structure for DnD5e books
+  => load books from framework (classpath) in d20cs
 - missing data
   - subrace, also missing on paper sheet
   - background
@@ -15,7 +18,8 @@
   - fighting style
   - proficiency
   - hit dice
-  - save per attribute  - ignore missing DnD5e rules
+  - save per attribute
+- ignore missing DnD5e rules
 
 
 
