@@ -13,6 +13,8 @@
   - apply Triple A
 - remove @JvmField
 - remove !!
+- avoid inheritance in TestCase use composition instead
+- try to remove src-path settings in pom.xml
 - refactorExportImportServiceTest.testImportEquipment
 - fix
   [WARNING] E:\projects\DnDFramework\Technik\workspace\d20Framework\src\test\java\com\d20charactersheet\framework\boc\service\ExportImportServiceTest.kt: (325, 9) Visibility modifiers are redundant in getter
