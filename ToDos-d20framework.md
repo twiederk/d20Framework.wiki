@@ -8,6 +8,9 @@
 # ToDos
 - fix tests
 - review all automatic conversions from Java to Kotlin
+  - use JUnit5
+  - use AssertJ
+  - apply Triple A
 - remove @JvmField
 - remove !!
 - refactorExportImportServiceTest.testImportEquipment
