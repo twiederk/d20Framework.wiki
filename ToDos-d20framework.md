@@ -13,6 +13,7 @@
   - apply Triple A
 - remove @JvmField
 - remove !!
+- fix all IntelliJ warnings
 - avoid inheritance in TestCase use composition instead
 - try to remove src-path settings in pom.xml
 - refactorExportImportServiceTest.testImportEquipment
