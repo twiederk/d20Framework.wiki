@@ -6,34 +6,7 @@
 
 
 # ToDos
-- fix all IntelliJ warnings
-- review all automatic conversions from Java to Kotlin
-  - use JUnit5
-  - use AssertJ
-  - apply Triple A
-    - CharacterTest
-    - ImportCharacterV1XmlTest
-    - ImportFactoryTest
-    - CharacterServiceTest
-    - DnDv35RuleServiceAmorClassTest
-    - DnDv35RuleServiceFeatTest
-    - DnDv35RuleServiceItemTest
-    - DnDv35RuleServiceMoneyTest
-    - DnDv35RuleServiceRollTest
-    - DnDv35RuleServiceSavingThrowTest
-    - DnDv35RuleServiceSkillTest
-    - DnDv35RuleServiceSpelllistTest
-    - DnDv35RuleServiceStatsTest
-    - DnDv35RuleServiceTestCase
-    - DnDv35RuleServiceWeaponAttackTest
-    - ExportImportServiceTest
-    - PathfinderRuleServiceSkillTest
-    - PathfinderRuleServiceSpelllistTest
-    - PathfinderRuleServiceTestCase
-    - RaceServiceTest
-    - RuleServiceTestCase
-    - XpServiceTest
-- avoid inheritance in TestCase use composition instead
+
 - try to remove src-path settings in pom.xml
 - refactorExportImportServiceTest.testImportEquipment
 - fix
@@ -68,6 +41,34 @@
 
 
 # Ideas
+- review all automatic conversions from Java to Kotlin
+  - use JUnit5
+  - use AssertJ
+  - apply Triple A
+    - CharacterTest
+    - ImportCharacterV1XmlTest
+    - ImportFactoryTest
+    - CharacterServiceTest
+    - DnDv35RuleServiceAmorClassTest
+    - DnDv35RuleServiceFeatTest
+    - DnDv35RuleServiceItemTest
+    - DnDv35RuleServiceMoneyTest
+    - DnDv35RuleServiceRollTest
+    - DnDv35RuleServiceSavingThrowTest
+    - DnDv35RuleServiceSkillTest
+    - DnDv35RuleServiceSpelllistTest
+    - DnDv35RuleServiceStatsTest
+    - DnDv35RuleServiceTestCase
+    - DnDv35RuleServiceWeaponAttackTest
+    - ExportImportServiceTest
+    - PathfinderRuleServiceSkillTest
+    - PathfinderRuleServiceSpelllistTest
+    - PathfinderRuleServiceTestCase
+    - RaceServiceTest
+    - RuleServiceTestCase
+    - XpServiceTest
+- avoid inheritance in TestCase use composition instead
+
 - DnD5e
   - add content of player handbook
   - release step by step (check release notes of old versions)
