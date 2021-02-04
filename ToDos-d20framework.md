@@ -7,10 +7,36 @@
 
 # ToDos
 - fix tests
+  - CharacterClassServiceTest
+  - DnDv35RuleServiceSpelllistTest
+  - DnDv35RuleServiceWeaponAttackTest
 - review all automatic conversions from Java to Kotlin
   - use JUnit5
   - use AssertJ
   - apply Triple A
+  - CharacterTest.kt
+  - ImportCharacterV1XmlTest.kt
+  - ImportFactoryTest.kt
+  - CharacterClassServiceTest.kt
+  - CharacterServiceTest.kt
+  - DnDv35RuleServiceAmorClassTest.kt
+  - DnDv35RuleServiceFeatTest.kt
+  - DnDv35RuleServiceItemTest.kt
+  - DnDv35RuleServiceMoneyTest.kt
+  - DnDv35RuleServiceRollTest.kt
+  - DnDv35RuleServiceSavingThrowTest.kt
+  - DnDv35RuleServiceSkillTest.kt
+  - DnDv35RuleServiceSpelllistTest.kt
+  - DnDv35RuleServiceStatsTest.kt
+  - DnDv35RuleServiceTestCase.kt
+  - DnDv35RuleServiceWeaponAttackTest.kt
+  - ExportImportServiceTest.kt
+  - PathfinderRuleServiceSkillTest.kt
+  - PathfinderRuleServiceSpelllistTest.kt
+  - PathfinderRuleServiceTestCase.kt
+  - RaceServiceTest.kt
+  - RuleServiceTestCase.kt
+  - XpServiceTest.kt
 - remove @JvmField
 - remove !!
 - fix all IntelliJ warnings
