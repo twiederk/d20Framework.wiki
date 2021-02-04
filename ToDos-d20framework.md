@@ -6,7 +6,6 @@
 
 
 # ToDos
-- remove @JvmField
 - remove !!
 - fix all IntelliJ warnings
 - review all automatic conversions from Java to Kotlin
