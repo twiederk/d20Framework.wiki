@@ -6,9 +6,6 @@
 
 
 # ToDos
-- fix tests
-  - DnDv35RuleServiceSpelllistTest
-  - DnDv35RuleServiceWeaponAttackTest
 - remove @JvmField
 - remove !!
 - fix all IntelliJ warnings
