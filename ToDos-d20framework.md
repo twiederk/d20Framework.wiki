@@ -1,11 +1,13 @@
 # Requirements
 - DnD5e
-- fix maven build
-- reduced findings for spelling by 200
+- reduced findings for spelling by 50
 
 
 
 # ToDos
+- turn requirements into features of version (E:\projects\DnDFramework\Projektmanagement\d20Framework_Versions.docx)
+  - Fixed maven build.
+  - Added Serio Custode (1.level fighter) to DnD5e.
 - Serio should use id:2, because id:1 is required by Belvador
 - books of DnD5e should be only part of framework and not copied to d20cs
   => use hierachical structure for DnD5e books
