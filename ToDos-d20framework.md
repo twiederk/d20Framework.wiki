@@ -5,7 +5,6 @@
 
 
 # ToDos
-- Serio should use id:2, because id:1 is required by Belvador
 - books of DnD5e should be only part of framework and not copied to d20cs
   => use hierachical structure for DnD5e books
   => load books from framework (classpath) in d20cs
