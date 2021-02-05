@@ -6,13 +6,6 @@
 
 
 # ToDos
-
-- try to remove src-path settings in pom.xml
-- refactorExportImportServiceTest.testImportEquipment
-- fix
-  [WARNING] E:\projects\DnDFramework\Technik\workspace\d20Framework\src\test\java\com\d20charactersheet\framework\boc\service\ExportImportServiceTest.kt: (325, 9) Visibility modifiers are redundant in getter
-  [WARNING] E:\projects\DnDFramework\Technik\workspace\d20Framework\src\test\java\com\d20charactersheet\framework\boc\service\RaceServiceTest.kt: (74, 9) Visibility modifiers are redundant in getter
-
 - Serio should use id:2, because id:1 is required by Belvador
 - books of DnD5e should be only part of framework and not copied to d20cs
   => use hierachical structure for DnD5e books
