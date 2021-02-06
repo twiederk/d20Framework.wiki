@@ -6,6 +6,7 @@
 
 # ToDos
 - add calculation of proficiency to RuleService
+  - follow ISP - Interface Segregation Principle in RuleService
 - store inspections noXMLandSQL in project src/test/resources/analysis
 - books of DnD5e should be only part of framework and not copied to d20cs
   => use hierachical structure for DnD5e books
@@ -29,6 +30,7 @@
 - http://5e.d20srd.org/
 - https://www.5esrd.com/
 - https://dnd.wizards.com/articles/features/systems-reference-document-srd
+- https://roll20.net/compendium/dnd5e/Character%20Advancement#content
 
 
 
