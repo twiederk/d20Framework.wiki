@@ -5,6 +5,7 @@
 
 
 # ToDos
+- add calculation of proficiency to RuleService
 - store inspections noXMLandSQL in project src/test/resources/analysis
 - books of DnD5e should be only part of framework and not copied to d20cs
   => use hierachical structure for DnD5e books
@@ -15,7 +16,6 @@
   - racial bonus for attributes
   - skills (ordered by attribute)
   - fighting style
-  - proficiency
   - hit dice
   - save per attribute
 - ignore missing DnD5e rules
