@@ -6,10 +6,11 @@
 
 ## ToDos
 - sheet fragment
+  - display proficiency bonus
   - remove saves
   - display saves next to attributes
   - display number of hit dice
-  - display proficiency bonus
+
 
 
 
