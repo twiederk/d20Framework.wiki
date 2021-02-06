@@ -5,7 +5,11 @@
 
 
 # ToDos
+- Is RuleService.getName() required by d20cs or d20fw?
 - apply Interface Segregation Principle in RuleService
+  - DnD5eRuleServiceImpl needs which methods of AbstractRuleService, RuleService
+  - narrow RuleService step by step
+- remove from RuleService implementations?
 - store inspections noXMLandSQL in project src/test/resources/analysis
 - books of DnD5e should be only part of framework and not copied to d20cs
   => use hierachical structure for DnD5e books
