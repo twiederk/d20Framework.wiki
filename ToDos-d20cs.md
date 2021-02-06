@@ -5,10 +5,7 @@
 
 
 ## ToDos
-- open character
-  - fix crash
-- check all page fragments
-- concentrate on sheet fragment
+- sheet fragment
   - remove saves
   - display saves next to attributes
   - display number of hit dice
