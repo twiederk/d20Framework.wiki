@@ -17,15 +17,13 @@
 ## Requirements
 + use ktx-libs
 + add firebase event if attribute values are rolled
-- fix GitHub access
++ fix GitHub access
 - configure Android Studio errors and warnings to 0
 - automate steps in update test
 
 
 
 ## ToDos
-You recently used a password to access the repository at twiederk/CharacterSheetAndroidClient with git using git/2.21.0.windows.1.
-Basic authentication using a password to Git is deprecated and will soon no longer work. Visit https://github.blog/2020-12-15-token-authentication-requirements-for-git-operations/ for more information around suggested workarounds and removal dates.
 
 
 
