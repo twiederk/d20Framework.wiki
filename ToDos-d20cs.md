@@ -9,8 +9,11 @@
 ## ToDos
 - sheet fragment
   - display proficiency bonus
-    - display proficiency bonus only for DnD5e
-    - display BAB, CMB/Grapple, CMD not for DnD5e
+    - hide proficiency bonus for other systems than DnD5e
+      - hide whole row in combat panel
+      - check display even and add rows
+    - move duplicated code to abstract class
+    - hide BAB, CMB/Grapple, CMD for DnD5e
     - extract content of page_sheet_combat.xml to separate xml file and include it in different layouts for w800
     - display proficiency bonus with plus sign
     - add Espresso tests for proficiency bonus
