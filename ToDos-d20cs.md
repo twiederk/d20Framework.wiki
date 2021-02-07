@@ -9,6 +9,8 @@
 ## ToDos
 - sheet fragment
   - display proficiency bonus
+    - extract content of page_sheet_combat.xml to separate xml file and include it in different layouts for w800
+    - remove BAB, CMB/Grapple, CMD
   - remove saves
   - display saves next to attributes
   - display number of hit dice
