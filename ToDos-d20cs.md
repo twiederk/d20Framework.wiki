@@ -20,6 +20,7 @@
     - display proficiency bonus with plus sign
     - add Espresso tests for proficiency bonus
     - add unit tests for CombatPanel
+    - replace TableLayout with ConstraintLayout
   - remove saves
   - display saves next to attributes
   - display number of hit dice
