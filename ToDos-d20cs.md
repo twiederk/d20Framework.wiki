@@ -1,10 +1,8 @@
 # feature/DnD5e
 ## Requirements
 - DnD5e
-- Remove one method GameSystemType.getName() or RuleService().getName()
-  - pathfinder: both are the same; DnDv35: RuleService is shorter version
-  - RuleService().getName() used by title of character list
-  - GameSystemType.getName() used by firebase user properties
++ Remove one method GameSystemType.getName() or RuleService().getName()
+
 
 
 
