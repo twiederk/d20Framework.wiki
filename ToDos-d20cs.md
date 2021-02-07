@@ -10,13 +10,16 @@
 - sheet fragment
   - display proficiency bonus
     - hide proficiency bonus for other systems than DnD5e
+      - move duplicated code to abstract class
+      - abstract class should offer convenience methods: setText, hide/show
       - hide whole row in combat panel
-      - check display even and add rows
-    - move duplicated code to abstract class
+      - check display of even and add rows
+    - add SheetPanelFactory to Koin context
     - hide BAB, CMB/Grapple, CMD for DnD5e
     - extract content of page_sheet_combat.xml to separate xml file and include it in different layouts for w800
     - display proficiency bonus with plus sign
     - add Espresso tests for proficiency bonus
+    - add unit tests for CombatPanel
   - remove saves
   - display saves next to attributes
   - display number of hit dice
