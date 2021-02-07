@@ -9,8 +9,9 @@
 ## ToDos
 - sheet fragment
   - display proficiency bonus
+    - display proficiency bonus only for DnD5e
+    - display BAB, CMB/Grapple, CMD not for DnD5e
     - extract content of page_sheet_combat.xml to separate xml file and include it in different layouts for w800
-    - remove BAB, CMB/Grapple, CMD
   - remove saves
   - display saves next to attributes
   - display number of hit dice
