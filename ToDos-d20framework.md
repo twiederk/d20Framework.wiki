@@ -8,6 +8,7 @@
 - apply Interface Segregation Principle in RuleService
   - Which methods are required by DnD5eRuleServiceImpl from AbstractRuleService, RuleService
   - narrow RuleService step by step
+  - move calculateProficiencyBonus from RuleService to DnD5eRuleServie
 - store inspections noXMLandSQL in project src/test/resources/analysis
 - books of DnD5e should be only part of framework and not copied to d20cs
   => use hierachical structure for DnD5e books
