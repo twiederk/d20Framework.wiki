@@ -44,6 +44,8 @@
 
 # Know-How
 - https://developer.android.com/kotlin/ktx/extensions-list List of KTX extensions
+- https://developer.android.com/jetpack/compose
+- https://developer.android.com/courses/pathways/compose
 
 
 
