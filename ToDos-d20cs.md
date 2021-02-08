@@ -11,7 +11,6 @@
   - display proficiency bonus
     - hide proficiency bonus for other systems than DnD5e
       - abstract class should offer convenience methods: setText, hide/show
-      - hide whole row in combat panel
       - check display of even and add rows
     - add SheetPanelFactory to Koin context
     - hide BAB, CMB/Grapple, CMD for DnD5e
