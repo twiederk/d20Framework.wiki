@@ -9,12 +9,9 @@
 ## ToDos
 - sheet fragment
   - display proficiency bonus
-    - hide proficiency bonus for other systems than DnD5e
-      - abstract class should offer convenience methods: setText, hide/show
-      - check display of even and add rows
+    - check display of even and add rows
     - add SheetPanelFactory to Koin context
     - hide BAB, CMB/Grapple, CMD for DnD5e
-    - extract content of page_sheet_combat.xml to separate xml file and include it in different layouts for w800
     - add unit tests for CombatPanel
     - replace TableLayout with ConstraintLayout
   - remove saves
