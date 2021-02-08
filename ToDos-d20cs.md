@@ -10,7 +10,6 @@
 - sheet fragment
   - display proficiency bonus
     - hide proficiency bonus for other systems than DnD5e
-      - move duplicated code to abstract class
       - abstract class should offer convenience methods: setText, hide/show
       - hide whole row in combat panel
       - check display of even and add rows
