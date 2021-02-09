@@ -9,7 +9,6 @@
 ## ToDos
 - sheet fragment
   - display proficiency bonus
-    - check display of even and add rows
     - add SheetPanelFactory to Koin context
     - hide BAB, CMB/Grapple, CMD for DnD5e
     - add unit tests for CombatPanel
