@@ -10,11 +10,9 @@
 
 ## ToDos
 - sheet fragment
-  - remove saves
   - display saves next to attributes
   - display number of hit dice
 - remove cmb and cmd from CombatEditActivity
-- move SheetPageFragment.setCombatOnClickListener to CombatPanel
 
 
 
