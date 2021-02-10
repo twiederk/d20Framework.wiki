@@ -13,6 +13,7 @@
   - display saves next to attributes
   - display number of hit dice
 - remove cmb and cmd from CombatEditActivity
+- add Appearance-, Money- and AbilitiesPanel to SheetPageFragment
 
 
 
