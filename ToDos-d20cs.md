@@ -18,14 +18,11 @@
 
 # feature/firebase_event_for_roll_standard_method
 ## Requirements
-+ use ktx-libs
-+ add firebase event if attribute values are rolled
-+ fix GitHub access
 
 
 
 ## ToDos
-- DoD
+- release
 
 
 
