@@ -13,6 +13,7 @@
   - remove saves
   - display saves next to attributes
   - display number of hit dice
+- move SheetPageFragment.setCombatOnClickListener to CombatPanel
 
 
 
