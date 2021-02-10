@@ -11,8 +11,8 @@
   - move calculateProficiencyBonus from RuleService to DnD5eRuleServie
 - store inspections noXMLandSQL in project src/test/resources/analysis
 - books of DnD5e should be only part of framework and not copied to d20cs
-  => use hierachical structure for DnD5e books
-  => load books from framework (classpath) in d20cs
+  - => use hierachical structure for DnD5e books
+  - => load books from framework (classpath) in d20cs
 - missing data
   - subrace, also missing on paper sheet
   - background
