@@ -76,7 +76,7 @@
   - Rules
     - skills have no Rank, they have proficiency instead
     - advantage/disadvantage roll two dice and choose one
-    - saves are based on abilities
+    - saves are based on abilities and class. This requires additional column in class table
   - d20cs
     - switch game system
     - display message in empty tabs (coming soon)
