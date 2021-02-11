@@ -11,9 +11,7 @@
 ## ToDos
 - remove cmb and cmd from CombatEditActivity
 - SheetPageFragment
-  - display saves next to attributes
   - display number of hit dice
-- add Appearance-, Money- and AbilitiesPanel to SheetPageFragment
 
 
 
@@ -35,3 +33,6 @@
 
 
 # Ideas
+- SheetPageFragment
+  - display saves next to attributes
+  - add Appearance-, Money- and AbilitiesPanel to SheetPageFragment
