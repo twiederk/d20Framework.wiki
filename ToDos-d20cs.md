@@ -10,6 +10,8 @@
 
 ## ToDos
 - remove cmb and cmd from CombatEditActivity
+  - save cmb and cmd only for DnDv35 not for DnD5e
+  - create AbstractCombatEditPanel to apply DRY to DnD5eCombatEditPanel and DnDv35CombatEditPanel
 - SheetPageFragment
   - display number of hit dice
 
