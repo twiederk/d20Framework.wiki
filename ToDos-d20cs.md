@@ -9,10 +9,6 @@
 
 
 ## ToDos
-- remove cmb and cmd from CombatEditActivity
-  - create AbstractCombatEditPanel to apply DRY to DnD5eCombatEditPanel and DnDv35CombatEditPanel
-- SheetPageFragment
-  - display number of hit dice
 
 
 
@@ -35,5 +31,6 @@
 
 # Ideas
 - SheetPageFragment
+  - display number of hit dice
   - display saves next to attributes
   - add Appearance-, Money- and AbilitiesPanel to SheetPageFragment
