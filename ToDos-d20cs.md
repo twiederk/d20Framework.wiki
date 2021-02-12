@@ -9,6 +9,8 @@
 
 
 ## ToDos
+- books of DnD5e should be only part of framework and not copied to d20cs
+  - => load books from framework (classpath) in d20cs
 
 
 
