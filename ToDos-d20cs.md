@@ -34,3 +34,6 @@
   - display number of hit dice
   - display saves next to attributes
   - add Appearance-, Money- and AbilitiesPanel to SheetPageFragment
+- use jetpack compose
+  - fragments of character creator
+  - CombatPanel, CombatEditPanel, SavePanel
