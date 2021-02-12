@@ -1,27 +1,11 @@
 # Requirements
 - DnD5e
 - reduced findings for spelling by 50
+- store inspections noXMLandSQL in project src/test/resources/analysis
 
 
 
 # ToDos
-- apply Interface Segregation Principle in RuleService
-  - Which methods are required by DnD5eRuleServiceImpl from AbstractRuleService, RuleService
-  - narrow RuleService step by step
-  - move calculateProficiencyBonus from RuleService to DnD5eRuleServie
-- store inspections noXMLandSQL in project src/test/resources/analysis
-- books of DnD5e should be only part of framework and not copied to d20cs
-  - => use hierachical structure for DnD5e books
-  - => load books from framework (classpath) in d20cs
-- missing data
-  - subrace, also missing on paper sheet
-  - background
-  - racial bonus for attributes
-  - skills (ordered by attribute)
-  - fighting style
-  - hit dice
-  - save per attribute
-- ignore missing DnD5e rules
 
 
 
@@ -81,4 +65,19 @@
     - switch game system
     - display message in empty tabs (coming soon)
     - LayoutService for different GameSystems like RuleService
+  - apply Interface Segregation Principle in RuleService
+    - Which methods are required by DnD5eRuleServiceImpl from AbstractRuleService, RuleService
+    - narrow RuleService step by step
+    - move calculateProficiencyBonus from RuleService to DnD5eRuleServie
+  - books of DnD5e should be only part of framework and not copied to d20cs
+    - => use hierachical structure for DnD5e books
+    - => load books from framework (classpath) in d20cs
+  - missing data
+    - subrace, also missing on paper sheet
+    - background
+    - racial bonus for attributes
+    - skills (ordered by attribute)
+    - fighting style
+    - hit dice
+    - save per attribute
 
