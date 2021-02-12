@@ -8,7 +8,6 @@
 # ToDos
 - books of DnD5e should be only part of framework and not copied to d20cs
   - => use hierachical structure for DnD5e books
-  - => load books from framework (classpath) in d20cs
 - add race abilites
   - Dwarf
   - Elf
