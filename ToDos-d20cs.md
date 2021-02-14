@@ -1,6 +1,7 @@
 # feature/DnD5e
 ## Requirements
 + Remove one method GameSystemType.getName() or RuleService().getName()
+- update Gradle Plugin
 - DnD5e
 - configure Android Studio errors and warnings to 0
 - automate steps in update test
