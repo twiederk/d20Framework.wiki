@@ -12,9 +12,20 @@
 ## ToDos
 - books of DnD5e should be only part of framework and not copied to d20cs
   - => load books from framework (classpath) in d20cs
-  - DnD5e use scripts from framework => String[] createScripts
-  - DnDv35 and Pathfinder use scripts from d20cs => int[] createScripts
   - => create DatabaseCreator.create() for DnD35/Pathfinder and DnD5e using different inputs for createScripts (String[] or int[])
+    - create branch bug/dead_end
+    - rollback to solution with String[] only
+      - fix names of dndv35 scripts
+      - check if its running or not
+    - open DBHelper for diffrent script resources
+      - interface ScriptResource { load(context: Context) : InputStream }
+        - ClasspathScriptResource
+        - RawScriptResource
+      - GameSystemType
+        - List<ScriptResource> createScripts
+      - remove private static classes in GameSystemType
+      - replaye GameSystemType enum with normal class
+
   - remove scripts loaded form framework
     - create_database.sql
     - dnd5e_phb_data.sql
