@@ -42,3 +42,4 @@
 - use jetpack compose
   - fragments of character creator
   - CombatPanel, CombatEditPanel, SavePanel
+- use Dependabot https://github.com/marketplace/dependabot-preview
