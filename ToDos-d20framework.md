@@ -6,14 +6,20 @@
 
 
 # ToDos
-- add race abilites
-  - Dwarf
-  - Elf
-  - Gnome
-  - Half-Elf
-  - Half-Orc
-  - Halfling
-  - Tiefling
+- add class abilites
+  - Barbarian
+  - Bard
+  - Cleric
+  - Druid
+  - Fighter
+  - Monk
+  - Paladin
+  - Ranger
+  - Rogue
+  - Sorcerer
+  - Warlock
+  - Wizard
+
 
 
 
