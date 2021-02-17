@@ -6,19 +6,8 @@
 
 
 # ToDos
-- add class abilites
-  - Barbarian
-  - Bard
-  - Cleric
-  - Druid
-  - Fighter
-  - Monk
-  - Paladin
-  - Ranger
-  - Rogue
-  - Sorcerer
-  - Warlock
-  - Wizard
+- DoD
+- release
 
 
 
@@ -65,6 +54,19 @@
 
 - DnD5e
   - add content of player handbook
+  - add class abilites
+    - Barbarian
+    - Bard
+    - Cleric
+    - Druid
+    - Fighter
+    - Monk
+    - Paladin
+    - Ranger
+    - Rogue
+    - Sorcerer
+    - Warlock
+    - Wizard
   - release step by step (check release notes of old versions)
   - check functionality of 5th edition character cpp
   - What about archetypes?
