@@ -10,8 +10,6 @@
 
 
 ## ToDos
-- remove private static classes in GameSystemType
-- replace GameSystemType enum with normal class
 - test app update manually
 - test if DnDv35 runs with ClasspathScriptResources
 
@@ -43,3 +41,4 @@
   - fragments of character creator
   - CombatPanel, CombatEditPanel, SavePanel
 - use Dependabot https://github.com/marketplace/dependabot-preview
+- replace GameSystemType enum with normal class
