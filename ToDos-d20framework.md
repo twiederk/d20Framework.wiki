@@ -1,6 +1,9 @@
 # Requirements
-+ DnD5e (race, race_abilities, class, character, character_class_level)
-+ store inspections noXMLandSQL in project src/test/resources/analysis
++ Added DnD5e with tables race, race_abilities, class, character and character_class_level
++ Added character Serio Custode (1st level fighter) for testing
++ Added RuleService.calculateProficiencyBonus
++ Stored inspections noXMLandSQL in project src/test/resources/analysis
+
 
 
 
