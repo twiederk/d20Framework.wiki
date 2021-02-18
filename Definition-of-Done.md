@@ -13,7 +13,7 @@
   * deleted feature branch
 * released version from master branch  (remove -SNAPSHOT from version in pom.xml)
 * pushed to GitHub
-* turned requirements into features of version (E:\projects\DnDFramework\Projektmanagement\d20Framework_Versions.docx)
+* turned requirements into features of version (C:\Daten\projects\DnDFramework\Projektmanagement\d20Framework_Versions.docx)
 * maven install
 * send Know-How links to OnlineKnowHowList project
 * move ideas to backlog (E:\projects\DnDFramework\Projektmanagement\d20Framework_Backlog.docx)
