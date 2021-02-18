@@ -1,7 +1,6 @@
 # Requirements
-- DnD5e
-- reduced findings for spelling by 50
-- store inspections noXMLandSQL in project src/test/resources/analysis
++ DnD5e (race, race_abilities, class, character, character_class_level)
++ store inspections noXMLandSQL in project src/test/resources/analysis
 
 
 
