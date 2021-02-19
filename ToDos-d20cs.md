@@ -12,7 +12,8 @@
 
 
 ## ToDos
-- switch game system
+- show "coming soon" in not supported fragments
+  - open CharacterSheetActivity (SectionsPagerAdapter) to suppport CommingSoonFragment
 - test app update manually
 - test if DnDv35 runs with ClasspathScriptResources
 
