@@ -12,7 +12,7 @@
 
 
 ## ToDos
-- add Belvador as character
+- switch game system
 - test app update manually
 - test if DnDv35 runs with ClasspathScriptResources
 
