@@ -1,17 +1,18 @@
 # feature/DnD5e
 ## Requirements
-+ Remove one method GameSystemType.getName() or RuleService().getName()
 + update Gradle Plugin
 - DnD5e
+  - PageFragments: Sheet and Race Abilities (race, race_abilities, class)
+  - Character: Belvador the Summoner (character and character_class_level)
+  - switch game system
+  - show "coming soon" in not supported fragments
 - configure Android Studio errors and warnings to 0
 - automate steps in update test
 
 
 
-
 ## ToDos
-- switch game system
-- show "coming soon" in not supported fragments
+- add Belvador as character
 - test app update manually
 - test if DnDv35 runs with ClasspathScriptResources
 
