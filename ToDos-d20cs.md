@@ -17,6 +17,7 @@
   - find proper name for SectionsPagerAdapter and FragmentStatePagerAdapterFactory
   - add Espresso test for ComingSoonPageFragment
   - add grey background to ComingSoonPageFragment
+  - convert SectionsPagerAdapter to Kotlin
 - test app update manually
 - test if DnDv35 runs with ClasspathScriptResources
 
