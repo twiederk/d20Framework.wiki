@@ -13,7 +13,6 @@
 
 ## ToDos
 - show "coming soon" in not supported fragments
-  - open CharacterSheetActivity (SectionsPagerAdapter) to suppport CommingSoonFragment
   - find proper name for SectionsPagerAdapter and FragmentStatePagerAdapterFactory
   - add Espresso test for ComingSoonPageFragment
   - add grey background to ComingSoonPageFragment
