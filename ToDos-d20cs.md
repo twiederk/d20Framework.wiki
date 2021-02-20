@@ -46,3 +46,7 @@
   - CombatPanel, CombatEditPanel, SavePanel
 - use Dependabot https://github.com/marketplace/dependabot-preview
 - replace GameSystemType enum with normal class
+- update Fragment handling in CharacterSheetActivity
+  - replace deprecated FragmentStatePagerAdapter with FragmentStateAdapter
+  - replace ViewPager with ViewPager2
+  - use TabLayoutMediator
