@@ -14,7 +14,8 @@
 ## ToDos
 - show "coming soon" in not supported fragments
   - open CharacterSheetActivity (SectionsPagerAdapter) to suppport CommingSoonFragment
-  - ass Espresso test for ComingSoonPageFragment
+  - add Espresso test for ComingSoonPageFragment
+  - add grey background to ComingSoonPageFragment
 - test app update manually
 - test if DnDv35 runs with ClasspathScriptResources
 
