@@ -1,7 +1,7 @@
 # feature/DnD5e
 ## Requirements
 + update Gradle Plugin
-- DnD5e
++ DnD5e
   + PageFragments: Sheet and Race Abilities (race, race_abilities, class)
   + Character: Belvador the Summoner (character and character_class_level)
   + switch game system
@@ -12,12 +12,11 @@
 
 
 ## ToDos
+- configure Android Studio errors and warnings to 0
+
 - update play store description
 - update function description on index.html 
-
-- update dependencies
 - test app update manually
-- test if DnDv35 runs with ClasspathScriptResources
 
 
 
@@ -53,3 +52,4 @@
   - replace ViewPager with ViewPager2
   - use TabLayoutMediator
 - open new installation with DnD5e (change PreferenceServiceImpl.java:46)
+- test if DnDv35 runs with ClasspathScriptResources
