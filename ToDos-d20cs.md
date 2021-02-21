@@ -14,7 +14,7 @@
 ## ToDos
 - update play store description
 - update function description on index.html 
-- open new installation with DnD5e
+
 - update dependencies
 - test app update manually
 - test if DnDv35 runs with ClasspathScriptResources
@@ -52,3 +52,4 @@
   - replace deprecated FragmentStatePagerAdapter with FragmentStateAdapter
   - replace ViewPager with ViewPager2
   - use TabLayoutMediator
+- open new installation with DnD5e (change PreferenceServiceImpl.java:46)
