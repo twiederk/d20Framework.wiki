@@ -5,18 +5,17 @@
   + PageFragments: Sheet and Race Abilities (race, race_abilities, class)
   + Character: Belvador the Summoner (character and character_class_level)
   + switch game system
-  - show "coming soon" in not supported fragments
+  + show "coming soon" in not supported fragments
 - configure Android Studio errors and warnings to 0
 - automate steps in update test
 
 
 
 ## ToDos
-- show "coming soon" in not supported fragments
-  - find proper name for SectionsPagerAdapter and FragmentStatePagerAdapterFactory
-  - add Espresso test for ComingSoonPageFragment
-  - add grey background to ComingSoonPageFragment
-  - convert SectionsPagerAdapter to Kotlin
+- update play store description
+- update function description on index.html 
+- open new installation with DnD5e
+- update dependencies
 - test app update manually
 - test if DnDv35 runs with ClasspathScriptResources
 
