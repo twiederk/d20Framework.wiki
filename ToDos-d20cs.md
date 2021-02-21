@@ -6,14 +6,19 @@
   + Character: Belvador the Summoner (character and character_class_level)
   + switch game system
   + show "coming soon" in not supported fragments
+  - add splash screen to choose game system at start up
 - configure Android Studio errors and warnings to 0
 - automate steps in update test
 
 
 
 ## ToDos
-- configure Android Studio errors and warnings to 0
-
+- DnD5e: put all implemented tabs at start and then all ComingSoonPageFragments
+- PageFragment should know its name
+- Add "splash screen" to choose game system for new installations
+  - Describe included books
+  - Explain switch game system
+  - Explain preferences- configure Android Studio errors and warnings to 0
 - update play store description
 - update function description on index.html 
 - test app update manually
