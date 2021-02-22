@@ -17,10 +17,19 @@
 - Add "splash screen" to choose game system for new installations
   - Describe included books
   - Explain switch game system
-  - Explain preferences- configure Android Studio errors and warnings to 0
+  - Explain preferences
 - update play store description
 - update function description on index.html 
-- test app update manually
+- manual tests
+  - new installation
+    - => display GameSystemSelector
+    - => DnD5e contains Belvador
+  - update 
+    - => display release notes
+    - => DnD5e contains Belvador
+  - existing
+    - => DnD5e contains Belvador
+- fix typo in 'My good old quaterstaff' in all game systems and all excel and sql files
 
 
 
