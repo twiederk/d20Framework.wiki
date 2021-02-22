@@ -13,11 +13,11 @@
 
 
 ## ToDos
-- PageFragment should know its name
 - Add "splash screen" to choose game system for new installations
   - Describe included books
   - Explain switch game system
   - Explain preferences
+- PageFragment should know its name
 - update play store description
 - update function description on index.html 
 - manual tests
