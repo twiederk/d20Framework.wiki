@@ -13,7 +13,6 @@
 
 
 ## ToDos
-- DnD5e: put all implemented tabs at start and then all ComingSoonPageFragments
 - PageFragment should know its name
 - Add "splash screen" to choose game system for new installations
   - Describe included books
