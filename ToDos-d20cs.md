@@ -14,8 +14,11 @@
 
 ## ToDos
 - Add "splash screen" to choose game system for new installations
+  - test layout with Espresso
+  - remove all references to release notes from GameSystemSelector
+  - implement OnClickListeners for all buttons
+  - should GameSystemSelector of lay fab?
   - Describe included books
-  - Explain switch game system
   - Explain preferences
 - PageFragment should know its name
 - update play store description
