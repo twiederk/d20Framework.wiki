@@ -15,9 +15,10 @@
 ## ToDos
 - Add "splash screen" to choose game system for new installations
   - test layout with Espresso
+  - test layout in landscape mode
   - remove all references to release notes from GameSystemSelector
   - implement OnClickListeners for all buttons
-  - should GameSystemSelector of lay fab?
+  - should GameSystemSelector overlay fab?
   - Describe included books
   - Explain preferences
 - PageFragment should know its name
