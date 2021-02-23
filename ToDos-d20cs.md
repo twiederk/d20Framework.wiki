@@ -15,7 +15,12 @@
 ## ToDos
 - Add "splash screen" to choose game system for new installations
   - fix unit tests
+    - git bisect start
+    - git bisect good <hash>
+    - git bisect bad HEAD
+    - git bisect good/bad (Commits mit good/bad bewerten)
   - DRY: OnClickListeners
+    - use it instead of view 
   - implement tests for OnClickListeners
 - move all code of release notes from CharacterListLayout to ReleaseNotes
 - PageFragment should know its name
@@ -68,5 +73,6 @@
 - open new installation with DnD5e (change PreferenceServiceImpl.java:46)
 - test if DnDv35 runs with ClasspathScriptResources
 - GameSystemSelector
-  - Describe included books
-  - Explain preferences
+  - describe included books
+  - explain preferences
+  - get rid of dependency to activity
