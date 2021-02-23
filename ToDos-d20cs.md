@@ -14,6 +14,7 @@
 
 ## ToDos
 - Add "splash screen" to choose game system for new installations
+  - fix unit tests
   - DRY: OnClickListeners
   - implement tests for OnClickListeners
 - move all code of release notes from CharacterListLayout to ReleaseNotes
