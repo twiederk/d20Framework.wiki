@@ -14,13 +14,9 @@
 
 ## ToDos
 - Add "splash screen" to choose game system for new installations
-  - test layout with Espresso
-  - test layout in landscape mode
-  - remove all references to release notes from GameSystemSelector
-  - implement OnClickListeners for all buttons
-  - should GameSystemSelector overlay fab?
-  - Describe included books
-  - Explain preferences
+  - DRY: OnClickListeners
+  - implement tests for OnClickListeners
+- move all code of release notes from CharacterListLayout to ReleaseNotes
 - PageFragment should know its name
 - update play store description
 - update function description on index.html 
@@ -70,3 +66,6 @@
   - use TabLayoutMediator
 - open new installation with DnD5e (change PreferenceServiceImpl.java:46)
 - test if DnDv35 runs with ClasspathScriptResources
+- GameSystemSelector
+  - Describe included books
+  - Explain preferences
