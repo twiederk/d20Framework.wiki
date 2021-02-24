@@ -66,3 +66,4 @@
   - describe included books
   - explain preferences
   - get rid of dependency to activity
+- check code duplication
