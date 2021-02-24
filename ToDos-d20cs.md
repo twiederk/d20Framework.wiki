@@ -6,26 +6,13 @@
   + Character: Belvador the Summoner (character and character_class_level)
   + switch game system
   + show "coming soon" in not supported fragments
-  - add splash screen to choose game system at start up
-- configure Android Studio errors and warnings to 0
+  + add splash screen to choose game system at start up
 - automate steps in update test
 
 
 
 ## ToDos
-- Add "splash screen" to choose game system for new installations
-  - fix unit tests
-    - git bisect start
-    - git bisect good <hash>
-    - git bisect bad HEAD
-    - git bisect good/bad (Commits mit good/bad bewerten)
-  - DRY: OnClickListeners
-    - use it instead of view 
-  - implement tests for OnClickListeners
-- move all code of release notes from CharacterListLayout to ReleaseNotes
 - PageFragment should know its name
-- update play store description
-- update function description on index.html 
 - manual tests
   - new installation
     - => display GameSystemSelector
@@ -36,6 +23,8 @@
   - existing
     - => DnD5e contains Belvador
 - fix typo in 'My good old quaterstaff' in all game systems and all excel and sql files
+- update play store description
+- update function description on index.html 
 
 
 
@@ -57,6 +46,7 @@
 
 
 # Ideas
+- configure Android Studio errors and warnings to 0
 - SheetPageFragment
   - display number of hit dice
   - display saves next to attributes
