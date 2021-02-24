@@ -12,7 +12,6 @@
 
 
 ## ToDos
-- PageFragment should know its name
 - manual tests
   - new installation
     - => display GameSystemSelector
@@ -61,6 +60,7 @@
   - replace ViewPager with ViewPager2
   - use TabLayoutMediator
 - open new installation with DnD5e (change PreferenceServiceImpl.java:46)
+- PageFragment should know its name
 - test if DnDv35 runs with ClasspathScriptResources
 - GameSystemSelector
   - describe included books
