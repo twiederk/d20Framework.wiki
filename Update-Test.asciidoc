@@ -27,8 +27,6 @@
 * _//database_
 
 = Update to new version
-requires keystore and alias password!!!
-
 `createBundle 4.0.0`
 
 `install 4.0.0`
