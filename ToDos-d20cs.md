@@ -7,7 +7,7 @@
   + switch game system
   + show "coming soon" in not supported fragments
   + add splash screen to choose game system at start up
-- automate steps in update test
++ automate steps in update test
 
 
 
