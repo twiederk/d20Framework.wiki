@@ -8,18 +8,10 @@
 * _//Store them in `E:\projects\DnDFramework\Technik\db\backup\N7_database`_
 
 = Uninstall app
-`adb uninstall com.android.ash.charactersheet`
+`uninstall`
 
 = Install last version
-== APK
-`adb install E:\projects\DnDFramework\Projektmanagement\Deployment\Version_3.4.0\release\app-release.apk`
-
-`adb install C:\Users\simone\projects\DnDFramework\Projektmanagement\Deployment\Version_3.4.0\release\app-release.apk`
-
-== Bundle
-`java -jar D:\Bundletool\bundletool-all-1.3.0.jar install-apks --apks=E:\projects\DnDFramework\Projektmanagement\Deployment\Version_3.4.0\release\app-release.apks`
-
-`java -jar "C:\Program Files\Bundletool\bundletool-all-1.3.0.jar" install-apks --apks=C:\Users\simone\projects\DnDFramework\Projektmanagement\Deployment\Version_3.4.0\release\app-release.apks`
+`install 3.5.0`
 
 = Start d20cs on device to run SQL Scripts to create database
 
@@ -38,7 +30,6 @@
 == APK
 `adb install -r E:\projects\DnDFramework\Projektmanagement\Deployment\Version_3.5.0\release\app-release.aab`
 
-`adb install -r C:\Users\simone\projects\DnDFramework\Projektmanagement\Deployment\Version_3.5.0\release\app-release.aab`
 
 == Bundle
 requires keystore and alias password!!!
@@ -47,9 +38,6 @@ requires keystore and alias password!!!
 
 `java -jar D:\Bundletool\bundletool-all-1.3.0.jar install-apks --apks=E:\projects\DnDFramework\Projektmanagement\Deployment\Version_3.5.0\release\app-release.apks`
 
-`java -jar "C:\Program Files\Bundletool\bundletool-all-1.3.0.jar" build-apks --bundle=C:\Users\simone\projects\DnDFramework\Projektmanagement\Deployment\Version_3.5.0\release\app-release.aab --output=C:\Users\simone\projects\DnDFramework\Projektmanagement\Deployment\Version_3.5.0\release\app-release.apks --ks=C:\Users\simone\projects\DnDFramework\Technik\KeyStore\AndroidAsh.keystore --ks-key-alias=androidashreleaskey --local-testing --connected-device`
-
-`java -jar "C:\Program Files\Bundletool\bundletool-all-1.3.0.jar" install-apks --apks=C:\Users\simone\projects\DnDFramework\Projektmanagement\Deployment\Version_3.5.0\release\app-release.apks`
 
 = Test
 
