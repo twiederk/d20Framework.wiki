@@ -13,9 +13,10 @@
 
 ## ToDos
 - manual tests
-  - new installation
+  - new installation => FIX!!! => GameSystemSelector isn't displayed
     - => display GameSystemSelector
     - => DnD5e contains Belvador
+
   - update 
     - => display release notes
     - => DnD5e contains Belvador
