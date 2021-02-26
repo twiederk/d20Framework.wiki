@@ -16,10 +16,10 @@
   - new installation => OK
     - => display GameSystemSelector
     - => DnD5e contains Belvador
-  - update 
+  - update => OK
     - => display release notes
     - => DnD5e contains Belvador
-  - restore database
+  - restore database => OK
     - => display nothing
   - existing => OK
     - => DnD5e contains Belvador
