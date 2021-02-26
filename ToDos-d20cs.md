@@ -12,18 +12,6 @@
 
 
 ## ToDos
-- manual tests
-  - new installation => OK
-    - => display GameSystemSelector
-    - => DnD5e contains Belvador
-  - update => OK
-    - => display release notes
-    - => DnD5e contains Belvador
-  - restore database => OK
-    - => display nothing
-  - existing => OK
-    - => DnD5e contains Belvador
-- check backup and restore of DnD5e database
 - add Firebase events to buttons in GameSystemSelector
 - fix typo in 'My good old quaterstaff' in all game systems and all excel and sql files
 - update play store description
