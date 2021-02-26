@@ -13,7 +13,7 @@
 
 ## ToDos
 - manual tests
-  - new installation => FIX!!! => GameSystemSelector isn't displayed
+  - new installation => OK
     - => display GameSystemSelector
     - => DnD5e contains Belvador
   - update 
@@ -21,7 +21,7 @@
     - => DnD5e contains Belvador
   - restore database
     - => display nothing
-  - existing
+  - existing => OK
     - => DnD5e contains Belvador
 - check backup and restore of DnD5e database
 - add Firebase events to buttons in GameSystemSelector
