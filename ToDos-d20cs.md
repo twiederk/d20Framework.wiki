@@ -14,8 +14,8 @@
 ## ToDos
 - DoD
 - update play store description
-- update function description on index.html
 - release
+- upload homepage
 
 
 
