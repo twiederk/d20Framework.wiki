@@ -1,4 +1,5 @@
 # Requirements
+- fix typo in 'My good old quaterstaff' in dndv35_phb_character.sql and pathfinder_crb_character.sql
 
 
 
