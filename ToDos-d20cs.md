@@ -15,19 +15,6 @@
 - add Firebase events to buttons in GameSystemSelector
 - update play store description
 - update function description on index.html
-- Firebase audiences
-  - add DnD5e
-  - add or update DnDv35
-
-
-
-# feature/firebase_event_for_roll_standard_method
-## Requirements
-
-
-
-## ToDos
-- release
 
 
 
