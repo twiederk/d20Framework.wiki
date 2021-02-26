@@ -12,9 +12,10 @@
 
 
 ## ToDos
-- add Firebase events to buttons in GameSystemSelector
+- DoD
 - update play store description
 - update function description on index.html
+- release
 
 
 
