@@ -13,12 +13,11 @@
 
 ## ToDos
 - add Firebase events to buttons in GameSystemSelector
-- fix typo in 'My good old quaterstaff' in all game systems and all excel and sql files
 - update play store description
 - update function description on index.html
 - Firebase audiences
   - add DnD5e
-  - check DnDv35
+  - add or update DnDv35
 
 
 
