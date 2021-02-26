@@ -62,3 +62,6 @@
   - explain preferences
   - get rid of dependency to activity
 - check code duplication
+- Character Creator
+  - order races alphabetically
+
