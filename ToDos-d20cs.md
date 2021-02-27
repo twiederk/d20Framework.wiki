@@ -1,20 +1,12 @@
-# feature/DnD5e
 ## Requirements
-+ update Gradle Plugin
-+ DnD5e
-  + PageFragments: Sheet and Race Abilities (race, race_abilities, class)
-  + Character: Belvador the Summoner (character and character_class_level)
-  + switch game system
-  + show "coming soon" in not supported fragments
-  + add splash screen to choose game system at start up
-+ automate steps in update test
 
 
 
 ## ToDos
-- DoD
-- update play store description
+- send Know*How links to OnlineKnowHowList project
+- move ideas to backlog (C:\Daten\projects\DnDFramework\Projektmanagement\d20cs_Backlog.docx)
 - release
+- update play store description
 - upload homepage
 
 
