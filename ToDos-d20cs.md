@@ -5,9 +5,11 @@
 ## ToDos
 - send Know*How links to OnlineKnowHowList project
 - move ideas to backlog (C:\Daten\projects\DnDFramework\Projektmanagement\d20cs_Backlog.docx)
+- update versions (history.html)
+- upload homepage
 - release
 - update play store description
-- upload homepage
+
 
 
 
