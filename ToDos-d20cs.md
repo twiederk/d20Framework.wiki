@@ -20,4 +20,8 @@
 - buy DnD accessories
 - convert Linda and Leon to DnD5e characters
 - bus DnD5e rule books
+- analyses used screens
+  - how long screens are used
+  - navigation between screen
+  - firebase + analyse tool?
 
