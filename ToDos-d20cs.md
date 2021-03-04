@@ -1,7 +1,7 @@
 ## Requirements
 + add screenshot of GameSystemSelector to app store
 + do Jetpack Compose code lab
-
+- contact Melanie
 
 
 ## ToDos
@@ -9,12 +9,13 @@
 
 
 # Know-How
+- Material Design (https://material.io/)
+- Material Design Components Android (https://material.io/components?platform=android)
 
 
 
 
 # Ideas
-- contact Melanie
 - get know-how about archetypes
   - check email from Mike
 - buy DnD accessories
