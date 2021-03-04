@@ -11,6 +11,7 @@
 # Know-How
 - Material Design (https://material.io/)
 - Material Design Components Android (https://material.io/components?platform=android)
+- Material Design Icons (https://material.io/resources/icons/?style=baseline)
 
 
 
