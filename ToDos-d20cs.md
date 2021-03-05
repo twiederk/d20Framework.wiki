@@ -14,6 +14,11 @@
 - Material Design Icons (https://material.io/resources/icons/?style=baseline)
 - Compose and ViewModels - Codelab (https://developer.android.com/codelabs/jetpack-compose-state?continue=https%3A%2F%2Fdeveloper.android.com%2Fcourses%2Fpathways%2Fcompose%23codelab-https%3A%2F%2Fdeveloper.android.com%2Fcodelabs%2Fjetpack-compose-state#3)
 - Memory in Compose - Codelab (https://developer.android.com/codelabs/jetpack-compose-state?continue=https%3A%2F%2Fdeveloper.android.com%2Fcourses%2Fpathways%2Fcompose%23codelab-https%3A%2F%2Fdeveloper.android.com%2Fcodelabs%2Fjetpack-compose-state#4)
+- State hoisting is a pattern of moving state up to make a component stateless.
+  - When applied to composables, this often means introducing two parameters to the composable.
+    - value: T – the current value to display
+    - onValueChange: (T) -> Unit – an event that requests the value to change, where T is the proposed new value
+
 
 
 
