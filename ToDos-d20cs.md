@@ -9,6 +9,7 @@
 
 
 # Know-How
+- Best practices for coroutines in Android (https://developer.android.com/kotlin/coroutines/coroutines-best-practices)
 - Material Design (https://material.io/)
 - Material Design Components Android (https://material.io/components?platform=android)
 - Material Design Icons (https://material.io/resources/icons/?style=baseline)
