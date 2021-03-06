@@ -18,6 +18,8 @@
   - When applied to composables, this often means introducing two parameters to the composable.
     - value: T – the current value to display
     - onValueChange: (T) -> Unit – an event that requests the value to change, where T is the proposed new value
+- There is no "visibility" property in compose.
+  - Since compose can dynamically change the composition, you do not need to set visibility gone. Instead, remove composables from the composition.
 
 
 
