@@ -18,6 +18,10 @@
   - When applied to composables, this often means introducing two parameters to the composable.
     - value: T – the current value to display
     - onValueChange: (T) -> Unit – an event that requests the value to change, where T is the proposed new value
+- When hoisting state, there are three rules to help you figure out where it should go
+  - State should be hoisted to at least the lowest common parent of all composables that use the state (or read)
+  - State should be hoisted to at least the highest level it may be changed (or modified)
+  - If two states change in response to the same events they should be hoisted together
 - There is no "visibility" property in compose.
   - Since compose can dynamically change the composition, you do not need to set visibility gone. Instead, remove composables from the composition.
 
