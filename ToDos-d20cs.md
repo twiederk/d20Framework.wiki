@@ -26,6 +26,9 @@
   - If this ViewModel was also used by the View system, it would be better to continue using LiveData.
 - For State<T> transformations to work, the state must be read from a State<T> object.
   - If you had defined currentEditorPosition as a regular Int (private var currentEditPosition = -1), compose would not be able to observe changes to it.
+- State<T> is intended to be used by Compose.
+  - Application state that's used outside of Compose should not use State<T> to hold the state.
+
 
 - There is no "visibility" property in compose.
   - Since compose can dynamically change the composition, you do not need to set visibility gone. Instead, remove composables from the composition.
