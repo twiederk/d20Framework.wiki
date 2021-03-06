@@ -24,6 +24,9 @@
   - If two states change in response to the same events they should be hoisted together
 - MutableState is intended to be read by Compose.
   - If this ViewModel was also used by the View system, it would be better to continue using LiveData.
+- For State<T> transformations to work, the state must be read from a State<T> object.
+  - If you had defined currentEditorPosition as a regular Int (private var currentEditPosition = -1), compose would not be able to observe changes to it.
+
 - There is no "visibility" property in compose.
   - Since compose can dynamically change the composition, you do not need to set visibility gone. Instead, remove composables from the composition.
 
