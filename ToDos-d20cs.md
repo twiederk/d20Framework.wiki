@@ -22,6 +22,8 @@
   - State should be hoisted to at least the lowest common parent of all composables that use the state (or read)
   - State should be hoisted to at least the highest level it may be changed (or modified)
   - If two states change in response to the same events they should be hoisted together
+- MutableState is intended to be read by Compose.
+  - If this ViewModel was also used by the View system, it would be better to continue using LiveData.
 - There is no "visibility" property in compose.
   - Since compose can dynamically change the composition, you do not need to set visibility gone. Instead, remove composables from the composition.
 
