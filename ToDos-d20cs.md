@@ -13,6 +13,7 @@
 - Material Design (https://material.io/)
 - Material Design Components Android (https://material.io/components?platform=android)
 - Material Design Icons (https://material.io/resources/icons/?style=baseline)
+-  Material color tool (https://material.io/resources/color/#!/?view.left=0&view.right=0)
 - Compose and ViewModels - Codelab (https://developer.android.com/codelabs/jetpack-compose-state?continue=https%3A%2F%2Fdeveloper.android.com%2Fcourses%2Fpathways%2Fcompose%23codelab-https%3A%2F%2Fdeveloper.android.com%2Fcodelabs%2Fjetpack-compose-state#3)
 - Memory in Compose - Codelab (https://developer.android.com/codelabs/jetpack-compose-state?continue=https%3A%2F%2Fdeveloper.android.com%2Fcourses%2Fpathways%2Fcompose%23codelab-https%3A%2F%2Fdeveloper.android.com%2Fcodelabs%2Fjetpack-compose-state#4)
 - State hoisting is a pattern of moving state up to make a component stateless.
