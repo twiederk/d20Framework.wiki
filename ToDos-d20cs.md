@@ -10,6 +10,7 @@
 
 
 ## ToDos
+- failure on starting execution of all unit tests
 - use Jetpack Compose in AbilityScoresFragment
   - see video in "Compose for Existing Apps"
   - import setContent and use it in AbilityScoresFragment
