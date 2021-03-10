@@ -1,5 +1,5 @@
 ## Requirements
-- contact Melanie
++ contact Melanie
 + add screenshot of GameSystemSelector to app store
 - add Jetpack Compose
   + do Jetpack Compose code lab
@@ -10,6 +10,8 @@
 
 
 ## ToDos
+- create promo codes for Melanie
+- add class abilities to DnD5e
 - use Jetpack Compose in AbilityScoresComposeFragment
   - fix error by setting listener
 
