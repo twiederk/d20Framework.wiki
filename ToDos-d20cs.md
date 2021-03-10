@@ -10,14 +10,8 @@
 
 
 ## ToDos
-- failure on starting execution of all unit tests
-  - rest -hard
-  - kotlin_version -> kotlinVersion
-  - .ext. -> ext { }
-  - line-by-line
-- use Jetpack Compose in AbilityScoresFragment
-  - see video in "Compose for Existing Apps"
-  - import setContent and use it in AbilityScoresFragment
+- use Jetpack Compose in AbilityScoresComposeFragment
+  - fix error by setting listener
 
 
 
