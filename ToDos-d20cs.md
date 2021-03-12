@@ -1,12 +1,12 @@
 ## Requirements
 + contact Melanie
 + add screenshot of GameSystemSelector to app store
+- add class abilities to DnD5e
 - add Jetpack Compose
   + do Jetpack Compose code lab
   + use Android Studio Canary
   + update Android Gradle Plugin
   - convert AbilityScoresFragment to Jetpack Compose
-- add class abilities to DnD5e
 
 
 ## ToDos
