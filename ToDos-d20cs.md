@@ -12,6 +12,18 @@
 ## ToDos
 - **create promo codes for Melanie**
 - add class abilities to DnD5e
+  + Barbarian
+  + Bard
+  - Cleric
+  - Druid
+  - Fighter
+  - Monk
+  - Paladin
+  - Ranger
+  - Rogue
+  - Sorcerer
+  - Warlock
+  - Wizard
 - use Jetpack Compose in AbilityScoresComposeFragment
   - fix error by setting listener
 
