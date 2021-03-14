@@ -14,8 +14,8 @@
 - add class abilities to DnD5e
   + Barbarian
   + Bard
-  - Cleric
-  - Druid
+  + Cleric
+  + Druid
   - Fighter
   - Monk
   - Paladin
