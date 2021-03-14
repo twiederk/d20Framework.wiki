@@ -15,7 +15,7 @@
   + Fighter
   + Monk
   + Paladin
-  - Ranger
+  + Ranger
   - Rogue
   - Sorcerer
   - Warlock
