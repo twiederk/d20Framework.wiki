@@ -2,11 +2,7 @@
 + contact Melanie
 + add screenshot of GameSystemSelector to app store
 - add class abilities to DnD5e
-- add Jetpack Compose
-  + do Jetpack Compose code lab
-  + use Android Studio Canary
-  + update Android Gradle Plugin
-  - convert AbilityScoresFragment to Jetpack Compose
+
 
 
 ## ToDos
@@ -25,8 +21,6 @@
   - Warlock
   - Wizard
 - add class abilities to Belvador and Serio
-- use Jetpack Compose in AbilityScoresComposeFragment
-  - fix error by setting listener
 
 
 
@@ -75,4 +69,10 @@
   - how long screens are used
   - navigation between screen
   - firebase + analyse tool?
-
+- add Jetpack Compose
+  + do Jetpack Compose code lab
+  + use Android Studio Canary
+  + update Android Gradle Plugin
+  - convert AbilityScoresFragment to Jetpack Compose
+   - use Jetpack Compose in AbilityScoresComposeFragment
+     - fix error by setting listener
