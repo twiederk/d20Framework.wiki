@@ -10,7 +10,7 @@
 
 
 ## ToDos
-- **create promo codes for Melanie**
+- **send promo codes to Melanie**
 - add class abilities to DnD5e
   + Barbarian
   + Bard
@@ -24,6 +24,7 @@
   - Sorcerer
   - Warlock
   - Wizard
+- add class abilities to Belvador and Serio
 - use Jetpack Compose in AbilityScoresComposeFragment
   - fix error by setting listener
 
