@@ -12,9 +12,9 @@
   + Bard
   + Cleric
   + Druid
-  - Fighter
-  - Monk
-  - Paladin
+  + Fighter
+  + Monk
+  + Paladin
   - Ranger
   - Rogue
   - Sorcerer
