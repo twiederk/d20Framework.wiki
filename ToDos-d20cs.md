@@ -6,12 +6,10 @@
 
 
 ## ToDos
-- **send promo codes to Melanie**
-- add class abilities to DnD5e
-  - Warlock
-  - Wizard
+- copy DnD5e Excel file from drive one to technik/gameSystems
 - add class abilities to Belvador and Serio
 - create update script
+- send promo codes to Melanie
 
 
 
