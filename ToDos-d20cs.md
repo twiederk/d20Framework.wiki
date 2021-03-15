@@ -8,7 +8,6 @@
 ## ToDos
 - **send promo codes to Melanie**
 - add class abilities to DnD5e
-  - Sorcerer
   - Warlock
   - Wizard
 - add class abilities to Belvador and Serio
