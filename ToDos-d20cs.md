@@ -6,7 +6,9 @@
 
 
 ## ToDos
-- add class abilities to Belvador and Serio
+- check class abilities of Belvador in app
+- DoD
+- Release
 - send promo codes to Melanie
 
 
