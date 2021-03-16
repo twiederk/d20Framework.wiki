@@ -6,7 +6,7 @@
 
 
 ## ToDos
-- check class abilities of Belvador in app
+- check update from version 4.0.0 with own race and class ability
 - DoD
 - Release
 - send promo codes to Melanie
