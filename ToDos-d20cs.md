@@ -1,7 +1,4 @@
 ## Requirements
-+ contact Melanie
-+ add screenshot of GameSystemSelector to app store
-+ add class abilities to DnD5e
 
 
 
