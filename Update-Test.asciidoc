@@ -11,7 +11,7 @@
 `uninstall`
 
 = Install last version
-`install 3.5.0`
+`install 4.0.0`
 
 = Start d20cs on device to run SQL Scripts to create database
 
@@ -27,9 +27,9 @@
 * _//database_
 
 = Update to new version
-`createBundle 4.0.0`
+`createBundle 4.1.0`
 
-`install 4.0.0`
+`install 4.1.0`
 
 
 = Test
