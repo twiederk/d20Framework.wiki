@@ -27,8 +27,9 @@
   * Class: 29% | Method: 11% | Line: 10%
 * number of @SuppressWarnings: 11
 * inspect code (scope: No SQL)
-  * Android: 14 warnings
-  * Java 31
+  * Android: 29 warnings
+  * Java 32 warnings
+  * Kotlin 1 warning
   * Proofreading 71 typos
   * XML 6 warnings
 * squashed to one commit
