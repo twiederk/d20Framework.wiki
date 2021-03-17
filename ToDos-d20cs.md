@@ -6,6 +6,7 @@
 
 
 ## ToDos
+- check for updates in all databases
 - DoD
 - Release
 - send promo codes to Melanie
