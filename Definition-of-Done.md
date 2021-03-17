@@ -22,7 +22,7 @@
 * check release notes in strings.xml
 * all code changes committed
 * all unit and instrumentation tests are green
-* number of tests: Tests failed: 1, passed 250 of 251 tests / 149
+* number of tests: 251 / 151
 * JUnit test coverage com.android.ash.charactersheet
   * Class: 29% | Method: 11% | Line: 10%
 * number of @SuppressWarnings: 11
