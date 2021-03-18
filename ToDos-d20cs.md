@@ -5,7 +5,6 @@
 ## ToDos
 - send Know*How links to OnlineKnowHowList project
 - move ideas to backlog (C:\Daten\projects\DnDFramework\Projektmanagement\d20cs_Backlog.docx)
-- send promo codes to Melanie
 - define requirements for version 4.2.0
 
 
