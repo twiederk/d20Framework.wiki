@@ -1,48 +1,4 @@
 ## Requirements
-
-
-
-## ToDos
-- send Know*How links to OnlineKnowHowList project
-- move ideas to backlog (C:\Daten\projects\DnDFramework\Projektmanagement\d20cs_Backlog.docx)
-- define requirements for version 4.2.0
-
-
-
-# Know-How
-
-- State hoisting is a pattern of moving state up to make a component stateless.
-  - When applied to composables, this often means introducing two parameters to the composable.
-    - value: T – the current value to display
-    - onValueChange: (T) -> Unit – an event that requests the value to change, where T is the proposed new value
-- When hoisting state, there are three rules to help you figure out where it should go
-  - State should be hoisted to at least the lowest common parent of all composables that use the state (or read)
-  - State should be hoisted to at least the highest level it may be changed (or modified)
-  - If two states change in response to the same events they should be hoisted together
-- MutableState is intended to be read by Compose.
-  - If this ViewModel was also used by the View system, it would be better to continue using LiveData.
-- For State<T> transformations to work, the state must be read from a State<T> object.
-  - If you had defined currentEditorPosition as a regular Int (private var currentEditPosition = -1), compose would not be able to observe changes to it.
-- State<T> is intended to be used by Compose.
-  - Application state that's used outside of Compose should not use State<T> to hold the state.
-
-
-- There is no "visibility" property in compose.
-  - Since compose can dynamically change the composition, you do not need to set visibility gone. Instead, remove composables from the composition.
-
-
-
-
-
-
-# Ideas
-- get know-how about archetypes
-  - check email from Mike
-- convert Linda and Leon to DnD5e characters
-- analyses used screens
-  - how long screens are used
-  - navigation between screen
-  - firebase + analyse tool?
 - add Jetpack Compose
   + do Jetpack Compose code lab
   + use Android Studio Canary
@@ -50,3 +6,16 @@
   - convert AbilityScoresFragment to Jetpack Compose
    - use Jetpack Compose in AbilityScoresComposeFragment
      - fix error by setting listener
+
+
+## ToDos
+- define requirements for version 4.2.0
+
+
+
+# Know-How
+
+
+
+# Ideas
+
