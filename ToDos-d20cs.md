@@ -16,6 +16,10 @@
 
 
 # Know-How
+- saves = attribute bonus + proficiency bonus depending on class
+- feat = optional rule: earn a feed instead of an attribute bonus
+- skills = attribute bonus + proficiency bonus depending on class
+
 
 
 
