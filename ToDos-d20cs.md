@@ -3,6 +3,8 @@
   - read rules about saves, feats, skills, weapon attacks and spell casting (wizard)
   - add feats
     + add content
+    - add feats to characters
+    - google: How to get feats in DnD5e
     - update RuleService
 - Technical
   - replace AbilityScoresFragment with AbilityScoresComposeFragment
