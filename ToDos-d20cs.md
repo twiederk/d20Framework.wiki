@@ -1,7 +1,9 @@
 ## Requirements
 - DnD5e
-  - read rules about saves, feats, skills, weapon attacks and spell casting
-  - decide which PageFragment to add next
+  - read rules about saves, feats, skills, weapon attacks and spell casting (wizard)
+  - add FeatPageFragment
+    - add content
+    - update RuleService
 - Technical
   - replace AbilityScoresFragment with AbilityScoresComposeFragment
   - update dependencies  
@@ -15,7 +17,9 @@
 
 
 # Know-How
-
+- AideDD (https://www.aidedd.org/en/)
+  - very nice character builder (https://www.aidedd.org/dnd-builder)
+- feats https://jsigvard.com/dnd/Feats.html
 
 
 # Ideas
