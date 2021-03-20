@@ -19,6 +19,7 @@
 # Know-How
 - AideDD (https://www.aidedd.org/en/)
   - very nice character builder (https://www.aidedd.org/dnd-builder)
+  - feats (https://www.aidedd.org/dnd-filters/feats.php)
 - feats https://jsigvard.com/dnd/Feats.html
 
 
