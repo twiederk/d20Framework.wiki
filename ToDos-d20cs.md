@@ -14,14 +14,16 @@
 
 
 
-
 # Know-How
-- saves = attribute bonus + proficiency bonus depending on class
-- feat = optional rule: earn a feed instead of an attribute bonus
-- skills = attribute bonus + proficiency bonus depending on class
-
 
 
 
 # Ideas
+- feat = optional rule: earn a feed instead of an attribute bonus
+  - requires rules and content change
+- saves
+  - save = attribute bonus + proficiency bonus depending on class
+  - requires rules and database change
+- skills = attribute bonus + proficiency bonus depending on class
+  - requires rules, content and database change
 
