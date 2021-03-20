@@ -1,8 +1,8 @@
 ## Requirements
 - DnD5e
   - read rules about saves, feats, skills, weapon attacks and spell casting (wizard)
-  - add FeatPageFragment
-    - add content
+  - add feats
+    + add content
     - update RuleService
 - Technical
   - replace AbilityScoresFragment with AbilityScoresComposeFragment
@@ -11,6 +11,7 @@
 
 
 ## ToDos
+- implement DnD5eRuleService.getNumberOfFeats()
 - write Expresso Test to display AbilityScoresComposeFragment
 - fix error by setting listener
 
