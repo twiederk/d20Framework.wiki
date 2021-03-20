@@ -27,6 +27,7 @@
 
 
 # Ideas
+- add Bruenor to dnd5e_character.sql
 - feat = optional rule: earn a feed instead of an attribute bonus
   - requires rules and content change
 - saves
