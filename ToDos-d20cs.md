@@ -27,8 +27,7 @@
 
 
 # Ideas
-- create of list of missing class abilities für different archetypes
-  - Which subtypes are supported by fifth edition
+- add all subclasses of Player's Handbook, but they're not part of the OGL
 - add Bruenor to dnd5e_character.sql
 - feat = optional rule: earn a feed instead of an attribute bonus
   - requires rules and content change
@@ -37,7 +36,7 @@
   - requires rules and database change
 - skills = attribute bonus + proficiency bonus depending on class
   - requires rules, content and database change
-- archetype/subtype
+- archetype/subclass
   - table: ARCHETYPE: Id, class_id, ability_id
   - based on archetype enable and disable charakter_ability
 
