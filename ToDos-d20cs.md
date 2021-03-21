@@ -27,6 +27,9 @@
 
 
 # Ideas
+- implement what I need to plays with my kids
+  - combat values (INI, HP) and weapon attacks on one PageFragment (Combat/Battle)
+  - Easy way to add and sub hit points
 - add all subclasses of Player's Handbook, but they're not part of the OGL
 - add Bruenor to dnd5e_character.sql
 - feat = optional rule: earn a feed instead of an attribute bonus
