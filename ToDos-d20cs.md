@@ -34,4 +34,7 @@
   - requires rules and database change
 - skills = attribute bonus + proficiency bonus depending on class
   - requires rules, content and database change
+- archetype/subtype
+  - table: ARCHETYPE: Id, class_id, ability_id
+  - based on archetype enable and disable charakter_ability
 
