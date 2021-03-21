@@ -14,6 +14,8 @@
 ## ToDos
 - implement DnD5eRuleService.getNumberOfFeats()
 - write Expresso Test to display AbilityScoresComposeFragment
+  - Migrating to Jetpack Compose - 11. Testing (https://developer.android.com/codelabs/jetpack-compose-migration?continue=https%3A%2F%2Fdeveloper.android.com%2Fcourses%2Fpathways%2Fcompose%23codelab-https%3A%2F%2Fdeveloper.android.com%2Fcodelabs%2Fjetpack-compose-migration#10)
+  - Using State in Jetpack Compose- 10. Test State in ViewModel (https://developer.android.com/codelabs/jetpack-compose-state?continue=https%3A%2F%2Fdeveloper.android.com%2Fcourses%2Fpathways%2Fcompose%23codelab-https%3A%2F%2Fdeveloper.android.com%2Fcodelabs%2Fjetpack-compose-state#9)
 - fix error by setting listener
 
 
