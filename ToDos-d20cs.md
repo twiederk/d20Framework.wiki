@@ -39,4 +39,5 @@
 - archetype/subclass
   - table: ARCHETYPE: Id, class_id, ability_id
   - based on archetype enable and disable charakter_ability
+- install newest version on Kindle
 
