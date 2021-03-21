@@ -26,6 +26,7 @@
   - feats (https://www.aidedd.org/dnd-filters/feats.php)
 - feats https://jsigvard.com/dnd/Feats.html
 - http://dnd5e.wikidot.com/
+- Architecture in Jetpack Compose — MVP, MVVM, & MVI (https://proandroiddev.com/architecture-in-jetpack-compose-mvp-mvvm-mvi-17d8170a13fd)
 
 
 # Ideas
