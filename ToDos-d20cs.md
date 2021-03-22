@@ -9,6 +9,8 @@
 
 
 ## ToDos
+- implement View layout in Jetpack Compose
+- check codelab Migrating to Jetpack Compose
 - clean up test dependencies
 - write Expresso Test to display AbilityScoresComposeFragment
   - Migrating to Jetpack Compose - 11. Testing (https://developer.android.com/codelabs/jetpack-compose-migration?continue=https%3A%2F%2Fdeveloper.android.com%2Fcourses%2Fpathways%2Fcompose%23codelab-https%3A%2F%2Fdeveloper.android.com%2Fcodelabs%2Fjetpack-compose-migration#10)
