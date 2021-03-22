@@ -10,6 +10,7 @@
 
 ## ToDos
 - implement View layout in Jetpack Compose
+- use viewModel (Koin & Jetpack Compose: https://insert-koin.io/docs/reference/koin-android/compose/)
 - check codelab Migrating to Jetpack Compose
 - clean up test dependencies
 - write Expresso Test to display AbilityScoresComposeFragment
