@@ -30,6 +30,7 @@
 - Big Query Docs (https://cloud.google.com/bigquery/docs)
 - Big Query Sandbox (https://cloud.google.com/bigquery/docs/sandbox)
 - Big Query Quickstart (https://cloud.google.com/bigquery/docs/quickstarts/quickstart-web-ui)
+- Koin & Jetpack Compose: https://insert-koin.io/docs/reference/koin-android/compose/
 
 
 # Ideas
