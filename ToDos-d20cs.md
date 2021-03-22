@@ -29,6 +29,7 @@
 - Architecture in Jetpack Compose — MVP, MVVM, & MVI (https://proandroiddev.com/architecture-in-jetpack-compose-mvp-mvvm-mvi-17d8170a13fd)
 - Big Query Docs (https://cloud.google.com/bigquery/docs)
 - Big Query Sandbox (https://cloud.google.com/bigquery/docs/sandbox)
+- Big Query Quickstart (https://cloud.google.com/bigquery/docs/quickstarts/quickstart-web-ui)
 
 
 # Ideas
