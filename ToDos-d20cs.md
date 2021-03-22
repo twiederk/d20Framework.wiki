@@ -1,10 +1,7 @@
 ## Requirements
 - DnD5e
   - read rules about saves, feats, skills, weapon attacks and spell casting (wizard)
-  - add feats
-    + add content
-    + update RuleService
-    - add feats to characters
+  + add feats
 - Technical
   - replace AbilityScoresFragment with AbilityScoresComposeFragment
   - update dependencies  
@@ -17,7 +14,6 @@
   - Using State in Jetpack Compose- 10. Test State in ViewModel (https://developer.android.com/codelabs/jetpack-compose-state?continue=https%3A%2F%2Fdeveloper.android.com%2Fcourses%2Fpathways%2Fcompose%23codelab-https%3A%2F%2Fdeveloper.android.com%2Fcodelabs%2Fjetpack-compose-state#9)
 - fix error by setting listener
 
-- add feats to characters
 
 
 
