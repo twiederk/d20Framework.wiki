@@ -34,6 +34,8 @@
 - Big Query Sandbox (https://cloud.google.com/bigquery/docs/sandbox)
 - Big Query Quickstart (https://cloud.google.com/bigquery/docs/quickstarts/quickstart-web-ui)
 - Koin & Jetpack Compose: https://insert-koin.io/docs/reference/koin-android/compose/
+- Navigating with Jetpack Compose (https://medium.com/swlh/navigating-with-jetpack-compose-ddaab05054d2)
+  - Source (https://github.com/franciscobarrios/NavCompose)
 
 
 # Ideas
