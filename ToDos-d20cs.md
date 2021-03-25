@@ -9,15 +9,16 @@
 
 
 ## ToDos
+- replace AbilityScoresFragment with AbilityScoresComposeFragment
+  - fix createCharacter_onAbilityScoresFragment_createNewCharacter
+  - fix AbilityScoresFragmentEspressoTest
+  - remove AbilityScoresFragment from nav_graph
+- replace CharacterData with CharacterCreatorViewModel
 - AbilityScoresComposeFragment
   - use full width of screen
   - use barrier to have attributes labels in one line
   - allow to edit the attributes values
-- replace AbilityScoresFragment with AbilityScoresComposeFragment
-  - fix createCharacter_onAbilityScoresFragment_createNewCharacter
-  - remove AbilityScoresFragment from nav_graph
 - replace RaceAndClassFragment with RaceAndClassComposeFragment
-- replace CharacterData with CharacterCreatorViewModel
 - replace CharacterCreatorFragment with CharacterCreatorComposeFragment
 - check codelab Migrating to Jetpack Compose
 - update tests to test *ComposeFragment and *ViewModel
