@@ -9,6 +9,10 @@
 
 
 ## ToDos
+- AbilityScoresComposeFragment
+  - use full width of screen
+  - use barrier to have attributes labels in one line
+  - allow to edit the attributes values
 - replace AbilityScoresFragment with AbilityScoresComposeFragment
 - replace RaceAndClassFragment with RaceAndClassComposeFragment
 - replace CharacterData with CharacterCreatorViewModel
