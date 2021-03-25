@@ -10,10 +10,8 @@
 
 ## ToDos
 - replace AbilityScoresFragment with AbilityScoresComposeFragment
-  - fix createCharacter_onAbilityScoresFragment_createNewCharacter
+  - CharacterCreatorEspressoTest.createCharacter_onAbilityScoresFragment_createNewCharacter enable out commented code
   - fix AbilityScoresFragmentEspressoTest
-  - remove AbilityScoresFragment from nav_graph
-- replace CharacterData with CharacterCreatorViewModel
 - AbilityScoresComposeFragment
   - use full width of screen
   - use barrier to have attributes labels in one line
