@@ -10,6 +10,7 @@
 
 ## ToDos
 - ability values are not used to create character in AbilityScoresComposeFragment
+  - CharacterCreater must use CharacterCreatorViewModel injected in KoinConfiguration
 - Why is gameSystemHolder.gameSystem = gameSystem in CharacterCreatorComposeEspressoTest required by other tests?
 - CharacterCreatorEspressoTest.createCharacter_onAbilityScoresFragment_createNewCharacter enable out commented code
 - CharacterCreatorEspressoTest.navigate_fromRaceAndClassToAbilityScores enable out commented code
