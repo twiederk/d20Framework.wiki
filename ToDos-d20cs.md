@@ -9,18 +9,14 @@
 
 
 ## ToDos
-- ability values are not used to create character in AbilityScoresComposeFragment
-  - CharacterCreater must use CharacterCreatorViewModel injected in KoinConfiguration
-- Why is gameSystemHolder.gameSystem = gameSystem in CharacterCreatorComposeEspressoTest required by other tests?
-- CharacterCreatorEspressoTest.createCharacter_onAbilityScoresFragment_createNewCharacter enable out commented code
-- CharacterCreatorEspressoTest.navigate_fromRaceAndClassToAbilityScores enable out commented code
-- enable skipped tests
 - AbilityScoresComposeFragment
   - use full width of screen
   - use barrier to have attributes labels in one line
   - allow to edit the attributes values
-- replace RaceAndClassFragment with RaceAndClassComposeFragment
-- replace CharacterCreatorFragment with CharacterCreatorComposeFragment
+- Why is gameSystemHolder.gameSystem = gameSystem in CharacterCreatorComposeEspressoTest required by other tests?
+- CharacterCreatorEspressoTest.createCharacter_onAbilityScoresFragment_createNewCharacter enable out commented code
+- CharacterCreatorEspressoTest.navigate_fromRaceAndClassToAbilityScores enable out commented code
+- enable skipped tests
 - check codelab Migrating to Jetpack Compose
 
 
@@ -42,6 +38,7 @@
 
 
 # Ideas
+- replace RaceAndClassFragment with RaceAndClassComposeFragment
 - implement what I need to plays with my kids
   - combat values (INI, HP) and weapon attacks on one PageFragment (Combat/Battle)
   - Easy way to add and sub hit points
