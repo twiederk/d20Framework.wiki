@@ -14,6 +14,8 @@
   - use barrier to have attributes labels in one line
   - allow to edit the attributes values
 - replace AbilityScoresFragment with AbilityScoresComposeFragment
+  - fix createCharacter_onAbilityScoresFragment_createNewCharacter
+  - remove AbilityScoresFragment from nav_graph
 - replace RaceAndClassFragment with RaceAndClassComposeFragment
 - replace CharacterData with CharacterCreatorViewModel
 - replace CharacterCreatorFragment with CharacterCreatorComposeFragment
