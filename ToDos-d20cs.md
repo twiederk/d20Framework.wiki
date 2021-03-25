@@ -11,7 +11,7 @@
 ## ToDos
 - replace AbilityScoresFragment with AbilityScoresComposeFragment
   - CharacterCreatorEspressoTest.createCharacter_onAbilityScoresFragment_createNewCharacter enable out commented code
-  - fix AbilityScoresFragmentEspressoTest
+  - CharacterCreatorEspressoTest.navigate_fromRaceAndClassToAbilityScores enable out commented code
 - AbilityScoresComposeFragment
   - use full width of screen
   - use barrier to have attributes labels in one line
