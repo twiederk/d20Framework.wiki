@@ -9,9 +9,11 @@
 
 
 ## ToDos
-- replace AbilityScoresFragment with AbilityScoresComposeFragment
-  - CharacterCreatorEspressoTest.createCharacter_onAbilityScoresFragment_createNewCharacter enable out commented code
-  - CharacterCreatorEspressoTest.navigate_fromRaceAndClassToAbilityScores enable out commented code
+- ability values are not used to create character in AbilityScoresComposeFragment
+- Why is gameSystemHolder.gameSystem = gameSystem in CharacterCreatorComposeEspressoTest required by other tests?
+- CharacterCreatorEspressoTest.createCharacter_onAbilityScoresFragment_createNewCharacter enable out commented code
+- CharacterCreatorEspressoTest.navigate_fromRaceAndClassToAbilityScores enable out commented code
+- enable skipped tests
 - AbilityScoresComposeFragment
   - use full width of screen
   - use barrier to have attributes labels in one line
@@ -19,12 +21,6 @@
 - replace RaceAndClassFragment with RaceAndClassComposeFragment
 - replace CharacterCreatorFragment with CharacterCreatorComposeFragment
 - check codelab Migrating to Jetpack Compose
-- update tests to test *ComposeFragment and *ViewModel
-- clean up test dependencies
-- write Expresso Test to display AbilityScoresComposeFragment
-  - Migrating to Jetpack Compose - 11. Testing (https://developer.android.com/codelabs/jetpack-compose-migration?continue=https%3A%2F%2Fdeveloper.android.com%2Fcourses%2Fpathways%2Fcompose%23codelab-https%3A%2F%2Fdeveloper.android.com%2Fcodelabs%2Fjetpack-compose-migration#10)
-  - Using State in Jetpack Compose- 10. Test State in ViewModel (https://developer.android.com/codelabs/jetpack-compose-state?continue=https%3A%2F%2Fdeveloper.android.com%2Fcourses%2Fpathways%2Fcompose%23codelab-https%3A%2F%2Fdeveloper.android.com%2Fcodelabs%2Fjetpack-compose-state#9)
-- fix error by setting listener
 
 
 
