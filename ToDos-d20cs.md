@@ -20,6 +20,7 @@
 - CharacterCreatorEspressoTest.navigate_fromRaceAndClassToAbilityScores enable out commented code
 - enable skipped tests
 - check codelab Migrating to Jetpack Compose
+- Jetpack Compose preview not working with Koin: java.lang.IllegalStateException: KoinApplication has not been started
 
 
 
