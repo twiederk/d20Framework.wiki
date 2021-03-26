@@ -11,13 +11,12 @@
 ## ToDos
 - AbilityScoresComposeFragment
   - allow to edit the attributes values
-  - add label to display modifier for each attribute value
+  - align attribute value and modifier to end (textAlign = TextAlign.End)
 - Remove by inject() from CharacterCreatorViewModel
 - Why is gameSystemHolder.gameSystem = gameSystem in CharacterCreatorComposeEspressoTest required by other tests?
 - CharacterCreatorEspressoTest.createCharacter_onAbilityScoresFragment_createNewCharacter enable out commented code
 - CharacterCreatorEspressoTest.navigate_fromRaceAndClassToAbilityScores enable out commented code
 - enable skipped tests
-- check codelab Migrating to Jetpack Compose
 - Jetpack Compose preview not working with Koin: java.lang.IllegalStateException: KoinApplication has not been started
 
 
