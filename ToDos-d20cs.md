@@ -59,5 +59,7 @@
 - archetype/subclass
   - table: ARCHETYPE: Id, class_id, ability_id
   - based on archetype enable and disable charakter_ability
+  - subclasses in DnD5e only add abilities
+  - archetypes in Pathfinder add and replace abilities
 - install newest version on Kindle
 
