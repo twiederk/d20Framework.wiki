@@ -10,10 +10,8 @@
 
 ## ToDos
 - AbilityScoresComposeFragment
-  - use full width of screen
   - use barrier to have attributes labels in one line
   - allow to edit the attributes values
-  - add text input to enter attributes values manually
   - add label to display modifier for each attribute value
 - Why is gameSystemHolder.gameSystem = gameSystem in CharacterCreatorComposeEspressoTest required by other tests?
 - CharacterCreatorEspressoTest.createCharacter_onAbilityScoresFragment_createNewCharacter enable out commented code
