@@ -10,7 +10,6 @@
 
 ## ToDos
 - AbilityScoresComposeFragment
-  - use barrier to have attributes labels in one line
   - allow to edit the attributes values
   - add label to display modifier for each attribute value
 - Remove by inject() from CharacterCreatorViewModel
