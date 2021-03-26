@@ -37,6 +37,8 @@
 - Koin & Jetpack Compose: https://insert-koin.io/docs/reference/koin-android/compose/
 - Navigating with Jetpack Compose (https://medium.com/swlh/navigating-with-jetpack-compose-ddaab05054d2)
   - Source (https://github.com/franciscobarrios/NavCompose)
+- Jetpack Compose: State (https://developer.android.com/jetpack/compose/state)
+- Jetpack Compose: State (https://www.youtube.com/watch?v=mymWGMy9pYI)
 
 
 # Ideas
