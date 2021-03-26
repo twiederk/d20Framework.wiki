@@ -19,6 +19,7 @@
 - CharacterCreatorEspressoTest.navigate_fromRaceAndClassToAbilityScores enable out commented code
 - enable skipped tests
 - Jetpack Compose preview not working with Koin: java.lang.IllegalStateException: KoinApplication has not been started
+- add Espresso test for display of modifier
 
 
 
