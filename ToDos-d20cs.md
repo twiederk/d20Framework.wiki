@@ -11,8 +11,10 @@
 ## ToDos
 - AbilityScoresComposeFragment
   - allow to edit the attributes values
+    - add a plus and minus button
+    - allow attribute values only between 1 and 30
   - align attribute value and modifier to end (textAlign = TextAlign.End)
-- Remove by inject() from CharacterCreatorViewModel
+  - add tests to CharacterCreatorViewModel
 - Why is gameSystemHolder.gameSystem = gameSystem in CharacterCreatorComposeEspressoTest required by other tests?
 - CharacterCreatorEspressoTest.createCharacter_onAbilityScoresFragment_createNewCharacter enable out commented code
 - CharacterCreatorEspressoTest.navigate_fromRaceAndClassToAbilityScores enable out commented code
