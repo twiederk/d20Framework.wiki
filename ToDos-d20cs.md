@@ -12,7 +12,6 @@
 - AbilityScoresComposeFragment
   - allow to edit the attributes values
   - align attribute value and modifier to end (textAlign = TextAlign.End)
-- remember RuleService and DisplayService
 - Remove by inject() from CharacterCreatorViewModel
 - Why is gameSystemHolder.gameSystem = gameSystem in CharacterCreatorComposeEspressoTest required by other tests?
 - CharacterCreatorEspressoTest.createCharacter_onAbilityScoresFragment_createNewCharacter enable out commented code
