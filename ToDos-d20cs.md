@@ -12,6 +12,7 @@
 - AbilityScoresComposeFragment
   - allow attribute values only between 1 and 30
   - align composable in one row
+    - Jetpack Compose: Data Tables? (https://proandroiddev.com/jetpack-compose-data-tables-33a247f59fd5)
   - align attribute value and modifier to end (textAlign = TextAlign.End)
   - add tests to CharacterCreatorViewModel
 - Why is gameSystemHolder.gameSystem = gameSystem in CharacterCreatorComposeEspressoTest required by other tests?
@@ -20,9 +21,11 @@
 - enable skipped tests
 - Jetpack Compose preview not working with Koin: java.lang.IllegalStateException: KoinApplication has not been started
 - add Espresso test for display of modifier
-
-
-
+- rewrite all tests for CharacterCreator
+  - display RaceAndClassFragment
+  - display AbilityScoresComposeFragment
+  - create character from RaceAndClassFragment
+  - create character from AbilityScoresComposeFragment
 
 # Know-How
 - AideDD (https://www.aidedd.org/en/)
