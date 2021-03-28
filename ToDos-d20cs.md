@@ -42,6 +42,7 @@
   - Source (https://github.com/franciscobarrios/NavCompose)
 - Jetpack Compose: State (https://developer.android.com/jetpack/compose/state)
 - Jetpack Compose: State (https://www.youtube.com/watch?v=mymWGMy9pYI)
+- Testing cheatsheet (https://developer.android.com/jetpack/compose/testing-cheatsheet)
 
 
 # Ideas
