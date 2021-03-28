@@ -10,9 +10,8 @@
 
 ## ToDos
 - AbilityScoresComposeFragment
-  - allow to edit the attributes values
-    - add a plus and minus button
-    - allow attribute values only between 1 and 30
+  - allow attribute values only between 1 and 30
+  - align composable in one row
   - align attribute value and modifier to end (textAlign = TextAlign.End)
   - add tests to CharacterCreatorViewModel
 - Why is gameSystemHolder.gameSystem = gameSystem in CharacterCreatorComposeEspressoTest required by other tests?
