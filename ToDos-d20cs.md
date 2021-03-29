@@ -10,11 +10,14 @@
 
 ## ToDos
 - AbilityScoresComposeFragment
+  - remove Boxes?
+  - @composable = class?
+  - modifier = Modifier.alignByBaseline()
+  - extract @composable to separate class
   - allow attribute values only between 1 and 30
-  - align composable in one row
-    - Jetpack Compose: Data Tables? (https://proandroiddev.com/jetpack-compose-data-tables-33a247f59fd5)
-  - align attribute value and modifier to end (textAlign = TextAlign.End)
   - add tests to CharacterCreatorViewModel
+- read about Jetpack Compose widgets
+- checkout all Jepack Compose example apps
 - Why is gameSystemHolder.gameSystem = gameSystem in CharacterCreatorComposeEspressoTest required by other tests?
 - CharacterCreatorEspressoTest.createCharacter_onAbilityScoresFragment_createNewCharacter enable out commented code
 - CharacterCreatorEspressoTest.navigate_fromRaceAndClassToAbilityScores enable out commented code
