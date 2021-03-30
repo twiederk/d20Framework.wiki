@@ -10,21 +10,21 @@
 
 ## ToDos
 - AbilityScoresComposeFragment
-  - remove Boxes?
   - allow attribute values only between 1 and 30
-  - add tests to CharacterCreatorViewModel
-- read about Jetpack Compose widgets
-- Why is gameSystemHolder.gameSystem = gameSystem in CharacterCreatorComposeEspressoTest required by other tests?
-- CharacterCreatorEspressoTest.createCharacter_onAbilityScoresFragment_createNewCharacter enable out commented code
-- CharacterCreatorEspressoTest.navigate_fromRaceAndClassToAbilityScores enable out commented code
-- enable skipped tests
-- add Espresso test for display of modifier
-- update CharacterCreator.adoc
 - rewrite all tests for CharacterCreator
+  - add tests to CharacterCreatorViewModel
   - display RaceAndClassFragment
   - display AbilityScoresComposeFragment
   - create character from RaceAndClassFragment
   - create character from AbilityScoresComposeFragment
+  - Why is gameSystemHolder.gameSystem = gameSystem in CharacterCreatorComposeEspressoTest required by other tests?
+  - CharacterCreatorEspressoTest.createCharacter_onAbilityScoresFragment_createNewCharacter enable out commented code
+  - CharacterCreatorEspressoTest.navigate_fromRaceAndClassToAbilityScores enable out commented code
+  - enable skipped tests
+  - add Espresso test for display of modifier
+- update CharacterCreator.adoc
+
+
 
 # Know-How
 - AideDD (https://www.aidedd.org/en/)
@@ -44,10 +44,10 @@
 - Testing cheatsheet (https://developer.android.com/jetpack/compose/testing-cheatsheet)
 
 
+
 # Ideas
 - use Material Design (green and blue)
 - support light and dark mode
-
 - replace RaceAndClassFragment with RaceAndClassComposeFragment
 - implement what I need to plays with my kids
   - combat values (INI, HP) and weapon attacks on one PageFragment (Combat/Battle)
@@ -55,7 +55,7 @@
 - allow to order PageFragments
 - allow to hide PageFragments
 - firebase analyics
-  - What games is selected?
+  - What game system is selected?
   - What is done before the app is removed?
 - add all subclasses of Player's Handbook, but they're not part of the OGL
 - add Bruenor to dnd5e_character.sql
@@ -72,4 +72,7 @@
   - subclasses in DnD5e only add abilities
   - archetypes in Pathfinder add and replace abilities
 - install newest version on Kindle
+- AbilityScoresScreen
+  - AttributeRow should align to baseline
+
 
