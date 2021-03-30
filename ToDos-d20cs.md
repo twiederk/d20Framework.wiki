@@ -11,9 +11,9 @@
 ## ToDos
 - AbilityScoresComposeFragment
   - remove Boxes?
-  - @composable = class?
+  - @composable = package functions
   - modifier = Modifier.alignByBaseline()
-  - extract @composable to separate class
+  - extract @composable to separate file
   - allow attribute values only between 1 and 30
   - add tests to CharacterCreatorViewModel
 - read about Jetpack Compose widgets
