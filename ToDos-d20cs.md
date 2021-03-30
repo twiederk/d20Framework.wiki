@@ -11,16 +11,13 @@
 ## ToDos
 - AbilityScoresComposeFragment
   - remove Boxes?
-  - modifier = Modifier.alignByBaseline()
   - allow attribute values only between 1 and 30
   - add tests to CharacterCreatorViewModel
 - read about Jetpack Compose widgets
-- checkout all Jepack Compose example apps
 - Why is gameSystemHolder.gameSystem = gameSystem in CharacterCreatorComposeEspressoTest required by other tests?
 - CharacterCreatorEspressoTest.createCharacter_onAbilityScoresFragment_createNewCharacter enable out commented code
 - CharacterCreatorEspressoTest.navigate_fromRaceAndClassToAbilityScores enable out commented code
 - enable skipped tests
-- Jetpack Compose preview not working with Koin: java.lang.IllegalStateException: KoinApplication has not been started
 - add Espresso test for display of modifier
 - update CharacterCreator.adoc
 - rewrite all tests for CharacterCreator
