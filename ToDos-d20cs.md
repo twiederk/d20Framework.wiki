@@ -1,6 +1,6 @@
 ## Requirements
 - DnD5e
-  - read rules about saves, feats, skills, weapon attacks and spell casting (wizard)
+  - read rules about saves, feats, skills, spell casting (wizard) and weapon attacks
   + add feats
 - Technical
   - replace AbilityScoresFragment with AbilityScoresComposeFragment
