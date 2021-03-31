@@ -9,8 +9,6 @@
 
 
 ## ToDos
-- AbilityScoresComposeFragment
-  - allow attribute values only between 1 and 30
 - rewrite all tests for CharacterCreator
   - add tests to CharacterCreatorViewModel
   - display RaceAndClassFragment
