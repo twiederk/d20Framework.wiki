@@ -9,17 +9,13 @@
 
 
 ## ToDos
-- rewrite all tests for CharacterCreator
-  - add tests to CharacterCreatorViewModel
-  - display RaceAndClassFragment
+- rewrite all Espresso tests for CharacterCreator
   - display AbilityScoresComposeFragment
-  - create character from RaceAndClassFragment
   - create character from AbilityScoresComposeFragment
-  - Why is gameSystemHolder.gameSystem = gameSystem in CharacterCreatorComposeEspressoTest required by other tests?
-  - CharacterCreatorEspressoTest.createCharacter_onAbilityScoresFragment_createNewCharacter enable out commented code
-  - CharacterCreatorEspressoTest.navigate_fromRaceAndClassToAbilityScores enable out commented code
-  - enable skipped tests
-  - add Espresso test for display of modifier
+  - add assert for display of modifier
+- add unit tests to CharacterCreatorViewModel
+  - onRollDice
+  - assert displayModifier in tests
 - update CharacterCreator.adoc
 
 
