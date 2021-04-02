@@ -80,4 +80,5 @@
   - Diese Unternehmen brauchen einen Plan, ein Ziel, eine Strategie. Sie müssen zu ihrem Kerngeschäft zurückfinden und eine Strategie und Vision für ihr Produkt erarbeiten.
   - Die Frage an den Kunden nach dem Grund der Anforderung, welches Problem es für ihn löst, die Wirkung, die er sich wünscht, klärt den Kontext der Anforderung.
   - Wenn der Produzent weiß, wie und wozu der Kunde das Produkt benutzt, ist er auch wieder Experte für sein eigenes Produkt. Er weiß besser, was noch am Produkt fehlt und nutzt den Input des Kunden als Feedback und Aufforderung, eine gute Lösung zu erarbeiten.
+- Apps that target Android 11+ and need to access external storage must comply with the All Files Access Permission policy, so users have more access control over their device storage. (https://support.google.com/googleplay/android-developer/answer/10467955)
 
