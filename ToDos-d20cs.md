@@ -9,6 +9,7 @@
 
 
 ## ToDos
+- all attributes should call viewModel => AbilityScoresComposeFragement.onCreateCharacter should be called by view model
 - rewrite all Espresso tests for CharacterCreator
   - Is it necessary that the activity does something with Koin?
     - Start AbilityScoresScreen with same paramater as the AbilityScoresComposeFragement does
