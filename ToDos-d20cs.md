@@ -14,12 +14,12 @@
     - Is is it possible to influence he launching/starting point of the activity
   - TRY:
     - Start AbilityScoresScreen with same paramater as the AbilityScoresComposeFragement does
-      - Is Koin started?
       - Does it behave the exactly the same as if started within the CharacterCreatorActivity?
         - If not, is it possible to configure/mock Koin properly?
       - Test to createCharacter and check if CharacterSheetActivity is called
   - display AbilityScoresComposeFragment
   - create character from AbilityScoresComposeFragment
+  - Is it necessary that the activity does something with coin?
   - add assert for display of modifier
 - add unit tests to CharacterCreatorViewModel
   - onRollDice
