@@ -1,15 +1,14 @@
 ## Requirements
 - DnD5e
-  - read rules about saves, feats, skills, spell casting (wizard) and weapon attacks
+  + read rules about saves, feats, skills, spell casting (wizard)
   + add feats
 - Technical
-  - replace AbilityScoresFragment with AbilityScoresComposeFragment
+  + replace AbilityScoresFragment with AbilityScoresComposeFragment
   - update dependencies  
 
 
 
 ## ToDos
-- update CharacterCreator.adoc
 
 
 
