@@ -1,10 +1,10 @@
 ## Requirements
-- DnD5e
++ DnD5e
   + read rules about saves, feats, skills, spell casting (wizard)
   + add feats
-- Technical
++ Technical
   + replace AbilityScoresFragment with AbilityScoresComposeFragment
-  - update dependencies  
+  + update dependencies  
 
 
 
