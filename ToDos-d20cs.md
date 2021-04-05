@@ -11,17 +11,8 @@
 ## ToDos
 - all attributes should call viewModel => AbilityScoresComposeFragement.onCreateCharacter should be called by view model
 - rewrite all Espresso tests for CharacterCreator
-  - Is it necessary that the activity does something with Koin?
-    - Start AbilityScoresScreen with same paramater as the AbilityScoresComposeFragement does
-    - Does it behave the exactly the same as if started within the CharacterCreatorActivity?
-      - If not, is it possible to configure/mock Koin properly?
-    - Test to createCharacter and check if CharacterSheetActivity is called
-  - display AbilityScoresComposeFragment
-  - create character from AbilityScoresComposeFragment
-  - add assert for display of modifier
 - add unit tests to CharacterCreatorViewModel
   - onRollDice
-  - assert displayModifier in tests
 - update CharacterCreator.adoc
 
 
@@ -72,8 +63,9 @@
   - subclasses in DnD5e only add abilities
   - archetypes in Pathfinder add and replace abilities
 - install newest version on Kindle
-- AbilityScoresScreen
+- AbilityScoresScreen/AbilityScoresComposeFragment
   - AttributeRow should align to baseline
+  - create Espresso test to create character
 - Backlog überfüllt? Ein Produkt ist mehr als die Summe seiner Funktionalitäten (https://blog.codecentric.de/2021/03/backlog-ueberfuellt-ein-produkt-ist-mehr-als-die-summe-seiner-funktionalitaeten/)
   - Diese Unternehmen brauchen einen Plan, ein Ziel, eine Strategie. Sie müssen zu ihrem Kerngeschäft zurückfinden und eine Strategie und Vision für ihr Produkt erarbeiten.
   - Die Frage an den Kunden nach dem Grund der Anforderung, welches Problem es für ihn löst, die Wirkung, die er sich wünscht, klärt den Kontext der Anforderung.
