@@ -32,6 +32,7 @@
 
 
 # Ideas
+- Update Koin to current version
 - use Material Design (green and blue)
 - support light and dark mode
 - replace RaceAndClassFragment with RaceAndClassComposeFragment
