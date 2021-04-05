@@ -9,10 +9,6 @@
 
 
 ## ToDos
-- all attributes should call viewModel => AbilityScoresComposeFragement.onCreateCharacter should be called by view model
-- rewrite all Espresso tests for CharacterCreator
-- add unit tests to CharacterCreatorViewModel
-  - onRollDice
 - update CharacterCreator.adoc
 
 
