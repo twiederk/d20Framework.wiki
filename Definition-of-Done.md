@@ -23,7 +23,7 @@
 * all code changes committed
 * all unit and instrumentation tests are green
   * unit tests: 177 / 177
-    * coverage com.android.ash.charactersheet: Class: 29% | Method: 11% | Line: 10%
+  * com.android.ash.charactersheet: Class: 29% | Method: 11% | Line: 10%
   * instrumented tests: 248 / 248
 * number of @SuppressWarnings: 11
 * inspect code (scope: No SQL)
