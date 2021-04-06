@@ -1,15 +1,10 @@
 ## Requirements
-+ DnD5e
-  + read rules about saves, feats, skills, spell casting (wizard)
-  + add feats
-+ Technical
-  + replace AbilityScoresFragment with AbilityScoresComposeFragment
-  + update dependencies  
 
 
 
 ## ToDos
-- DoD
+- send Know*How links to OnlineKnowHowList project
+- move ideas to backlog (C:\Daten\projects\DnDFramework\Projektmanagement\d20cs_Backlog.docx)
 - Release
 
 
