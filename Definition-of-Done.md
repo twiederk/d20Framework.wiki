@@ -22,9 +22,9 @@
 * check release notes in strings.xml
 * all code changes committed
 * all unit and instrumentation tests are green
-* number of tests: 251 / 151
-* JUnit test coverage com.android.ash.charactersheet
-  * Class: 29% | Method: 11% | Line: 10%
+  * unit tests: 177 / 177
+    * coverage com.android.ash.charactersheet: Class: 29% | Method: 11% | Line: 10%
+  * instrumented tests: 248 / 248
 * number of @SuppressWarnings: 11
 * inspect code (scope: No SQL)
   * Android: 29 warnings
