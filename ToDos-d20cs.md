@@ -30,6 +30,7 @@
 - Jetpack Compose: State (https://developer.android.com/jetpack/compose/state)
 - Jetpack Compose: State (https://www.youtube.com/watch?v=mymWGMy9pYI)
 - Testing cheatsheet (https://developer.android.com/jetpack/compose/testing-cheatsheet)
+- Unboxing Koin 2.1 (https://medium.com/koin-developers/unboxing-koin-2-1-7f1133ebb790)
 
 
 
