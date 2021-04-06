@@ -27,8 +27,8 @@
   * instrumented tests: 248 / 248
 * number of @SuppressWarnings: 11
 * inspect code (scope: No SQL)
-  * Android: 29 warnings
-  * Java 32 warnings
+  * Android: 20 warnings
+  * Java 29 warnings
   * Kotlin 1 warning
   * Proofreading 71 typos
   * XML 6 warnings
