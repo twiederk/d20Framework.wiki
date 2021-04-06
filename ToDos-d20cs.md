@@ -3,28 +3,11 @@
 
 
 ## ToDos
-- send Know*How links to OnlineKnowHowList project
 - move ideas to backlog (C:\Daten\projects\DnDFramework\Projektmanagement\d20cs_Backlog.docx)
 - Hot fix: return true; instead of try-catch
 
 
 # Know-How
-- AideDD (https://www.aidedd.org/en/)
-  - very nice character builder (https://www.aidedd.org/dnd-builder)
-  - feats (https://www.aidedd.org/dnd-filters/feats.php)
-- feats https://jsigvard.com/dnd/Feats.html
-- http://dnd5e.wikidot.com/
-- Architecture in Jetpack Compose — MVP, MVVM, & MVI (https://proandroiddev.com/architecture-in-jetpack-compose-mvp-mvvm-mvi-17d8170a13fd)
-- Big Query Docs (https://cloud.google.com/bigquery/docs)
-- Big Query Sandbox (https://cloud.google.com/bigquery/docs/sandbox)
-- Big Query Quickstart (https://cloud.google.com/bigquery/docs/quickstarts/quickstart-web-ui)
-- Koin & Jetpack Compose: https://insert-koin.io/docs/reference/koin-android/compose/
-- Navigating with Jetpack Compose (https://medium.com/swlh/navigating-with-jetpack-compose-ddaab05054d2)
-  - Source (https://github.com/franciscobarrios/NavCompose)
-- Jetpack Compose: State (https://developer.android.com/jetpack/compose/state)
-- Jetpack Compose: State (https://www.youtube.com/watch?v=mymWGMy9pYI)
-- Testing cheatsheet (https://developer.android.com/jetpack/compose/testing-cheatsheet)
-- Unboxing Koin 2.1 (https://medium.com/koin-developers/unboxing-koin-2-1-7f1133ebb790)
 
 
 
