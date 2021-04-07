@@ -1,5 +1,7 @@
 ## Requirements
+- update Koin to current version
 
+- does the MessageManager constructor need a reference to context?
 
 
 ## ToDos
