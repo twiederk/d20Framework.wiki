@@ -20,3 +20,4 @@
 
 
 # Ideas
+- add characters to DnD5e: Leraline Quralyn, Linda von Steinau, Leon von Steinau
