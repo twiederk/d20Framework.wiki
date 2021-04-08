@@ -9,6 +9,7 @@
 - remove weapon_temp, armor_temp and good_temp
 - add weapons
   - fill columns "Weapon Encumbrance", "Weapon Category", "Weapon Family" and "Range Increment"
+  - add ammo
 - add armor
   - fill column "Armor Check Penalty"
 - add goods
