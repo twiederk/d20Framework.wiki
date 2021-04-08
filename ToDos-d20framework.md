@@ -8,7 +8,7 @@
 # ToDos
 - remove weapon_temp
 - add weapons
-  - fill columns "Weapon Encumbrance", "Weapon Category", "Weapon Family" and "Range Increment"
+  - fill columns "Weapon Category", "Weapon Family" and "Range Increment"
   - add ammo
   - add background color
   - add INSERT statements
