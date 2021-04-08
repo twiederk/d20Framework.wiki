@@ -13,6 +13,7 @@
 - add armor
   - fill column "Armor Check Penalty"
 - add goods
+  - add mount gear
 
 
 
