@@ -18,6 +18,11 @@
 
 
 # Know-How
+- https://www.aidedd.org/en/rules/equipment/
+- https://www.aidedd.org/en/rules/equipment/armor/
+- https://www.aidedd.org/en/rules/equipment/weapons/
+- https://www.aidedd.org/en/rules/equipment/adventuring-gear/
+- https://www.aidedd.org/en/rules/equipment/tools/
 
 
 
