@@ -8,7 +8,9 @@
 # ToDos
 - remove weapon_temp
 - add weapons
-  - fill columns "Weapon Category", "Weapon Family" and "Range Increment"
+  - how to handle Versatile weapons? compare to bastard sword
+  - fill column "Weapon Family"
+  - fill column "Range Increment" use first or second value? Is it Number or String?
   - add ammo
   - add background color
   - add INSERT statements
