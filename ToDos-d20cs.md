@@ -23,6 +23,7 @@
 - https://www.aidedd.org/en/rules/equipment/weapons/
 - https://www.aidedd.org/en/rules/equipment/adventuring-gear/
 - https://www.aidedd.org/en/rules/equipment/tools/
+- Ascii Art Generator (https://patorjk.com/software/taag/#p=display&f=Graffiti&t=Type%20Something%20)
 
 
 
