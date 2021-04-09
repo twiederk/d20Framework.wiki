@@ -6,16 +6,11 @@
 
 
 # ToDos
-- remove weapon_temp
 - add weapons
-  - add background color
   - add INSERT statements
 - add armor
-  - add background color
   - add INSERT statements
 - add goods
-  - add mount and mount gear
-  - add background color
   - add INSERT statements
 
 
