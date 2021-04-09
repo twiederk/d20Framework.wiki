@@ -6,12 +6,6 @@
 
 
 # ToDos
-- add weapons
-  - add INSERT statements
-- add armor
-  - add INSERT statements
-- add goods
-  - add INSERT statements
 
 
 
