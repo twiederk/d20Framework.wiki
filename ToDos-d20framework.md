@@ -8,8 +8,6 @@
 # ToDos
 - remove weapon_temp
 - add weapons
-  - how to handle Versatile weapons? compare to bastard sword
-  - fill column "Weapon Family"
   - add background color
   - add INSERT statements
 - add armor
