@@ -14,6 +14,18 @@
 
 
 # ToDos
+- add name
+- add player
+- add race
+  - order races alphabetically
+- add sex/gender
+- add align
+- add class
+- add create character
+- implement AbstarctCharacterCreatorComposeFragment to reuse functions OR use extended functions
+- replace view stack toolbar with compose toolbar
+- delete RaceAndClassFragment, fragment_race_and_class.xml
+- convert view stack tests to compose tests
 
 
 
@@ -30,3 +42,5 @@
 
 
 # Ideas
+- replace navigation of Character Creator with modern navigation instead of button navigation
+
