@@ -19,8 +19,10 @@
 - add sex/gender
 - add align
 - add class
-- implement AbstarctCharacterCreatorComposeFragment to reuse functions OR use extended functions
 - replace view stack toolbar with compose toolbar
+  - display image of unknown character in toolbar
+- separate view model of RaceAndClassComposeFragment and AbilityScoresComposeFragment
+- implement AbstarctCharacterCreatorComposeFragment to reuse functions OR use extended functions
 - delete RaceAndClassFragment, fragment_race_and_class.xml
 - convert view stack tests to compose tests
 
@@ -40,4 +42,6 @@
 
 # Ideas
 - replace navigation of Character Creator with modern navigation instead of button navigation
+- buy content (icons) for RPG (check Marketplaces (Unity, Unreal, Godot))
+  - use icons for classes and races in Character Creator
 
