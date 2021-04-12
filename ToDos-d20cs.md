@@ -9,6 +9,7 @@
 - update Koin to current version
 - replace RaceAndClassFragment with RaceAndClassComposeFragment
   - order races alphabetically
+  - order classes alphabetically
   - does the MessageManager constructor need a reference to context?
 
 
