@@ -15,11 +15,10 @@
 
 
 # ToDos
-- add race
-  - order races alphabetically
-- add sex/gender
-- add align
-- add class
+- implement createCharacter on RaceAndClassComposeFragment
+  - convert race, class, sex and alignment from String to proper class
+- order races alphabetically
+- order classes alphabetically
 - replace view stack toolbar with compose toolbar
   - display image of unknown character in toolbar
 - bug: CharacterCreateViewModel isn't reset after character creation, even classes of other game systems are reused!!!
