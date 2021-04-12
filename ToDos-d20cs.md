@@ -15,6 +15,7 @@
 
 
 # ToDos
+- fix unit tests
 - implement createCharacter on RaceAndClassComposeFragment
   - convert race, class, sex and alignment from String to proper class
 - order races alphabetically
