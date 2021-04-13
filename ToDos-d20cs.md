@@ -15,7 +15,7 @@
 
 # ToDos
 - replace view stack toolbar with compose toolbar
-  - display image of unknown character in toolbar
+  - https://developer.android.com/reference/kotlin/androidx/compose/material/package-summary#topappbar
 - bug: CharacterCreateViewModel isn't reset after character creation, even classes of other game systems are reused!!!
 - separate view model of RaceAndClassComposeFragment and AbilityScoresComposeFragment
 - implement AbstarctCharacterCreatorComposeFragment to reuse functions OR use extended functions
@@ -34,7 +34,8 @@
 - https://medium.com/google-developer-experts/exploring-jetpack-compose-canvas-the-power-of-drawing-8cc60815babe
 - https://medium.com/over-engineering/getting-started-with-drawing-on-the-android-canvas-621cf512f4c7
 - Jetpack Compose Catalog (https://www.jetpackcompose.app/)
-https://developer.android.com/reference/kotlin/androidx/compose/material/package-summary
+- https://developer.android.com/reference/kotlin/androidx/compose/material/package-summary
+
 
 
 
