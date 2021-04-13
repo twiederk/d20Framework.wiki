@@ -36,6 +36,8 @@
 - https://medium.com/over-engineering/getting-started-with-drawing-on-the-android-canvas-621cf512f4c7
 - Jetpack Compose Catalog (https://www.jetpackcompose.app/)
 - https://developer.android.com/reference/kotlin/androidx/compose/material/package-summary
+- https://github.com/JetBrains/compose-jb/blob/master/tutorials/Getting_Started/README.md
+- https://www.jetbrains.com/de-de/lp/compose/
 
 
 
