@@ -8,15 +8,12 @@
 + Hot fix: return true; instead of try-catch
 - update Koin to current version
 - replace RaceAndClassFragment with RaceAndClassComposeFragment
-  - order races alphabetically
-  - order classes alphabetically
+  + order races and classes alphabetically
   - does the MessageManager constructor need a reference to context?
 
 
 
 # ToDos
-- order races alphabetically
-- order classes alphabetically
 - replace view stack toolbar with compose toolbar
   - display image of unknown character in toolbar
 - bug: CharacterCreateViewModel isn't reset after character creation, even classes of other game systems are reused!!!
