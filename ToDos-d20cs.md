@@ -15,7 +15,7 @@
 
 # ToDos
 - display d20cs icon in toolbar
-- display navigation buttons at the bottom
+- content of scaffold must be scollable
 - remove MessageManager use compose.AlertDialog instead
 - bug: CharacterCreateViewModel isn't reset after character creation, even classes of other game systems are reused!!!
 - separate view model of RaceAndClassComposeFragment and AbilityScoresComposeFragment
