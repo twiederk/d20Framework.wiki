@@ -6,10 +6,11 @@
 ## Technical
 + update copyright in AboutActivity
 + Hot fix: return true; instead of try-catch
-- update Koin to current version
 - replace RaceAndClassFragment with RaceAndClassComposeFragment
   + order races and classes alphabetically
   - does the MessageManager constructor need a reference to context?
+- update Koin to current version
+
 
 
 
