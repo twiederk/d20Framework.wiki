@@ -43,7 +43,8 @@
 
 
 # Ideas
-- replace navigation of Character Creator with modern navigation instead of button navigation
+- use navigation of Jetsury (compose-example) in character creator
 - buy content (icons) for RPG (check Marketplaces (Unity, Unreal, Godot))
   - use icons for classes and races in Character Creator
+
 
