@@ -15,8 +15,6 @@
 
 
 # ToDos
-- content of scaffold must be scollable
-  - https://developer.android.com/jetpack/compose/gestures#scrolling
 - remove MessageManager use compose.AlertDialog instead
 - bug: CharacterCreateViewModel isn't reset after character creation, even classes of other game systems are reused!!!
 - implement AbstarctCharacterCreatorComposeFragment to reuse functions OR use extended functions
@@ -39,15 +37,17 @@
 - https://github.com/JetBrains/compose-jb/blob/master/tutorials/Getting_Started/README.md
 - https://www.jetbrains.com/de-de/lp/compose/
 - https://www.codejava.net/java-se/jdbc/java-jdbc-example-connect-to-microsoft-access-database
+- https://developer.android.com/jetpack/compose/gestures#scrolling
 
 
 
 # Ideas
-- use navigation of Jetsury (compose-example) in character creator
+- use navigation of Jetsurvey (compose-example) in character creator
 - buy content (icons) for RPG (check Marketplaces (Unity, Unreal, Godot))
   - use icons for classes and races in Character Creator
 - Character Creator
   - display d20cs icon in toolbar
   - separate view model of RaceAndClassComposeFragment and AbilityScoresComposeFragment
+  - hide bottom navigation if scrolled to end of content
 
 
