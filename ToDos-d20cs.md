@@ -8,7 +8,6 @@
 + Hot fix: return true; instead of try-catch
 - replace RaceAndClassFragment with RaceAndClassComposeFragment
   + order races and classes alphabetically
-  - does the MessageManager constructor need a reference to context?
 - update Koin to current version
 
 
@@ -57,6 +56,5 @@
 - Character Creator
   - display d20cs icon in toolbar
   - separate view model of RaceAndClassComposeFragment and AbilityScoresComposeFragment
-  - hide bottom navigation if scrolled to end of content
 
 
