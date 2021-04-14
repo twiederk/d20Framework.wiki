@@ -15,11 +15,10 @@
 
 
 # ToDos
-- display d20cs icon in toolbar
 - content of scaffold must be scollable
+  - https://developer.android.com/jetpack/compose/gestures#scrolling
 - remove MessageManager use compose.AlertDialog instead
 - bug: CharacterCreateViewModel isn't reset after character creation, even classes of other game systems are reused!!!
-- separate view model of RaceAndClassComposeFragment and AbilityScoresComposeFragment
 - implement AbstarctCharacterCreatorComposeFragment to reuse functions OR use extended functions
 - delete RaceAndClassFragment, fragment_race_and_class.xml
 - convert view stack tests to compose tests
@@ -47,5 +46,8 @@
 - use navigation of Jetsury (compose-example) in character creator
 - buy content (icons) for RPG (check Marketplaces (Unity, Unreal, Godot))
   - use icons for classes and races in Character Creator
+- Character Creator
+  - display d20cs icon in toolbar
+  - separate view model of RaceAndClassComposeFragment and AbilityScoresComposeFragment
 
 
