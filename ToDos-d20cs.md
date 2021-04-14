@@ -14,8 +14,8 @@
 
 
 # ToDos
-- replace view stack toolbar with compose toolbar
-  - https://developer.android.com/reference/kotlin/androidx/compose/material/package-summary#topappbar
+- display d20cs icon in toolbar
+- stretch each fragment to use whole screen and display buttons at the bottom
 - remove MessageManager use compose.AlertDialog instead
 - bug: CharacterCreateViewModel isn't reset after character creation, even classes of other game systems are reused!!!
 - separate view model of RaceAndClassComposeFragment and AbilityScoresComposeFragment
