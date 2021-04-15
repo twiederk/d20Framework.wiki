@@ -16,7 +16,6 @@
 # ToDos
 - bug: CharacterCreateViewModel isn't reset after character creation, even classes of other game systems are reused!!!
 - implement AbstarctCharacterCreatorComposeFragment to reuse functions OR use extended functions
-- delete RaceAndClassFragment, fragment_race_and_class.xml
 - convert view stack tests to compose tests
 
 
