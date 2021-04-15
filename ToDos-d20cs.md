@@ -15,7 +15,6 @@
 
 # ToDos
 - bug: CharacterCreateViewModel isn't reset after character creation, even classes of other game systems are reused!!!
-- implement AbstarctCharacterCreatorComposeFragment to reuse functions OR use extended functions
 - convert view stack tests to compose tests
 
 
@@ -55,5 +54,6 @@
   - display d20cs icon in toolbar
   - remove MessageManager use compose.AlertDialog instead
   - separate view model of RaceAndClassComposeFragment and AbilityScoresComposeFragment
+  - move createCharacter from AbstractCharacterCreatorComposeFragment to CharacterCreatorViewModel: (activity) -> Unit
 
 
