@@ -14,7 +14,6 @@
 
 
 # ToDos
-- bug: CharacterCreateViewModel isn't reset after character creation, even classes of other game systems are reused!!!
 - convert view stack tests to compose tests
 
 
