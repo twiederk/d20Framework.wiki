@@ -46,6 +46,7 @@
 
 ## Godot
 - GDScript Basics (https://docs.godotengine.org/en/stable/getting_started/scripting/gdscript/gdscript_basics.html)
+- call-down and signal-up
 
 
 # Ideas
