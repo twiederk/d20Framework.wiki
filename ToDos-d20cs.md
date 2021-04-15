@@ -6,18 +6,16 @@
 ## Technical
 + update copyright in AboutActivity
 + Hot fix: return true; instead of try-catch
-- replace RaceAndClassFragment with RaceAndClassComposeFragment
++ replace RaceAndClassFragment with RaceAndClassComposeFragment
   + order races and classes alphabetically
 - update Koin to current version
 
 
 
-
 # ToDos
-- convert view stack tests to compose tests
-  - clean up RaceAndClassEspressoTest
-  - rename RaceAndClassEspressoTest and AbilityScoresEspressoTest to *ComposeTest
-    - update docu about tests
+- update Koin to current version
+- DoD
+- Release
 
 
 
