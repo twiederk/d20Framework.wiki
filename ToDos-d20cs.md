@@ -14,7 +14,6 @@
 
 
 # ToDos
-- remove MessageManager use compose.AlertDialog instead
 - bug: CharacterCreateViewModel isn't reset after character creation, even classes of other game systems are reused!!!
 - implement AbstarctCharacterCreatorComposeFragment to reuse functions OR use extended functions
 - delete RaceAndClassFragment, fragment_race_and_class.xml
@@ -55,6 +54,7 @@
   - use icons for classes and races in Character Creator
 - Character Creator
   - display d20cs icon in toolbar
+  - remove MessageManager use compose.AlertDialog instead
   - separate view model of RaceAndClassComposeFragment and AbilityScoresComposeFragment
 
 
