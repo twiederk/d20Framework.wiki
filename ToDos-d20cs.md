@@ -15,7 +15,6 @@
 
 # ToDos
 - convert view stack tests to compose tests
-  - try createAndroidComposeRule<CharacterCreateActivity> once more (time boxed)
   - clean up RaceAndClassEspressoTest
   - rename RaceAndClassEspressoTest and AbilityScoresEspressoTest to *ComposeTest
     - update docu about tests
