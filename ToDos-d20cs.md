@@ -15,6 +15,10 @@
 
 # ToDos
 - convert view stack tests to compose tests
+  - try createAndroidComposeRule<CharacterCreateActivity> once more (time boxed)
+  - clean up RaceAndClassEspressoTest
+  - rename RaceAndClassEspressoTest and AbilityScoresEspressoTest to *ComposeTest
+    - update docu about tests
 
 
 
@@ -54,5 +58,15 @@
   - remove MessageManager use compose.AlertDialog instead
   - separate view model of RaceAndClassComposeFragment and AbilityScoresComposeFragment
   - move createCharacter from AbstractCharacterCreatorComposeFragment to CharacterCreatorViewModel: (activity) -> Unit
+  - implement tests for navigation between different fragments of character creator
+  - implement tests to create character from different fragments of character creator
+- solve Problem with Compose Espresso Tests
+  Problem: createAndroidComposeRule<MyActivity> starts activity before it is possible to modify the Koin module
+  Solution 1: Write own ActivityScenarioRule and use it to launch the activity at a specific point.
+  - Pro: solution suggested in the official documenation
+  - Contra: missing know-how
+  Solution 2: Create own JUnit4 rule and execute ist before the createAndroidComposeRule using @Order (see Hilt rule in compose-examples)
+  - Pro: implementing own JUnit4 rule might be easier than implementing own ActivityScenario
+  - Contra: missing know-how
 
 
