@@ -40,12 +40,14 @@
 - Compose for Desktop (https://www.jetbrains.com/de-de/lp/compose/)
 - Getting Started (https://github.com/JetBrains/compose-jb/blob/master/tutorials/Getting_Started/README.md)
 
-# JDBC
+## JDBC
 - Java JDBC Example Connect to Microsoft Access Database (https://www.codejava.net/java-se/jdbc/java-jdbc-example-connect-to-microsoft-access-database)
 
-# Ascii Art
+## Ascii Art
 - Ascii Art Generator (https://patorjk.com/software/taag/#p=display&f=Graffiti&t=Type%20Something%20)
 
+## Godot
+- GDScript Basics (https://docs.godotengine.org/en/stable/getting_started/scripting/gdscript/gdscript_basics.html)
 
 
 # Ideas
