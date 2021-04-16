@@ -8,11 +8,13 @@
 + Hot fix: return true; instead of try-catch
 + replace RaceAndClassFragment with RaceAndClassComposeFragment
   + order races and classes alphabetically
-- update Koin to 2.2.2
++ update Koin to 2.2.2
+- update dependencies
 
 
 
 # ToDos
+- update dependencies
 - DoD
 - Release
 
