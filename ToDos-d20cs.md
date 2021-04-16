@@ -8,12 +8,11 @@
 + Hot fix: return true; instead of try-catch
 + replace RaceAndClassFragment with RaceAndClassComposeFragment
   + order races and classes alphabetically
-- update Koin to current version
+- update Koin to 2.2.2
 
 
 
 # ToDos
-- update Koin to current version
 - DoD
 - Release
 
@@ -48,8 +47,13 @@
 - GDScript Basics (https://docs.godotengine.org/en/stable/getting_started/scripting/gdscript/gdscript_basics.html)
 - call-down and signal-up
 
+## Koin
+- What's next with Koin? — 2.2 & 3.0 releases (https://medium.com/koin-developers/whats-next-with-koin-2-2-3-0-releases-6c5464ae5e3d)
+- https://github.com/InsertKoinIO/koin#current-version
+
 
 # Ideas
+- update Koin to 3.0.1
 - use navigation of Jetsurvey (compose-example) in character creator
 - buy content (icons) for RPG (check Marketplaces (Unity, Unreal, Godot))
   - use icons for classes and races in Character Creator
