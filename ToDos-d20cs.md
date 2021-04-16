@@ -17,7 +17,14 @@
 - turned requirements into features of version (C:\Daten\projects\DnDFramework\Projektmanagement\d20cs_Versions.docx)
 - send Know*How links to OnlineKnowHowList project
 - move ideas to backlog (C:\Daten\projects\DnDFramework\Projektmanagement\d20cs_Backlog.docx)
-- Release d20cs
+- update versions (history.html)
+- upload and CHECK homepage!!!
+- update last changes (C:\Daten\projects\DnDFramework\Marketing\PressReleases\AndroidMarket)
+  - Added weapons, armor and goods of DnD 5e.
+  - Use of the latest GUI technology (Jetpack Compose) in character creation race and class screen.
+- add effort query (C:\Daten\projects\DnDFramework\Projektmanagement\d20cs.mdb)
+- update release plan (C:\Daten\projects\DnDFramework\Marketing\Releaseplan.xlsx)
+- add new version statistics (C:\Daten\projects\DnDFramework\Vertrieb\Statistik.xlsx)
 
 
 
