@@ -4,9 +4,9 @@
 
 * all code committed to VCS
 * all tests green
-* number of tests: 437, ignored: 7
+* number of tests: 452, ignored: 7
 * check test coverage
-  * Class: 76% | Method: 74% | Line: 67% | Branch: 43%
+  * Class: 76% | Method: 74% | Line: 67% | Branch: 53%
 * checked code with IntelliJ code inspection (scope: noXmlAndnoSql)
 * squashed to one commit
 * merged into master branch
