@@ -9,12 +9,11 @@
 + replace RaceAndClassFragment with RaceAndClassComposeFragment
   + order races and classes alphabetically
 + update Koin to 2.2.2
-- update dependencies
++ update dependencies
 
 
 
 # ToDos
-- update dependencies
 - DoD
 - Release
 
