@@ -1,28 +1,9 @@
 # Requirements
-## Business
-+ activate EquipmentPageFragment
-+ add weapons, armor and goods to DnD5e
-
-## Technical
-+ update copyright in AboutActivity
-+ Hot fix: return true; instead of try-catch
-+ replace RaceAndClassFragment with RaceAndClassComposeFragment
-  + order races and classes alphabetically
-+ update Koin to 2.2.2
-+ update dependencies
 
 
 
 # ToDos
-- upload and CHECK homepage!!!
-- turned requirements into features of version (C:\Daten\projects\DnDFramework\Projektmanagement\d20cs_Versions.docx)
 - move ideas to backlog (C:\Daten\projects\DnDFramework\Projektmanagement\d20cs_Backlog.docx)
-- update last changes (C:\Daten\projects\DnDFramework\Marketing\PressReleases\AndroidMarket)
-  - Added weapons, armor and goods of DnD 5e.
-  - Use of the latest GUI technology (Jetpack Compose) in character creation race and class screen.
-- add effort query (C:\Daten\projects\DnDFramework\Projektmanagement\d20cs.mdb)
-- update release plan (C:\Daten\projects\DnDFramework\Marketing\Releaseplan.xlsx)
-- add new version statistics (C:\Daten\projects\DnDFramework\Vertrieb\Statistik.xlsx)
 - pick requirements for next version
 
 
