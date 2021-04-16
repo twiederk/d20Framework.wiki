@@ -57,6 +57,8 @@
 
 # Ideas
 - update Koin to 3.0.1
+  - remove Logger.NONE from Application startKoin
+- fix quick wins of code inspection (unused resources, Kotlin findings)
 - use navigation of Jetsurvey (compose-example) in character creator
 - buy content (icons) for RPG (check Marketplaces (Unity, Unreal, Godot))
   - use icons for classes and races in Character Creator
