@@ -17,7 +17,6 @@
 - turned requirements into features of version (C:\Daten\projects\DnDFramework\Projektmanagement\d20cs_Versions.docx)
 - send Know*How links to OnlineKnowHowList project
 - move ideas to backlog (C:\Daten\projects\DnDFramework\Projektmanagement\d20cs_Backlog.docx)
-- update versions (history.html)
 - upload and CHECK homepage!!!
 - update last changes (C:\Daten\projects\DnDFramework\Marketing\PressReleases\AndroidMarket)
   - Added weapons, armor and goods of DnD 5e.
