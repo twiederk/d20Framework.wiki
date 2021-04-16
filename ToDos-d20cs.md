@@ -71,6 +71,10 @@
   - Contra: missing know-how
   Solution 2: Create own JUnit4 rule and execute ist before the createAndroidComposeRule using @Order (see Hilt rule in compose-examples)
   - Pro: implementing own JUnit4 rule might be easier than implementing own ActivityScenario
+    @get:Rule(order = 0)
+    val koinTestRule = KoinTestRule.create {
+      modules(coffeeAppModule)
+    }
   - Contra: missing know-how
 - jcenter is deprecated
   - Could not find org.asciidoctor:asciidoctor-gradle-plugin:1.5.12
