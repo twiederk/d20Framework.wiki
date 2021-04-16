@@ -14,10 +14,9 @@
 
 
 # ToDos
-- turned requirements into features of version (C:\Daten\projects\DnDFramework\Projektmanagement\d20cs_Versions.docx)
-- send Know*How links to OnlineKnowHowList project
-- move ideas to backlog (C:\Daten\projects\DnDFramework\Projektmanagement\d20cs_Backlog.docx)
 - upload and CHECK homepage!!!
+- turned requirements into features of version (C:\Daten\projects\DnDFramework\Projektmanagement\d20cs_Versions.docx)
+- move ideas to backlog (C:\Daten\projects\DnDFramework\Projektmanagement\d20cs_Backlog.docx)
 - update last changes (C:\Daten\projects\DnDFramework\Marketing\PressReleases\AndroidMarket)
   - Added weapons, armor and goods of DnD 5e.
   - Use of the latest GUI technology (Jetpack Compose) in character creation race and class screen.
@@ -29,29 +28,6 @@
 
 
 # Know-How
-
-## Jetpack Compose
-- Getting Started with Android Canvas Drawing (https://medium.com/over-engineering/getting-started-with-drawing-on-the-android-canvas-621cf512f4c7)
-- Exploring Jetpack Compose Canvas: the power of drawing (https://medium.com/google-developer-experts/exploring-jetpack-compose-canvas-the-power-of-drawing-8cc60815babe)
-- Jetpack Compose Catalog (https://www.jetpackcompose.app/)
-- Widgets (https://developer.android.com/reference/kotlin/androidx/compose/material/package-summary)
-- Gestures (https://developer.android.com/jetpack/compose/gestures)
-
-## Compose for Desktop
-- Compose for Desktop (https://www.jetbrains.com/de-de/lp/compose/)
-- Getting Started (https://github.com/JetBrains/compose-jb/blob/master/tutorials/Getting_Started/README.md)
-
-## JDBC
-- Java JDBC Example Connect to Microsoft Access Database (https://www.codejava.net/java-se/jdbc/java-jdbc-example-connect-to-microsoft-access-database)
-
-## Ascii Art
-- Ascii Art Generator (https://patorjk.com/software/taag/#p=display&f=Graffiti&t=Type%20Something%20)
-
-## Godot
-- GDScript Basics (https://docs.godotengine.org/en/stable/getting_started/scripting/gdscript/gdscript_basics.html)
-- call-down and signal-up
-
-## Koin
 
 
 
