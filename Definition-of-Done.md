@@ -27,10 +27,11 @@
   * instrumented tests: 246 passed, 1 skipped / 247
 * number of @SuppressWarnings: 11
 * inspect code (scope: No SQL)
-  * Android: 20 warnings
-  * Java 29 warnings
+  * Android: 17 warnings
+  * Groovy 2 warnings
+  * Java 28 warnings
   * Kotlin 1 warning
-  * Proofreading 71 typos
+  * Proofreading 73 typos
   * XML 6 warnings
 * squashed to one commit
 * merged into master branch!!!
