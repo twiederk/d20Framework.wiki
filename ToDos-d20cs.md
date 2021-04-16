@@ -14,8 +14,6 @@
 
 
 # ToDos
-- DoD d20fw
-- release d20fw
 - DoD d20cs
 - Release d20cs
 
