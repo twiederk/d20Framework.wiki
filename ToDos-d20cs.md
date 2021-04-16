@@ -29,12 +29,6 @@
 
 
 # Know-How
-## DnD 5e
-- Aidedd Equipment (https://www.aidedd.org/en/rules/equipment/)
-- Aidedd Armor (https://www.aidedd.org/en/rules/equipment/armor/=
-- Aidedd Weapons (https://www.aidedd.org/en/rules/equipment/weapons/)
-- Aidedd Adventuring Gear (https://www.aidedd.org/en/rules/equipment/adventuring-gear/)
-- Aidedd Tools (https://www.aidedd.org/en/rules/equipment/tools/)
 
 ## Jetpack Compose
 - Getting Started with Android Canvas Drawing (https://medium.com/over-engineering/getting-started-with-drawing-on-the-android-canvas-621cf512f4c7)
@@ -58,8 +52,7 @@
 - call-down and signal-up
 
 ## Koin
-- What's next with Koin? — 2.2 & 3.0 releases (https://medium.com/koin-developers/whats-next-with-koin-2-2-3-0-releases-6c5464ae5e3d)
-- https://github.com/InsertKoinIO/koin#current-version
+
 
 
 # Ideas
