@@ -10,6 +10,7 @@
 - remove MessageManager use compose.AlertDialog instead
 - separate view model of RaceAndClassComposeFragment and AbilityScoresComposeFragment
 - move createCharacter from AbstractCharacterCreatorComposeFragment to CharacterCreatorViewModel: (activity) -> Unit
+- set up funnels to track use of character creator
 
 
 
