@@ -22,7 +22,7 @@
 - extract bottomBar of *Screen in separate class
 - move gender and race from RaceAndClassScreen to RaceScreen
 - rename RaceAndClassScreen/Fragment to ClassScreen/Fragment
-- add previous button to RaceAndClassComposeFragment
+- add progress bar to screens (see Jetsurey)
 - display icons for classes and races in Character Creator
   - get dummy icons for tests
   - buy content (icons) for RPG (check Marketplaces (Unity, Unreal, Godot))
