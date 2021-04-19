@@ -17,7 +17,6 @@
 - should the next button only enabled if next is possible?
 - should character creation possible on each screen of character creator?
 - should the next and previous label with "next" and "previous" or according to the screens they navigate to?
-- use onNavigateToNext and onNavigateToPrvious in all *Screens
 - extract bottomBar of *Screen in separate class
 - add progress bar to screens (see Jetsurey)
 - display icons for classes and races in Character Creator
