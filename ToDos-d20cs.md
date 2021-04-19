@@ -6,7 +6,6 @@
 
 ## Technical
 - fix quick wins of code inspection (unused resources, Kotlin findings)
-- use navigation of Jetsurvey (compose-example) in character creator
 - remove MessageManager use compose.AlertDialog instead
 - separate view model of RaceAndClassComposeFragment and AbilityScoresComposeFragment
 - move createCharacter from AbstractCharacterCreatorComposeFragment to CharacterCreatorViewModel: (activity) -> Unit
@@ -15,10 +14,16 @@
 
 
 # ToDos
-- DoR
 - fix quick wins of code inspection (unused resources, Kotlin findings)
-- use navigation of Jetsurvey (compose-example) in character creator
+- should the next button only enabled if next is possible?
+- should character creation possible on each screen of character creator?
+- should the next and previous label with "next" and "previous" or according to the screens they navigate to?
+- move gender and race from RaceAndClassScreen to RaceScreen
+- rename RaceAndClassScreen/Fragment to ClassScreen/Fragment
+- add previous button to RaceAndClassComposeFragment
 - display icons for classes and races in Character Creator
+  - get dummy icons for tests
+  - buy content (icons) for RPG (check Marketplaces (Unity, Unreal, Godot))
 
 
 
