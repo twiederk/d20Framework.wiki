@@ -18,7 +18,6 @@
 - should character creation possible on each screen of character creator?
 - should the next and previous label with "next" and "previous" or according to the screens they navigate to?
 - extract bottomBar of *Screen in separate class
-- replace hard coded values of TopBarTitle with proper dynamic vlaues
 - display icons for classes and races in Character Creator
   - get dummy icons for tests
   - buy content (icons) for RPG (check Marketplaces (Unity, Unreal, Godot))
