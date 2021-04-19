@@ -19,8 +19,6 @@
 - should the next and previous label with "next" and "previous" or according to the screens they navigate to?
 - use onNavigateToNext and onNavigateToPrvious in all *Screens
 - extract bottomBar of *Screen in separate class
-- move gender and race from RaceAndClassScreen to RaceScreen
-- rename RaceAndClassScreen/Fragment to ClassScreen/Fragment
 - add progress bar to screens (see Jetsurey)
 - display icons for classes and races in Character Creator
   - get dummy icons for tests
