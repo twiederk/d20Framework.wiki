@@ -18,6 +18,7 @@
 - should the next button only enabled if next is possible?
 - should character creation possible on each screen of character creator?
 - should the next and previous label with "next" and "previous" or according to the screens they navigate to?
+- extract bottomBar of *Screen in separate class
 - move gender and race from RaceAndClassScreen to RaceScreen
 - rename RaceAndClassScreen/Fragment to ClassScreen/Fragment
 - add previous button to RaceAndClassComposeFragment
