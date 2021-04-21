@@ -16,15 +16,11 @@
 # ToDos
 - display icons for classes and races in Character Creator
   - https://www.aidedd.org/dnd-builder/index.php?l=1
+  - Basic Codelab - MainActivity
   - Alfred Sisley - https://developer.android.com/codelabs/jetpack-compose-layouts?continue=https%3A%2F%2Fdeveloper.android.com%2Fcourses%2Fpathways%2Fcompose%23codelab-https%3A%2F%2Fdeveloper.android.com%2Fcodelabs%2Fjetpack-compose-layouts#2
-  - get dummy icons for tests
-    Image(
-        painter = painterResource(id = assetId),
-        modifier = modifier,
-        contentDescription = null
-    )
 - buy content (icons) for RPG (check Marketplaces (Unity, Unreal, Godot))
 - can fragments replaces by @Composable screens?
+- fix back button
 
 
 
