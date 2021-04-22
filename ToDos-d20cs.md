@@ -42,7 +42,7 @@
 
 
 # Know-How
-
+- Drawing and painting in Jetpack Compose (https://dev.to/tkuenneth/using-shapes-in-jetpack-compose-3ggb)
 
 
 # Ideas
