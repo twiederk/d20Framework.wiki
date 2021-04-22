@@ -15,9 +15,12 @@
 
 # ToDos
 - display icons for classes and races in Character Creator
-  - https://www.aidedd.org/dnd-builder/index.php?l=1
-  - Basic Codelab - MainActivity
-  - Alfred Sisley - https://developer.android.com/codelabs/jetpack-compose-layouts?continue=https%3A%2F%2Fdeveloper.android.com%2Fcourses%2Fpathways%2Fcompose%23codelab-https%3A%2F%2Fdeveloper.android.com%2Fcodelabs%2Fjetpack-compose-layouts#2
+  - display only ability adjustment?
+  - select a race
+  - highlight selected race
+  - touching the list of races should not select a race
+  - gender selection should not scroll with list of races
+  - display properer image for each race
 - buy content (icons) for RPG (check Marketplaces (Unity, Unreal, Godot))
 - can fragments replaces by @Composable screens?
 - fix back button
