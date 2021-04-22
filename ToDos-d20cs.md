@@ -21,6 +21,7 @@
   - touching the list of races should not select a race
   - gender selection should not scroll with list of races
   - display properer image for each race
+  - last entry of list is overlapped by navigation
 - buy content (icons) for RPG (check Marketplaces (Unity, Unreal, Godot))
 - can fragments replaces by @Composable screens?
 - fix back button
