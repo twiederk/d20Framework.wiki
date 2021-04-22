@@ -30,4 +30,10 @@
 
 # Ideas
 - Fire 7-Tablet (7-Zoll-Display, 32 GB), Schwarz, Mit Werbung
+- Ability Score Increase
+  - INSERT INTO ability VALUES ( 1, '+2 Constitution, +2 Wisdom, -2 Charisma', 'Dwarves are both tough and wise, but also a bit gruff.', 0, 'Ability' );
+  - INSERT INTO ability VALUES ( 226, 'Ability Adjustment (+2 Con, -2 Cha)', '+2 Constitution, -2 Charisma', 1, 'Ability' );
+  - INSERT INTO ability VALUES ( 1, 'Ability Score Increase (Human)', 'Your ability scores each increase by 1.', 0, 'Ability' );
+  - INSERT INTO ability VALUES ( 12, 'Ability Score Increase (Elf)', 'Your Dexterity score increases by 2.', 0, 'Ability' );
+
 
