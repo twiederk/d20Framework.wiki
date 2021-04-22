@@ -29,3 +29,5 @@
 
 
 # Ideas
+- Fire 7-Tablet (7-Zoll-Display, 32 GB), Schwarz, Mit Werbung
+
