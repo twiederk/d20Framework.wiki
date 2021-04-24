@@ -24,9 +24,9 @@
       DnD5e
       - INSERT INTO ability VALUES ( 1, 'Ability Score Increase (Human)', 'Your ability scores each increase by 1.', 0, 'Ability' );
       - INSERT INTO ability VALUES ( 12, 'Ability Score Increase (Elf)', 'Your Dexterity score increases by 2.', 0, 'Ability' );
-      Target in Character Creator: Ability Score Increase: +2 Constitution, -2 Charisma
-      Name: "Ability Score Increase (Con +2, Cha -2)"
-      Description: "Constitution +2, Charisma +2"
+      - Target in Character Creator: Ability Score Increase: +2 Constitution, -2 Charisma
+        - Name: "Ability Score Increase (Con +2, Cha -2)"
+        - Description: "Constitution +2, Charisma +2"
     - convert ability score increase in all game systems (excel) to same format (create and update scripts required)
   - select a race
   - highlight selected race
