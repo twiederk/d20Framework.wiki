@@ -6,10 +6,9 @@
 
 ## Technical
 + fix quick wins of code inspection (unused resources, Kotlin findings)
-- remove MessageManager use compose.AlertDialog instead
-- separate view model of RaceAndClassComposeFragment and AbilityScoresComposeFragment
-- move createCharacter from AbstractCharacterCreatorComposeFragment to CharacterCreatorViewModel: (activity) -> Unit
 - set up funnels to track use of character creator
+  - separate game_system_select event in three different events, one for each game system
+
 
 
 
@@ -23,8 +22,6 @@
     - store images in database (create and update scripts required)
   - last entry of list is overlapped by navigation
 - buy content (icons) for RPG (check Marketplaces (Unity, Unreal, Godot))
-- can fragments replaces by @Composable screens?
-- fix back button
 - bug ability score increase of Eidolon is not displayed
 
 
@@ -36,5 +33,10 @@
 
 # Ideas
 - Fire 7-Tablet (7-Zoll-Display, 32 GB), Schwarz, Mit Werbung
+- Character Creator
+  - can fragments replaces by @Composable screens?
+  - remove MessageManager use compose.AlertDialog instead
+  - separate view model of RaceAndClassComposeFragment and AbilityScoresComposeFragment
+  - move createCharacter from AbstractCharacterCreatorComposeFragment to CharacterCreatorViewModel: (activity) -> Unit
 
 
