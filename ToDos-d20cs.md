@@ -14,12 +14,6 @@
 
 
 # ToDos
-- Ability Score Increase
-  - Name: "Ability Score Increase (Con +2, Cha -2)"
-  - Description: "Constitution +2, Charisma +2"
-  - Pathfinder
-    - INSERT INTO ability VALUES ( 1, '+2 Constitution, +2 Wisdom, -2 Charisma', 'Dwarves are both tough and wise, but also a bit gruff.', 0, 'Ability' );
-  - convert ability score increase in all game systems (excel) to same format (create and update scripts required)
 - display icons for classes and races in Character Creator
   - select a race
   - highlight selected race
@@ -31,6 +25,8 @@
 - buy content (icons) for RPG (check Marketplaces (Unity, Unreal, Godot))
 - can fragments replaces by @Composable screens?
 - fix back button
+- bug ability score increase of Eidolon is not displayed
+
 
 
 
