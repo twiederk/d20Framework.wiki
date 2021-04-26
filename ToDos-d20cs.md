@@ -13,16 +13,16 @@
 
 
 # ToDos
+- buy content (icons) for RPG (check Marketplaces (Unity, Unreal, Godot))
 - display icons for classes and races in Character Creator
   - gender selection should not scroll with list of races
   - display properer image for each race
+    - use proper images for all game systems: DnD5e, DnDv35, Pathfinder
     - store images in database (create and update scripts required)
-    - implement CRUD for race.imageId
     - fix test in d20fw: DnDv35DatabaseTest.getAllCharacters_loadDataFromRealDatabase_dataLoaded by creating new real database
   - where to load and store the image in the composable
   - use imageVector = Icons.Filled.Done for selected race
   - loading images takes long, use coil?
-- buy content (icons) for RPG (check Marketplaces (Unity, Unreal, Godot))
 - bug ability score increase of Eidolon is not displayed
 - add tests for composable
 - add tests for framework changes Race.imageId
@@ -33,6 +33,8 @@
 # Know-How
 - Drawing and painting in Jetpack Compose (https://dev.to/tkuenneth/using-shapes-in-jetpack-compose-3ggb)
 - https://medium.com/mobile-app-development-publication/loading-image-in-android-jetpack-compose-made-easy-8cb593b26260
+
+
 
 # Ideas
 - Fire 7-Tablet (7-Zoll-Display, 32 GB), Schwarz, Mit Werbung
