@@ -23,6 +23,8 @@
   - where to load and store the image in the composable
   - use imageVector = Icons.Filled.Done for selected race
   - loading images takes long, use coil?
+- move gender drop down box to ClassScreen
+- remove create character button from RaceScreen
 - bug ability score increase of Eidolon is not displayed
 - add tests for composable
 - add tests for framework changes Race.imageId
