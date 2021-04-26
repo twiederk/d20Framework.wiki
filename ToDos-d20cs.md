@@ -14,6 +14,12 @@
 
 # ToDos
 - buy content (icons) for RPG (check Marketplaces (Unity, Unreal, Godot))
+  - https://www.gamedevmarket.net/
+  - https://assetstore.unity.com/?q=pixel&orderBy=1
+  - https://www.unrealengine.com/marketplace/en-US/assets?count=20&keywords=pixel&sortBy=relevancy&sortDir=DESC&start=0
+  - https://opengameart.org/
+  - https://kenney.nl/store
+  - https://itch.io/game-assets/tag-pixel-art
 - display icons for classes and races in Character Creator
   - gender selection should not scroll with list of races
   - display properer image for each race
