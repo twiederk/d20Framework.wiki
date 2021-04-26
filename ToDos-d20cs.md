@@ -18,6 +18,7 @@
   - display properer image for each race
     - store images in database (create and update scripts required)
     - implement CRUD for race.imageId
+    - fix test in d20fw: DnDv35DatabaseTest.getAllCharacters_loadDataFromRealDatabase_dataLoaded by creating new real database
   - where to load and store the image in the composable
   - use imageVector = Icons.Filled.Done for selected race
   - loading images takes long, use coil?
