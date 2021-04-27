@@ -22,7 +22,6 @@
   - https://kenney.nl/store
   - https://itch.io/game-assets/tag-pixel-art
 - display icons for classes and races in Character Creator
-  - gender selection should not scroll with list of races
   - display properer image for each race
     - use proper images for all game systems: DnD5e, DnDv35, Pathfinder
     - store images in database (create and update scripts required)
