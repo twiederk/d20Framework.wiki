@@ -8,6 +8,7 @@
 + fix quick wins of code inspection (unused resources, Kotlin findings)
 - set up funnels to track use of character creator
   - separate game_system_select event in three different events, one for each game system
+- replace ClasspathScriptResource with RawScriptResource
 
 
 
@@ -46,6 +47,10 @@
 
 # Ideas
 - Fire 7-Tablet (7-Zoll-Display, 32 GB), Schwarz, Mit Werbung
+  - minSdk must be 25
+  - ClasspathScriptResource doesn't work, replace with RawScriptResource
+  - advertisement isn't shown
+  - purchase is not possible
 - Character Creator
   - can fragments replaces by @Composable screens?
   - remove MessageManager use compose.AlertDialog instead
