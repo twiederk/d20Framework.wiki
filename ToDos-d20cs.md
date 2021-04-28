@@ -52,5 +52,6 @@
   - remove MessageManager use compose.AlertDialog instead
   - separate view model of RaceAndClassComposeFragment and AbilityScoresComposeFragment
   - move createCharacter from AbstractCharacterCreatorComposeFragment to CharacterCreatorViewModel: (activity) -> Unit
+- implement DSL for game system
 
 
