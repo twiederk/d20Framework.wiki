@@ -6,9 +6,9 @@
 
 ## Technical
 + fix quick wins of code inspection (unused resources, Kotlin findings)
++ replace ClasspathScriptResource with RawScriptResource
 - set up funnels to track use of character creator
   - separate game_system_select event in three different events, one for each game system
-- replace ClasspathScriptResource with RawScriptResource
 
 
 
