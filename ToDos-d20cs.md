@@ -36,6 +36,7 @@
 # Know-How
 - Drawing and painting in Jetpack Compose (https://dev.to/tkuenneth/using-shapes-in-jetpack-compose-3ggb)
 - https://medium.com/mobile-app-development-publication/loading-image-in-android-jetpack-compose-made-easy-8cb593b26260
+- https://material.io/design/color/the-color-system.html#tools-for-picking-colors
 - Asset Stores
   - https://www.gamedevmarket.net/
   - https://assetstore.unity.com/?q=pixel&orderBy=1
