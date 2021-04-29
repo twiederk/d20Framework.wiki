@@ -1,8 +1,8 @@
 # Requirements
 ## Business
 - display icons for classes and races in Character Creator
-  - buy content (icons) for RPG (check Marketplaces (Unity, Unreal, Godot))
-- display d20cs icon in toolbar
+  + buy content (icons) for RPG (check Marketplaces (Unity, Unreal, Godot))
+- use own Material Design theme in Character Creator
 
 ## Technical
 + fix quick wins of code inspection (unused resources, Kotlin findings)
@@ -14,13 +14,10 @@
 
 
 # ToDos
-- buy content (icons) for RPG (check Marketplaces (Unity, Unreal, Godot))
-  - https://www.gamedevmarket.net/
-  - https://assetstore.unity.com/?q=pixel&orderBy=1
-  - https://www.unrealengine.com/marketplace/en-US/assets?count=20&keywords=pixel&sortBy=relevancy&sortDir=DESC&start=0
-  - https://opengameart.org/
-  - https://kenney.nl/store
-  - https://itch.io/game-assets/tag-pixel-art
+- read codelab: "Jetpack Compose Theming"
+- define colors (Color.kt) literally
+  Note: When defining colors, we name them "literally", based on the color value, rather than "semantically" e.g. Red500 not primary. This enables us to define multiple themes e.g. another color might be considered primary in dark theme or on a differently styled screen.
+- fix RaceScreen preview
 - display icons for classes and races in Character Creator
   - display properer image for each race
     - use proper images for all game systems: DnD5e, DnDv35, Pathfinder
@@ -38,7 +35,13 @@
 # Know-How
 - Drawing and painting in Jetpack Compose (https://dev.to/tkuenneth/using-shapes-in-jetpack-compose-3ggb)
 - https://medium.com/mobile-app-development-publication/loading-image-in-android-jetpack-compose-made-easy-8cb593b26260
-
+- Asset Stores
+  - https://www.gamedevmarket.net/
+  - https://assetstore.unity.com/?q=pixel&orderBy=1
+  - https://www.unrealengine.com/marketplace/en-US/assets?count=20&keywords=pixel&sortBy=relevancy&sortDir=DESC&start=0
+  - https://opengameart.org/
+  - https://kenney.nl/store
+  - https://itch.io/game-assets/tag-pixel-art
 
 
 # Ideas
@@ -52,6 +55,7 @@
   - remove MessageManager use compose.AlertDialog instead
   - separate view model of RaceAndClassComposeFragment and AbilityScoresComposeFragment
   - move createCharacter from AbstractCharacterCreatorComposeFragment to CharacterCreatorViewModel: (activity) -> Unit
+  - display d20cs icon in toolbar
 - implement DSL for game system
 
 
