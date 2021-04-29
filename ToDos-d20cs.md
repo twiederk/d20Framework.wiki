@@ -14,13 +14,14 @@
 
 
 # ToDos
+- send email to mike and ask him to assign images to race for pathfinder
 - read codelab: "Jetpack Compose Theming"
 - define colors (Color.kt) literally
   Note: When defining colors, we name them "literally", based on the color value, rather than "semantically" e.g. Red500 not primary. This enables us to define multiple themes e.g. another color might be considered primary in dark theme or on a differently styled screen.
 - fix RaceScreen preview
 - display icons for classes and races in Character Creator
   - display properer image for each race
-    - use proper images for all game systems: DnD5e, DnDv35, Pathfinder
+    - use proper images for all game systems: DnDv35, Pathfinder
     - store images in database (create and update scripts required)
     - fix test in d20fw: DnDv35DatabaseTest.getAllCharacters_loadDataFromRealDatabase_dataLoaded by creating new real database
   - where to load and store the image in the composable
