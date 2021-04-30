@@ -16,11 +16,9 @@
 # ToDos
 - display icons for classes and races in Character Creator
   - display properer image for each race
-    - use proper images for all game systems: DnDv35, Pathfinder
+    - use proper images for all game systems: Pathfinder
     - store images in database (create and update scripts required)
     - fix test in d20fw: DnDv35DatabaseTest.getAllCharacters_loadDataFromRealDatabase_dataLoaded by creating new real database
-  - where to load and store the image in the composable
-  - loading images takes long, use coil?
 - bug ability score increase of Eidolon is not displayed
 - add tests for framework changes Race.imageId
 - add tests for CharacterCreatorViewModel getBitmap
@@ -66,6 +64,8 @@
   - separate view model of RaceAndClassComposeFragment and AbilityScoresComposeFragment
   - move createCharacter from AbstractCharacterCreatorComposeFragment to CharacterCreatorViewModel: (activity) -> Unit
   - display d20cs icon in toolbar
+  - where to load and store the image in the composable
+  - loading images takes long, use coil?
 - implement DSL for game system
 - Material Design
   - define colors (Color.kt) literally
