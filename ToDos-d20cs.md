@@ -2,7 +2,7 @@
 ## Business
 - display icons for classes and races in Character Creator
   + buy content (icons) for RPG (check Marketplaces (Unity, Unreal, Godot))
-- use own Material Design theme in Character Creator
++ use own Material Design theme in Character Creator
 
 ## Technical
 + fix quick wins of code inspection (unused resources, Kotlin findings)
@@ -69,6 +69,6 @@
 - implement DSL for game system
 - Material Design
   - define colors (Color.kt) literally
-  Note: When defining colors, we name them "literally", based on the color value, rather than "semantically" e.g. Red500 not primary. This enables us to define multiple themes e.g. another color might be considered primary in dark theme or on a differently styled screen.
+    Note: When defining colors, we name them "literally", based on the color value, rather than "semantically" e.g. Red500 not primary. This enables us to define multiple themes e.g. another color might be considered primary in dark theme or on a differently styled screen.
 
 
