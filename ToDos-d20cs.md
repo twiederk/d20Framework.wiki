@@ -14,11 +14,6 @@
 
 
 # ToDos
-- send email to mike and ask him to assign images to race for pathfinder
-- read codelab: "Jetpack Compose Theming"
-- define colors (Color.kt) literally
-  Note: When defining colors, we name them "literally", based on the color value, rather than "semantically" e.g. Red500 not primary. This enables us to define multiple themes e.g. another color might be considered primary in dark theme or on a differently styled screen.
-- fix RaceScreen preview
 - display icons for classes and races in Character Creator
   - display properer image for each race
     - use proper images for all game systems: DnDv35, Pathfinder
@@ -27,7 +22,6 @@
   - where to load and store the image in the composable
   - loading images takes long, use coil?
 - bug ability score increase of Eidolon is not displayed
-- add tests for composable
 - add tests for framework changes Race.imageId
 - add tests for CharacterCreatorViewModel getBitmap
 
@@ -73,5 +67,8 @@
   - move createCharacter from AbstractCharacterCreatorComposeFragment to CharacterCreatorViewModel: (activity) -> Unit
   - display d20cs icon in toolbar
 - implement DSL for game system
+- Material Design
+  - define colors (Color.kt) literally
+  Note: When defining colors, we name them "literally", based on the color value, rather than "semantically" e.g. Red500 not primary. This enables us to define multiple themes e.g. another color might be considered primary in dark theme or on a differently styled screen.
 
 
