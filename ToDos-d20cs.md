@@ -18,7 +18,6 @@
   - display properer image for each race
     - use proper images for all game systems: Pathfinder
     - store images in database (create and update scripts required)
-    - fix test in d20fw: DnDv35DatabaseTest.getAllCharacters_loadDataFromRealDatabase_dataLoaded by creating new real database
 - bug ability score increase of Eidolon is not displayed
 - add tests for framework changes Race.imageId
 - add tests for CharacterCreatorViewModel getBitmap
