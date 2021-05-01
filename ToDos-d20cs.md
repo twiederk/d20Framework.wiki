@@ -14,6 +14,8 @@
 
 
 # ToDos
+- add test to update db from 4.3.0 to 4.4.0
+  - the 4.3.0 contains custom images
 - display icons for classes and races in Character Creator
   - display properer image for each race
     - use proper images for all game systems: Pathfinder
