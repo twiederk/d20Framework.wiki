@@ -68,6 +68,7 @@
   - display d20cs icon in toolbar
   - where to load and store the image in the composable
   - loading images takes long, use coil?
+  - displays race as label on ClassScreen
 - implement DSL for game system
 - Material Design
   - define colors (Color.kt) literally
