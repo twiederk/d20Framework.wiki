@@ -14,16 +14,16 @@
 
 
 # ToDos
-- add test to update db from 4.3.0 to 4.4.0
-  - the 4.3.0 contains custom images
-- display icons for classes and races in Character Creator
-  - display properer image for each race
-    - use proper images for all game systems: Pathfinder
-    - store images in database (create and update scripts required)
+- update image ids of Pathfinder (Excel, create scripts (crb, apg, arg), update script)
+- test manually update from 4.3.0 to 4.4.0
 - bug ability score increase of Eidolon is not displayed
 - add tests for framework changes Race.imageId
 - add tests for CharacterCreatorViewModel getBitmap
-
+- d20fw DoD
+- d20fw release
+- d20cs DoD
+- d20cs release
+- set up funnels to track use of character creator
 
 
 # Know-How
