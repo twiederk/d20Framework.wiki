@@ -15,6 +15,7 @@
 
 # ToDos
 - update image ids of Pathfinder (Excel, create scripts (crb, apg, arg), update script)
+- DON'T forget to rebuild signed abb
 - test manually update from 4.3.0 to 4.4.0
 - bug ability score increase of Eidolon is not displayed
 - add tests for framework changes Race.imageId
