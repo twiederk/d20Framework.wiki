@@ -14,7 +14,6 @@
 
 
 # ToDos
-- add tests for framework changes Race.imageId
 - add tests for CharacterCreatorViewModel getBitmap
 - d20fw DoD
 - d20fw release
