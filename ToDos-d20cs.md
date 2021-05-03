@@ -14,10 +14,6 @@
 
 
 # ToDos
-- update image ids of Pathfinder (Excel, create scripts (crb, apg, arg), update script)
-- DON'T forget to rebuild signed abb
-- test manually update from 4.3.0 to 4.4.0
-- bug ability score increase of Eidolon is not displayed
 - add tests for framework changes Race.imageId
 - add tests for CharacterCreatorViewModel getBitmap
 - d20fw DoD
@@ -69,6 +65,7 @@
   - where to load and store the image in the composable
   - loading images takes long, use coil?
   - displays race as label on ClassScreen
+- BUG: the ability score increase of Eidolon is not displayed in Character Creator
 - implement DSL for game system
 - Material Design
   - define colors (Color.kt) literally
