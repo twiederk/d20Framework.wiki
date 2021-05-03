@@ -1,7 +1,6 @@
 # Requirements
 ## Business
-- display icons for classes and races in Character Creator
-  + buy content (icons) for RPG (check Marketplaces (Unity, Unreal, Godot))
++ display icons for races in Character Creator
 + use own Material Design theme in Character Creator
 
 ## Technical
