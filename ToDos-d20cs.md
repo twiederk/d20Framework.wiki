@@ -18,6 +18,10 @@
 - d20cs DoD
 - d20cs release
 - set up funnels to track use of character creator
+- decide which feature to implement next, based on decision table with columns feature, character create, DnD5e
+  - features: DnD5e saves, equipment followed by attack, class images, amazon app store
+
+- check last minutes of [Hearbeat devlog](https://www.youtube.com/watch?v=LIs-kTWBv-g)
 
 
 # Know-How
