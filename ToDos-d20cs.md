@@ -15,7 +15,9 @@
 # ToDos
 - send Know*How links to OnlineKnowHowList project
 - move ideas to backlog (C:\Daten\projects\DnDFramework\Projektmanagement\d20cs_Backlog.docx)
-- d20cs release
+- add effort query (C:\Daten\projects\DnDFramework\Projektmanagement\d20cs.mdb)
+- update release plan (C:\Daten\projects\DnDFramework\Marketing\Releaseplan.xlsx)
+- add new version statistics (C:\Daten\projects\DnDFramework\Vertrieb\Statistik.xlsx)
 - set up funnels to track use of character creator
 - decide which feature to implement next, based on decision table with columns feature, character create, DnD5e
   - features: DnD5e saves, equipment followed by attack, class images, amazon app store
@@ -70,5 +72,5 @@
 - Material Design
   - define colors (Color.kt) literally
     Note: When defining colors, we name them "literally", based on the color value, rather than "semantically" e.g. Red500 not primary. This enables us to define multiple themes e.g. another color might be considered primary in dark theme or on a differently styled screen.
-
+- add image of race selection in character creator to Google play store
 
