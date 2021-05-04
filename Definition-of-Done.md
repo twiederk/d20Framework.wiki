@@ -24,7 +24,7 @@
 * all unit and instrumentation tests are green
   * unit tests: 182 / 182
   * coverage: Class: 27% | Method: 10% | Line: 9% (com.android.ash.charactersheet)
-  * instrumented tests: 246 passed, 1 skipped / 247
+  * instrumented tests: 248 passed, 1 skipped / 249
 * number of @SuppressWarnings: 11
 * inspect code (scope: No SQL)
   * Android: 56 warnings
