@@ -13,9 +13,8 @@
 
 
 # ToDos
-- d20fw DoD
-- d20fw release
-- d20cs DoD
+- send Know*How links to OnlineKnowHowList project
+- move ideas to backlog (C:\Daten\projects\DnDFramework\Projektmanagement\d20cs_Backlog.docx)
 - d20cs release
 - set up funnels to track use of character creator
 - decide which feature to implement next, based on decision table with columns feature, character create, DnD5e
