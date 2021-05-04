@@ -65,6 +65,7 @@
   - loading images takes long, use coil?
   - displays race as label on ClassScreen
 - BUG: the ability score increase of Eidolon is not displayed in Character Creator
+- BUG: DnD5e release notes are shown beginning with version 1.0.0
 - implement DSL for game system
 - Material Design
   - define colors (Color.kt) literally
