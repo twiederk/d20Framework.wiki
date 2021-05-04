@@ -22,16 +22,15 @@
 * check release notes in strings.xml
 * all code changes committed
 * all unit and instrumentation tests are green
-  * unit tests: 178 / 178
-  * coverage: Class: 28% | Method: 11% | Line: 10% (com.android.ash.charactersheet)
+  * unit tests: 182 / 182
+  * coverage: Class: 27% | Method: 10% | Line: 9% (com.android.ash.charactersheet)
   * instrumented tests: 246 passed, 1 skipped / 247
 * number of @SuppressWarnings: 11
 * inspect code (scope: No SQL)
-  * Android: 17 warnings
+  * Android: 56 warnings
   * Groovy 2 warnings
   * Java 28 warnings
-  * Kotlin 1 warning
-  * Proofreading 73 typos
+  * Proofreading 71 typos
   * XML 6 warnings
 * squashed to one commit
 * merged into master branch!!!
