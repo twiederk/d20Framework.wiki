@@ -8,12 +8,12 @@
 - set up funnels to track use of character creator
 - decide which feature to implement next
 
-| Feature       | Character     | DnD5e |
-| ------------- |:-------------:|:-----:|
-| class images  | *             |       |
-| equipment     | *             |       |
-| attack        |               | *     |
-| saves         |               | *     |
+| Feature       | Character Creator    | DnD5e |
+| ------------- |:--------------------:|:-----:|
+| class images  | *                    |       |
+| equipment     | *                    |       |
+| attack        |                      | *     |
+| saves         |                      | *     |
 
 # Know-How
 
