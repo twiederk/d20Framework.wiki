@@ -19,6 +19,7 @@
 
 # Ideas
 - decide which feature to implement next
+
 | Feature       | Character Creator    | DnD5e |
 | ------------- |:--------------------:|:-----:|
 | class images  | *                    |       |
