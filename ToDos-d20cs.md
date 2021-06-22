@@ -4,12 +4,16 @@
 
 ## Technical
 - update dependencies
+- set up funnels to track use of character creator
 - replace testImplementation("com.nhaarman.mockitokotlin2:mockito-kotlin:2.2.0") with testImplementation("org.mockito.kotlin:mockito-kotlin:3.2.0")
 
 
 
 # ToDos
-- set up funnels to track use of character creator
+- review equipment selection in other character creators
+  - 5th edition
+  - AideDD (https://www.aidedd.org/dnd-builder/index.php?l=1)
+
 
 
 
