@@ -13,7 +13,7 @@
 - review equipment selection in other character creators
   - 5th edition
   - AideDD (https://www.aidedd.org/dnd-builder/index.php?l=1)
-
+- create mockup
 
 
 
