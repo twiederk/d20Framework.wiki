@@ -10,7 +10,6 @@
 
 
 # ToDos
-- execute IntelliJ analysis
 - read about equipment selection in player handbook
 - create mockup
 
