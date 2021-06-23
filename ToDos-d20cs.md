@@ -10,7 +10,9 @@
 
 
 # ToDos
-- read about equipment selection in player handbook
+- analyse content/equipment of starter packs
+- define categories of equipment in starter packs
+- define way how to store starter packs (data tables)
 - create mockup
 
 
