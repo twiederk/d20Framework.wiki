@@ -29,3 +29,5 @@
 | class images  | *                    |       |
 | attack        |                      | *     |
 | saves         |                      | *     |
+
+- remove one deprecation warning per release
