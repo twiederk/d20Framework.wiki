@@ -3,14 +3,13 @@
 - add equipment to character creator
 
 ## Technical
-- update dependencies
++ update dependencies
++ replace testImplementation("com.nhaarman.mockitokotlin2:mockito-kotlin:2.2.0") with testImplementation("org.mockito.kotlin:mockito-kotlin:3.2.0")
 - set up funnels to track use of character creator
-- replace testImplementation("com.nhaarman.mockitokotlin2:mockito-kotlin:2.2.0") with testImplementation("org.mockito.kotlin:mockito-kotlin:3.2.0")
 
 
 
 # ToDos
-- update billing depenedencies
 - execute IntelliJ analysis
 - read about equipment selection in player handbook
 - create mockup
