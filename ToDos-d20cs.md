@@ -11,6 +11,7 @@
 
 # ToDos
 - analyse content/equipment of starter packs
+  - checkout equipment packs (playerhandbook p.151)
 - define categories of equipment in starter packs
 - define way how to store starter packs (data tables)
 - create mockup
