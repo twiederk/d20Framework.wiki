@@ -13,10 +13,13 @@
 - store equipment packs (https://open5e.com/sections/equipment-packs)
 - define way how to store starter packs (data tables)
   - define categories of equipment in starter packs
-  - starter packs contain selections of item groups of categories weapon, armor and good
+  - starter packs contain selections of item groups of categories weapon, armor and equipment pack
   - some selections contain default values
   - some selections contain groups of specific items like all martial melee weapons or all simple weapons
-  - does a selection require a name
+  - how to implement two items like
+    - cleric:  (a) a light crossbow and 20 bolts or (b) any simple weapon
+    - fighter: (a) a martial weapon and a shield or (b) two martial weapons
+  - does a selection require a name?
 
 
 
