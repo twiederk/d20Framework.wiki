@@ -10,11 +10,13 @@
 
 
 # ToDos
-- analyse content/equipment of starter packs
-  - checkout equipment packs (playerhandbook p.151)
-- define categories of equipment in starter packs
+- store equipment packs (https://open5e.com/sections/equipment-packs)
 - define way how to store starter packs (data tables)
-- create mockup
+  - define categories of equipment in starter packs
+  - starter packs contain selections of item groups of categories weapon, armor and good
+  - some selections contain default values
+  - some selections contain groups of specific items like all martial melee weapons or all simple weapons
+  - does a selection require a name
 
 
 
