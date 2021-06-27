@@ -10,7 +10,7 @@
 
 
 # ToDos
-- store equipment packs (https://open5e.com/sections/equipment-packs)
+- start first implementation based on definition below
 - define way how to store starter packs (data tables)
   - define categories of equipment in starter packs
   - starter packs contain selections of item groups of categories weapon, armor and equipment pack
@@ -20,6 +20,28 @@
     - cleric:  (a) a light crossbow and 20 bolts or (b) any simple weapon
     - fighter: (a) a martial weapon and a shield or (b) two martial weapons
   - does a selection require a name?
+- store equipment packs (https://open5e.com/sections/equipment-packs)
+- add starter and equipment packs to database schema (create_database.sql)
+- add starter and equipment packs to all game systems (sql)
+  - DnD5e
+    + Barbarian
+    + Bard
+    + Cleric
+    - Druid
+    - Fighter
+    - Monk
+    - Paladin
+    - Ranger
+    - Rogue
+    - Sorcerer
+    - Warlock
+    - Wizard
+  - DnDv35
+  - Pathfinder
+- update existing database with update scripts
+  - DnD5e
+  - DnDv35
+  - Pathfinder
 
 
 
