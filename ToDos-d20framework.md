@@ -8,6 +8,9 @@
 
 
 # ToDos
+- move getStarterPack from CharacterCreatorService to CharacterClassService
+  - convert CharacterClassService from Java to Kotlin
+- add StarterPack as property to CharacterClass entity
 - start first implementation based on definition below
 - define way how to store starter packs (data tables)
   - define categories of equipment in starter packs
