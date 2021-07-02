@@ -8,8 +8,8 @@
 
 
 # ToDos
-- add StarterPack as property to CharacterClass entity
 - implement Dao to load starter pack with one SelectionBox with one SelectionOption with one ItemGroup
+  - **implement loading/selecting the list of selection boxes containing their names**
 - define way how to store starter packs (data tables)
   - define categories of equipment in starter packs
   - starter packs contain selections of item groups of categories weapon, armor and equipment pack
