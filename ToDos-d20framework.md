@@ -8,8 +8,6 @@
 
 
 # ToDos
-- move getStarterPack from CharacterCreatorService to CharacterClassService
-  - convert CharacterClassService from Java to Kotlin
 - add StarterPack as property to CharacterClass entity
 - implement Dao to load starter pack with one SelectionBox with one SelectionOption with one ItemGroup
 - define way how to store starter packs (data tables)
