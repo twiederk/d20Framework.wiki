@@ -22,6 +22,7 @@
   - SelectionOption as interface
     - ItemSelectionOption contains ItemGroups
     - PackSelectionOption contains EquipmentPack
+- implement creation of equipment (ItemGroups) for new character in CharacterCreatorService.createCharacter/addEquipment
 - store equipment packs (https://open5e.com/sections/equipment-packs)
 - add starter and equipment packs to database schema (create_database.sql)
 - add starter and equipment packs to all game systems (sql)
