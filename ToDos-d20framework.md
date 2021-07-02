@@ -11,16 +11,17 @@
 - move getStarterPack from CharacterCreatorService to CharacterClassService
   - convert CharacterClassService from Java to Kotlin
 - add StarterPack as property to CharacterClass entity
-- start first implementation based on definition below
+- implement Dao to load starter pack with one SelectionBox with one SelectionOption with one ItemGroup
 - define way how to store starter packs (data tables)
   - define categories of equipment in starter packs
   - starter packs contain selections of item groups of categories weapon, armor and equipment pack
   - some selections contain default values
   - some selections contain groups of specific items like all martial melee weapons or all simple weapons
-  - how to implement two items like
-    - cleric:  (a) a light crossbow and 20 bolts or (b) any simple weapon
-    - fighter: (a) a martial weapon and a shield or (b) two martial weapons
-  - does a selection require a name?
+- implement equipment packs
+  - equipment packs contain item groups
+  - SelectionOption as interface
+    - ItemSelectionOption contains ItemGroups
+    - PackSelectionOption contains EquipmentPack
 - store equipment packs (https://open5e.com/sections/equipment-packs)
 - add starter and equipment packs to database schema (create_database.sql)
 - add starter and equipment packs to all game systems (sql)
