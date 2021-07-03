@@ -8,8 +8,8 @@
 
 
 # ToDos
-- implement Dao to load starter pack with one SelectionBox with one SelectionOption with one ItemGroup
-  - **implement loading/selecting the list of selection boxes containing their names**
+- implement Dao to load starter pack with one StarterPackBox with one StarterPackBoxOption with one ItemGroup
+  - **implement loading/selecting the list of StarterPackSelectionOptions containing one item**
 - define way how to store starter packs (data tables)
   - define categories of equipment in starter packs
   - starter packs contain selections of item groups of categories weapon, armor and equipment pack
@@ -17,9 +17,6 @@
   - some selections contain groups of specific items like all martial melee weapons or all simple weapons
 - implement equipment packs
   - equipment packs contain item groups
-  - SelectionOption as interface
-    - ItemSelectionOption contains ItemGroups
-    - PackSelectionOption contains EquipmentPack
 - implement creation of equipment (ItemGroups) for new character in CharacterCreatorService.createCharacter/addEquipment
 - store equipment packs (https://open5e.com/sections/equipment-packs)
 - add starter and equipment packs to database schema (create_database.sql)
@@ -38,6 +35,7 @@
     - Warlock
     - Wizard
   - DnDv35
+    + Fighter
   - Pathfinder
 - update existing database with update scripts
   - create_database.sql
