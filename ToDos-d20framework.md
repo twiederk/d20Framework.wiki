@@ -41,13 +41,9 @@
   - Pathfinder
 - update existing database with update scripts
   - create_database.sql
-    CREATE TABLE class_starter_pack_box
-    (id            INTEGER,
-     class_id      INTEGER,
-     name          VARCHAR(32),
-     PRIMARY KEY(id),
-     FOREIGN KEY (class_id) REFERENCES class(id) ON DELETE CASCADE
-    );
+    - CREATE TABLE class_starter_pack_box ...
+  - dndv35_phb_data.sql
+    - INSERT INTO class_starter_pack_box VALUES ...
   - DnD5e
   - DnDv35
   - Pathfinder
