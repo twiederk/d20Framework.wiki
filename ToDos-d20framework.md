@@ -19,6 +19,7 @@
   - equipment packs contain item groups
 - implement creation of equipment (ItemGroups) for new character in CharacterCreatorService.createCharacter/addEquipment
 - store equipment packs (https://open5e.com/sections/equipment-packs)
+- delete tabs starter_pack and starter_pack_old from DnD5e.xlsx
 - add starter and equipment packs to database schema (create_database.sql)
 - add starter and equipment packs to all game systems (sql)
   - DnD5e
