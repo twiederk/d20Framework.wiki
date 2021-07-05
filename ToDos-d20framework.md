@@ -9,6 +9,7 @@
 
 # ToDos
 - **implement starter pack box of fighter labeled Armor**
+  - start with test for StarterPackHelper.createStarterPackOption() with one armor and one weapon for one option
 - email Mike an ask about adding data for starter pack for pathfinder
 - define way how to store starter packs (data tables)
   - define categories of equipment in starter packs
