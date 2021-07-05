@@ -8,8 +8,8 @@
 
 
 # ToDos
-- implement Dao to load starter pack with one StarterPackBox with one StarterPackBoxOption with one ItemGroup
-  - **implement loading/selecting the list of StarterPackSelectionOptions containing one item**
+- **implement starter pack box of fighter labeled Armor**
+- email Mike an ask about adding data for starter pack for pathfinder
 - define way how to store starter packs (data tables)
   - define categories of equipment in starter packs
   - starter packs contain selections of item groups of categories weapon, armor and equipment pack
