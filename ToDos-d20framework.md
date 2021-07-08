@@ -20,6 +20,7 @@
 - add javadoc to ClassDao.getStarterPackBoxes
 - implement equipment packs
   - equipment packs contain item groups
+- update mockup in Balsamique
 - implement creation of equipment (ItemGroups) for new character in CharacterCreatorService.createCharacter/addEquipment
 - store equipment packs (https://open5e.com/sections/equipment-packs)
 - delete tabs starter_pack and starter_pack_old from DnD5e.xlsx
