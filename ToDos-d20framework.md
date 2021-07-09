@@ -8,6 +8,22 @@
 
 
 # ToDos
+Eine Query mit EquipmentType.Pack => eine PackOption mit ItemGroups entsprechend den Equipment Pack.
+
+Eine Query ohne Item Name => mehrere ItemOptions mit einer ItemGroup pro gefundenen Item
+
+Eine Query mit Namen => eine ItemOption mit einer ItemGroup
+
+Beispiel:
+Box mit zwei Queries
+- eine Query mit einer Waffe (Longsword)
+- eine Query mit mehreren Waffen (simple Weapons)
+
+Box mit zwei Queries
+- eine Query mit einer Rüstung ( Chain Mail)
+- eine Query mit mehreren items (Leather, Longbow, Arrow (20)
+
+
 - StarterPackFactory.createStarterPackOptions(List<StarterPackQuery>, ItemService, allWeapons, allArmor, allGoods, allPacks) => List<StarterPackOptions)
   - implement rules to create proper StarterPackOption
   - execute queries by using itemService and fill StarterPackOptions with it
