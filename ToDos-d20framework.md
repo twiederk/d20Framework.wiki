@@ -8,6 +8,9 @@
 
 
 # ToDos
+- StarterPackFactory.createStarterPackOptions(List<StarterPackQuery>, ItemService, allWeapons, allArmor, allGoods, allPacks) => List<StarterPackOptions)
+  - implement rules to create proper StarterPackOption
+  - execute queries by using itemService and fill StarterPackOptions with it
 - implement starter pack box of fighter labeled Armor
   - **improve test: getStarterPack_singleItem_getOneSelectionBoxWithOneSelectionOptionWithOneItemGroup**
   - add test for StarterPackHelper.createStarterPackOption() with one armor and one weapon for one option
