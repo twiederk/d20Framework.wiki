@@ -27,3 +27,5 @@
 | saves         |                      | *     |
 
 - remove one deprecation warning per release
+- Testing in Jetpack Compose Codelab (https://developer.android.com/codelabs/jetpack-compose-testing)
+- Navigation in Jetpack Compose Codelab (https://developer.android.com/codelabs/jetpack-compose-navigation)
