@@ -35,6 +35,7 @@ Box mit zwei Queries
   - some selections contain default values
   - some selections contain groups of specific items like all martial melee weapons or all simple weapons
 - rename StarterPackBoxOption => StarterPackBox
+- remove data clumps with itemService, allWeapons, allArmor, allGoods, allPacks
 - add javadoc to ClassDao.getStarterPackBoxes, ItemService.filterWeaponsByType, ItemService.getEquipmentPackById
 - implement equipment packs
   - equipment packs contain item groups
