@@ -8,11 +8,11 @@
 
 
 # ToDos
-- ** implement second box of fighter **
+- **implement second box of fighter**
   - name: Primary Weapon
   - queries: one query to select all martial weapons
   - options: each martial weapon as one option
-- ** email Mike an ask about adding data for starter pack for pathfinder **
+- **email Mike an ask about adding data for starter pack for pathfinder**
 - define way how to store starter packs (data tables)
   - define categories of equipment in starter packs
   - starter packs contain selections of item groups of categories weapon, armor and equipment pack
