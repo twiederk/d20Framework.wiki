@@ -8,27 +8,11 @@
 
 
 # ToDos
-Eine Query ohne Item Name => mehrere ItemOptions mit einer ItemGroup pro gefundenen Item
-
-Mehrere Queries mit Item Name => eine ItemOption mit Titel für jede Query
-
-Beispiel:
-Box mit zwei Queries
-- eine Query mit einer Waffe (Longsword)
-- eine Query mit mehreren Waffen (simple Weapons)
-
-Box mit zwei Queries
-- eine Query mit einer Rüstung ( Chain Mail)
-- eine Query mit mehreren items (Leather, Longbow, Arrow (20)
-
-
-- StarterPackFactory.createStarterPackOptions(List<StarterPackQuery>, ItemService, allWeapons, allArmor, allGoods, allPacks) => List<StarterPackOptions)
-  - implement rules to create proper StarterPackOption
-  - execute queries by using itemService and fill StarterPackOptions with it
-- implement starter pack box of fighter labeled Armor
-  - **improve test: getStarterPack_singleItem_getOneSelectionBoxWithOneSelectionOptionWithOneItemGroup**
-  - add test for StarterPackHelper.createStarterPackOption() with one armor and one weapon for one option
-- email Mike an ask about adding data for starter pack for pathfinder
+- ** implement second box of fighter **
+  - name: Primary Weapon
+  - queries: one query to select all martial weapons
+  - options: each martial weapon as one option
+- ** email Mike an ask about adding data for starter pack for pathfinder **
 - define way how to store starter packs (data tables)
   - define categories of equipment in starter packs
   - starter packs contain selections of item groups of categories weapon, armor and equipment pack
