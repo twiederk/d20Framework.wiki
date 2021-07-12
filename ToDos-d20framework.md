@@ -9,6 +9,7 @@
 
 # ToDos
 Eine Query ohne Item Name => mehrere ItemOptions mit einer ItemGroup pro gefundenen Item
+
 Mehrere Queries mit Item Name => eine ItemOption mit Titel für jede Query
 
 Beispiel:
