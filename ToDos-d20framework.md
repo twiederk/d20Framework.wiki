@@ -8,11 +8,8 @@
 
 
 # ToDos
-Eine Query mit EquipmentType.Pack => eine PackOption mit ItemGroups entsprechend den Equipment Pack.
-
 Eine Query ohne Item Name => mehrere ItemOptions mit einer ItemGroup pro gefundenen Item
-
-Eine Query mit Namen => eine ItemOption mit einer ItemGroup
+Mehrere Queries mit Item Name => eine ItemOption mit Titel für jede Query
 
 Beispiel:
 Box mit zwei Queries
