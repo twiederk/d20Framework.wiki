@@ -8,14 +8,14 @@
 
 
 # ToDos
-- **implement 4th box of fighter**
-    - name: Range Weapon
+- **implement 5th box of fighter**
+    - name: Equipment Pack
     - queries: 
-      - one query to select light crowsbow, bolts (20)
-      - one query to select handaxes (2)
+      - one query to select Dungeoneers's Pack
+      - one query to select Explorers's Pack
     - options
-      - one option with light crowsbow, bolts (20)
-      - one option with handaxes (2)
+      - one option with Dungeoneers's Pack
+      - one option with Explorers's Pack
 - **answer email from Mike**
 - define way how to store starter packs (data tables)
   - some selections contain default values
