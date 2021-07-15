@@ -21,6 +21,11 @@
   - some selections contain default values
 - rename StarterPackBoxOption => StarterPackBox
 - remove data clumps with itemService, allWeapons, allArmor, allGoods, allPacks
+- implement
+  - ItemService.filterWeaponsByType
+  - ItemService.filterArmorByType
+  - ItemService.filterGoodByType
+  - ItemService.getEquipmentPackById
 - javadoc
   - ClassDao.getStarterPackBoxes
   - ItemService.filterWeaponsByType
