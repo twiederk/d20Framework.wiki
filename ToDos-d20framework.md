@@ -8,15 +8,10 @@
 
 
 # ToDos
-- **implement 5th box of fighter**
-    - name: Equipment Pack
-    - queries: 
-      - one query to select Dungeoneers's Pack
-      - one query to select Explorers's Pack
-    - options
-      - one option with Dungeoneers's Pack
-      - one option with Explorers's Pack
 - **answer email from Mike**
+- implement equipment packs
+  - equipment packs contain item groups
+- store equipment packs (https://open5e.com/sections/equipment-packs)
 - define way how to store starter packs (data tables)
   - some selections contain default values
 - rename StarterPackBoxOption => StarterPackBox
@@ -32,18 +27,15 @@
   - ItemService.filterArmorByType
   - ItemService.filterGoodByType
   - ItemService.getEquipmentPackById
-- implement equipment packs
-  - equipment packs contain item groups
 - update mockup in Balsamique
 - implement creation of equipment (ItemGroups) for new character in CharacterCreatorService.createCharacter/addEquipment
-- store equipment packs (https://open5e.com/sections/equipment-packs)
 - delete tabs starter_pack and starter_pack_old from DnD5e.xlsx
 - add starter and equipment packs to database schema (create_database.sql)
 - add starter and equipment packs to all game systems (sql)
   - DnD5e
-    + Barbarian
-    + Bard
-    + Cleric
+    - Barbarian
+    - Bard
+    - Cleric
     - Druid
     - Fighter
     - Monk
