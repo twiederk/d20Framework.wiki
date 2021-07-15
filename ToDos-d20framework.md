@@ -8,20 +8,17 @@
 
 
 # ToDos
-- **implement 3rd box of fighter**
-    - name: Primary Weapon
+- **implement 4th box of fighter**
+    - name: Range Weapon
     - queries: 
-      - one query to select all martial weapons
-      - one query to select shield
+      - one query to select light crowsbow, bolts (20)
+      - one query to select handaxes (2)
     - options
-      - each martial weapon as one option
-      - shield has one option
-- **email Mike an ask about adding data for starter pack for pathfinder**
+      - one option with light crowsbow, bolts (20)
+      - one option with handaxes (2)
+- **answer email from Mike**
 - define way how to store starter packs (data tables)
-  - define categories of equipment in starter packs
-  - starter packs contain selections of item groups of categories weapon, armor and equipment pack
   - some selections contain default values
-  - some selections contain groups of specific items like all martial melee weapons or all simple weapons
 - rename StarterPackBoxOption => StarterPackBox
 - remove data clumps with itemService, allWeapons, allArmor, allGoods, allPacks
 - javadoc
