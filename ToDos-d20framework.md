@@ -8,10 +8,11 @@
 
 
 # ToDos
-- **answer email from Mike**
 - implement equipment packs
   - equipment packs contain item groups
+  - **implement ItemService.getAllEquipmentPacks() and fix test**
 - store equipment packs (https://open5e.com/sections/equipment-packs)
+- answer email from Mike
 - define way how to store starter packs (data tables)
   - some selections contain default values
 - rename StarterPackBoxOption => StarterPackBox
