@@ -10,7 +10,6 @@
 # ToDos
 - implement equipment packs
   - equipment packs contain item groups
-  - **implement ItemService.getAllEquipmentPacks() and fix test**
 - store equipment packs (https://open5e.com/sections/equipment-packs)
 - answer email from Mike
 - define way how to store starter packs (data tables)
@@ -52,8 +51,12 @@
 - update existing database with update scripts
   - create_database.sql
     - CREATE TABLE class_starter_pack_box ...
+    - CREATE TABLE class_starter_pack_box_option ...
+    - CREATE TABLE equipment_pack
   - dndv35_phb_data.sql
     - INSERT INTO class_starter_pack_box VALUES ...
+    - INSERT INTO class_starter_pack_box_option VALUES ...
+    - INSERT INTO equipment_pack VALUES ...
   - DnD5e
   - DnDv35
   - Pathfinder
