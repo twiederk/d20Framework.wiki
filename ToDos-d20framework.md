@@ -11,7 +11,6 @@
 - implement creation of equipment (ItemGroups) for new character in CharacterCreatorService.createCharacter/addEquipment
 - define way how to store starter packs (data tables)
   - some selections contain default values
-- update mockup in Balsamique
 - delete tabs starter_pack and starter_pack_old from DnD5e.xlsx
 - add starter and equipment packs to all game systems (sql)
   - DnD5e
