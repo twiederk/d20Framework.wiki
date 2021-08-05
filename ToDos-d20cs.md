@@ -10,7 +10,8 @@
 
 
 # ToDos
-
+- implement equipment screen
+- add equipment screen to navigation
 
 
 # Know-How
