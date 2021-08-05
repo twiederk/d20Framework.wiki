@@ -11,7 +11,7 @@
 
 # ToDos
 - implement equipment screen
-- add equipment screen to navigation
+- implement list of starter boxes
 - test onCreateCharacter on each screen of character creator
 
 
