@@ -14,7 +14,7 @@
   - implement StarterPackBoxCard
     - implement list of starter boxes displaying their titles
 - add List<StarterPackBoxCard> to viewModel
-- extract TitleView and BottomBarNavigati ok from RaceScreen in separate file
+- extract TitleView and BottomBarNavigation from RaceScreen in separate file
 - use LazyColumn for RaceList and StarterBoxList
 - test onCreateCharacter on each screen of character creator
 
