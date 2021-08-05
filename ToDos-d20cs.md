@@ -12,6 +12,7 @@
 # ToDos
 - implement equipment screen
 - implement list of starter boxes displaying their titles
+- use LazyColumn for RaceList and StarterBoxList
 - test onCreateCharacter on each screen of character creator
 
 
