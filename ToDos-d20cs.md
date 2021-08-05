@@ -11,7 +11,7 @@
 
 # ToDos
 - implement equipment screen
-- implement list of starter boxes
+- implement list of starter boxes displaying their titles
 - test onCreateCharacter on each screen of character creator
 
 
