@@ -12,6 +12,7 @@
 # ToDos
 - implement equipment screen
 - add equipment screen to navigation
+- test onCreateCharacter on each screen of character creator
 
 
 # Know-How
