@@ -11,7 +11,9 @@
 
 # ToDos
 - implement equipment screen
-- implement list of starter boxes displaying their titles
+  - implement StarterPackBoxCard
+    - implement list of starter boxes displaying their titles
+- add List<StarterPackBoxCard> to viewModel
 - use LazyColumn for RaceList and StarterBoxList
 - test onCreateCharacter on each screen of character creator
 
