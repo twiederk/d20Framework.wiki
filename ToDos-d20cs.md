@@ -14,6 +14,8 @@
   - implement StarterPackBoxCard
     - implement list of starter boxes displaying their titles
 - add List<StarterPackBoxCard> to viewModel
+  - use "remember by" instead of "remember =" to get type automatically converted instead of using ".value"
+  - use private _name as MutableState and wrap it with public name as LiveData. Then use name.observeAsState in composable to observe name. Change _name to change the value
 - extract TitleView and BottomBarNavigation from RaceScreen in separate files
 - use LazyColumn for RaceList and StarterBoxList
 - test onCreateCharacter on each screen of character creator
