@@ -23,6 +23,7 @@
 //        }
 //    }
 - test onCreateCharacter on each screen of character creator
+- add tracking
 
 
 # Know-How
