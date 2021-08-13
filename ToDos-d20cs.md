@@ -10,6 +10,7 @@
 
 
 # ToDos
+- fix bug in CharacterCreatorViewModel.getStarterPackViewModelsOfClass
 - order options alphabetically
 - implement equipment screen
   - how to load start box of proper class?
