@@ -8,7 +8,6 @@
 
 
 # ToDos
-- remove magic items form options
 - add options for equipment pack box of fighter class in DnDv35
 - order options alphabetically
 - define way how to store starter packs (data tables)
