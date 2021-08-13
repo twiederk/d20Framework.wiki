@@ -11,11 +11,10 @@
 
 # ToDos
 - implement equipment screen
-  - add options for equipment pack box
   - how to load start box of proper class?
+- implement creation of equipment (ItemGroups) for new character in CharacterCreatorService.createCharacter/addEquipment
 - send email to Mike to ask for help for starter packs for pathfinder
 - order options alphabetically
-- remove magic items form options
 - use LazyColumn for RaceList and StarterBoxList
 //    LazyColumn(modifier = modifier) {
 //        items(items = raceList) { race ->
