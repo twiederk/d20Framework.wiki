@@ -9,6 +9,8 @@
 
 # ToDos
 - remove magic items form options
+- add options for equipment pack box of fighter class in DnDv35
+- order options alphabetically
 - define way how to store starter packs (data tables)
   - some selections contain default values
 - delete tabs starter_pack and starter_pack_old from DnD5e.xlsx
