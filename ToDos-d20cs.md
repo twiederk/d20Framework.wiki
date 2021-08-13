@@ -10,6 +10,7 @@
 
 
 # ToDos
+- order options alphabetically
 - implement equipment screen
   - how to load start box of proper class?
 - implement creation of equipment (ItemGroups) for new character in CharacterCreatorService.createCharacter/addEquipment
