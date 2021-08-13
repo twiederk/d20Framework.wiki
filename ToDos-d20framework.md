@@ -8,7 +8,7 @@
 
 
 # ToDos
-- implement creation of equipment (ItemGroups) for new character in CharacterCreatorService.createCharacter/addEquipment
+- remove magic items form options
 - define way how to store starter packs (data tables)
   - some selections contain default values
 - delete tabs starter_pack and starter_pack_old from DnD5e.xlsx
