@@ -10,8 +10,6 @@
 
 
 # ToDos
-- implement equipment screen
-  - how to load start box of proper class?
 - implement creation of equipment (ItemGroups) for new character in CharacterCreatorService.createCharacter/addEquipment
 - send email to Mike to ask for help for starter packs for pathfinder
 - use LazyColumn for RaceList and StarterBoxList
