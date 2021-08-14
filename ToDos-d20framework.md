@@ -8,8 +8,6 @@
 
 
 # ToDos
-- define way how to store starter packs (data tables)
-  - some selections contain default values
 - delete tabs starter_pack and starter_pack_old from DnD5e.xlsx
 - add starter and equipment packs to all game systems (sql)
   - DnD5e
@@ -50,3 +48,4 @@
 
 
 # Ideas
+- add default selection option for starter pack boxes
