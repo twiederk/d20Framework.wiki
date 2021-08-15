@@ -14,7 +14,6 @@
   - fix: CharacterCreatorRobotronicTest.createCharacter_everythingIsFine_createCharacterEventIsLoggedInFirebase
     - reduce arrange block, maybe characterCreatorViewModel can be mocked
   - implement: CharacterCreatorEquipmentTest.fillEquipment_oneWeapon_oneItemGroupWithWeapon
-    - replace val itemGroups in inteface StarterPackBoxOption with fun getItemGroups
 - send email to Mike to ask for help for starter packs for pathfinder
 - use LazyColumn for RaceList and StarterBoxList
 //    LazyColumn(modifier = modifier) {
