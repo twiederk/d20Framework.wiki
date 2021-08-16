@@ -11,6 +11,7 @@
 
 # ToDos
 - implement creation of equipment (ItemGroups) for new character in CharacterCreatorService.createCharacter/addEquipment
+  - add tests for CharacterCreator and creation and storing of equipment
 - send email to Mike to ask for help for starter packs for pathfinder
 - use LazyColumn for RaceList and StarterBoxList
 //    LazyColumn(modifier = modifier) {
