@@ -22,6 +22,8 @@
 //    }
 - test onCreateCharacter on each screen of character creator
 - add tracking
+ - display of equipment screen
+ - selection of starter box equipment option
 
 
 # Know-How
