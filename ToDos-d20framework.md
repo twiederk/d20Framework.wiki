@@ -9,7 +9,8 @@
 
 # ToDos
 - delete tabs starter_pack and starter_pack_old from DnD5e.xlsx
-- add starter and equipment packs to all game systems (sql)
+- add equipment packs to DnD5e, DnDv35 and Pathfinder
+- add starter packs to DnD5e, DnDv35 and Pathfinder
   - DnD5e
     - Barbarian
     - Bard
