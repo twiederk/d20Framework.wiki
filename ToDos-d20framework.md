@@ -8,7 +8,6 @@
 
 
 # ToDos
-- delete tabs starter_pack and starter_pack_old from DnD5e.xlsx
 - add equipment packs to DnD5e, DnDv35 and Pathfinder
   - add PathfinderEquipmentTest.allEquipmentPacks
 - add starter packs to DnD5e, DnDv35 and Pathfinder
