@@ -8,12 +8,8 @@
 
 
 # ToDos
-- add equipment packs to DnD5e, DnDv35 and Pathfinder
-  - add PathfinderEquipmentTest.allEquipmentPacks
 - add starter packs to DnD5e, DnDv35 and Pathfinder
   - DnD5e
-    - Barbarian
-    - Bard
     - Cleric
     - Druid
     - Fighter
@@ -27,6 +23,8 @@
   - DnDv35
     + Fighter
   - Pathfinder
+- add equipment packs to DnD5e, DnDv35 and Pathfinder
+  - add PathfinderEquipmentTest.allEquipmentPacks
 - update existing database with update scripts
   - create_database.sql
     - CREATE TABLE class_starter_pack_box ...
