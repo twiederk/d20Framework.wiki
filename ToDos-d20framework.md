@@ -23,6 +23,7 @@
   - DnDv35
     + Fighter
   - Pathfinder
+  - copy updated sql scripts from framework to app
 - add equipment packs to DnD5e, DnDv35 and Pathfinder
   - add PathfinderEquipmentTest.allEquipmentPacks
 - update existing database with update scripts
