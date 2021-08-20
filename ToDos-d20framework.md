@@ -10,7 +10,6 @@
 # ToDos
 - add starter packs to DnD5e, DnDv35 and Pathfinder
   - DnD5e
-    - Cleric
     - Druid
     - Fighter
     - Monk
