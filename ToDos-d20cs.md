@@ -10,8 +10,6 @@
 
 
 # ToDos
-- check if create_database.sql is the same as in framework and contains all new DDL statements
-- create update sql scripts with new DDL statements for all game systems (DnD5e, DnDv35, Pathfinder)
 - implement creation of equipment (ItemGroups) for new character in CharacterCreatorService.createCharacter/addEquipment
   - add tests for CharacterCreator and creation and storing of equipment
 - send email to Mike to ask for help for starter packs for pathfinder
