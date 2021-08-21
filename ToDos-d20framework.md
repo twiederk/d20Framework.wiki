@@ -9,19 +9,13 @@
 
 # ToDos
 - add starter packs to DnD5e, DnDv35 and Pathfinder
-  - offer more options for arcane focus for sorcerer, wizard and warlock
-  - offer more options for holy symbol for cleric and paladin
-  - offer more options for druidic focus for druid
-  - check if simple, melee weapons are selected for druid
   - DnD5e
-    - Fighter
-    - Monk
-    - Paladin
-    - Ranger
-    - Rogue
-    - Sorcerer
-    - Warlock
-    - Wizard
+    - offer more options for arcane focus for sorcerer, wizard and warlock
+    - offer more options for holy symbol for cleric and paladin
+    - offer more options for druidic focus for druid
+    - check if simple, melee weapons are selected properly (druid for example)
+    - copy dnd5e_data_phb.sql to d20cs
+    - add new data to dnd5e_update*.sql script
   - DnDv35
     + Fighter
   - Pathfinder
