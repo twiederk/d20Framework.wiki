@@ -9,8 +9,8 @@
 
 # ToDos
 - add starter packs to DnD5e, DnDv35 and Pathfinder
+  - check if simple, melee weapons are selected for druid
   - DnD5e
-    - Druid
     - Fighter
     - Monk
     - Paladin
