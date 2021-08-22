@@ -11,7 +11,6 @@
 - add starter packs to DnD5e, DnDv35 and Pathfinder
   - DnD5e
     - offer more options for holy symbol for cleric and paladin
-    - offer more options for druidic focus for druid
     - copy dnd5e_data_phb.sql to d20cs
     - add new data to dnd5e_update*.sql script
   - DnDv35
