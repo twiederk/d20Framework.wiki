@@ -10,7 +10,6 @@
 # ToDos
 - add starter packs to DnD5e, DnDv35 and Pathfinder
   - DnD5e
-    - offer more options for arcane focus for sorcerer, wizard and warlock
     - offer more options for holy symbol for cleric and paladin
     - offer more options for druidic focus for druid
     - copy dnd5e_data_phb.sql to d20cs
