@@ -9,10 +9,6 @@
 
 # ToDos
 - add starter packs to DnD5e, DnDv35 and Pathfinder
-  - DnD5e
-    - offer more options for holy symbol for cleric and paladin
-    - copy dnd5e_data_phb.sql to d20cs
-    - add new data to dnd5e_update*.sql script
   - DnDv35
     + Fighter
   - Pathfinder
@@ -20,11 +16,6 @@
 - add equipment packs to DnD5e, DnDv35 and Pathfinder
   - add PathfinderEquipmentTest.allEquipmentPacks
 - update existing database with update scripts
-  - create_database.sql
-    - CREATE TABLE class_starter_pack_box ...
-    - CREATE TABLE class_starter_pack_box_option ...
-    - CREATE TABLE equipment_pack
-    - CREATE TABLE equipment_pack_item_group
   - dndv35_phb_data.sql
     - INSERT INTO class_starter_pack_box VALUES ...
     - INSERT INTO class_starter_pack_box_option VALUES ...
