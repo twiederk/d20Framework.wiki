@@ -8,7 +8,7 @@
 
 
 # ToDos
-- add starter packs to DnD5e, DnDv35 and Pathfinder
+- add starter packs to DnDv35 and Pathfinder
   - DnDv35
     + Fighter
   - Pathfinder
