@@ -9,8 +9,6 @@
 
 # ToDos
 - add starter packs to DnDv35 and Pathfinder
-  - Pathfinder
-    - activate all starter pack tests class by class
   - copy updated sql scripts from framework to app
 - rename barbarian to proper class in DnD5e-, DnDv35- and PathfinderStarterPackTest
 - decide if only base classes should be part of the first release
