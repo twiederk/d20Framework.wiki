@@ -9,10 +9,10 @@
 
 # ToDos
 - add starter packs to DnDv35 and Pathfinder
-  - DnDv35
-    + Fighter
   - Pathfinder
+    - activate all starter pack tests class by class
   - copy updated sql scripts from framework to app
+- decide if only base classes should be part of the first release
 - add equipment packs to DnD5e, DnDv35 and Pathfinder
   - add PathfinderEquipmentTest.allEquipmentPacks
 - update existing database with update scripts
