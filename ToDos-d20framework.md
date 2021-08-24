@@ -9,7 +9,6 @@
 
 
 # ToDos
-- fix test BaseClassDaoTest.testSelectionBoxesOfFighter
 - decide if only base classes should be part of the first release
 - add equipment packs to DnD5e, DnDv35 and Pathfinder
 - update existing database with update scripts
