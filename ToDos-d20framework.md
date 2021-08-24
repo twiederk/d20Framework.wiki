@@ -9,10 +9,9 @@
 
 
 # ToDos
-- add equipment packs to DnD5e, DnDv35 and Pathfinder
+- add equipment packs to DnDv35 and Pathfinder
 - update existing database with update scripts
   - INSERT INTO equipment_pack_item_group VALUES ...
-    - DnD5e
     - DnDv35
     - Pathfinder
 
