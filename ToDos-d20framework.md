@@ -9,12 +9,8 @@
 
 
 # ToDos
-- add equipment packs to DnDv35 and Pathfinder
-- update existing database with update scripts
-  - INSERT INTO equipment_pack_item_group VALUES ...
-    - DnDv35
-    - Pathfinder
-
+- DoD
+- release
 
 
 # Kow-How
