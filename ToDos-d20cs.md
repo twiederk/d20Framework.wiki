@@ -16,10 +16,11 @@
 - add Test EquipmentScreen display list of starter packs
 - add Test EquipmentScreen display message for empty list of starter packs
 - display message for classes without starter pack
-- test onCreateCharacter on each screen of character creator
+- test onCreateCharacter on each screen of character creator manually
 - add tracking
  - display of equipment screen
  - selection of starter box equipment option
+- perform update test
 
 
 # Know-How
