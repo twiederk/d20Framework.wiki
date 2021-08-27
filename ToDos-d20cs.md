@@ -10,6 +10,11 @@
 
 
 # ToDos
+- fix instrumented tests
+- add test AbilityScoresScreen.createCharacter
+- add test EquipmentScreen.createCharacter
+- add Test EquipmentScreen display list of starter packs
+- add Test EquipmentScreen display message for empty list of starter packs
 - display message for classes without starter pack
 - test onCreateCharacter on each screen of character creator
 - add tracking
