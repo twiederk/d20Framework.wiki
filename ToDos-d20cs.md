@@ -10,8 +10,6 @@
 
 
 # ToDos
-- implement creation of equipment (ItemGroups) for new character in CharacterCreatorService.createCharacter/addEquipment
-  - add tests for CharacterCreator and creation and storing of equipment
 - display message for classes without starter pack
 - test onCreateCharacter on each screen of character creator
 - add tracking
