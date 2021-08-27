@@ -35,6 +35,7 @@
 - remove one deprecation warning per release
 - Testing in Jetpack Compose Codelab (https://developer.android.com/codelabs/jetpack-compose-testing)
 - Navigation in Jetpack Compose Codelab (https://developer.android.com/codelabs/jetpack-compose-navigation)
+- DSL for setting up gameSystem and character
 - use LazyColumn for RaceList and StarterBoxList
 //    LazyColumn(modifier = modifier) {
 //        items(items = raceList) { race ->
