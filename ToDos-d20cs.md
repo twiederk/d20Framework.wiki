@@ -10,9 +10,6 @@
 
 
 # ToDos
-* bug: after storing equipment pack for the first time. The ItemGroups have ids
-  * EquipmentPackItemGroupRowMapper maps to EquipmentPackItemGroup with id from Database
-  * CharacterCreatorEquipment.getGoods maps EquipmentPackItemGroup to ItemGroup. Here every time the ItemGroup gets is -1
 * perform update test manually
 * framework DoD
 * framework release
