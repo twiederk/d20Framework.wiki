@@ -10,9 +10,6 @@
 
 
 # ToDos
-- add Test EquipmentScreen display list of starter packs
-- add Test EquipmentScreen display message for empty list of starter packs
-  - display message for classes without starter pack
 - add tracking
  - display of equipment screen
  - selection of starter box equipment option
