@@ -11,7 +11,8 @@
 
 # ToDos
 * bug: after storing equipment pack for the first time. The ItemGroups have ids
-  * idea: copy ItemGroup each time
+  * EquipmentPackItemGroupRowMapper maps to EquipmentPackItemGroup with id from Database
+  * CharacterCreatorEquipment.getGoods maps EquipmentPackItemGroup to ItemGroup. Here every time the ItemGroup gets is -1
 * perform update test manually
 * framework DoD
 * framework release
@@ -44,3 +45,4 @@
 //            Divider(color = Color.Black)
 //        }
 //    }
+- replace magic number for id -1 with UNSAVED_ID = -1
