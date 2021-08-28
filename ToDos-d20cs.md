@@ -11,6 +11,7 @@
 
 # ToDos
 * perform update test manually
+* check all DnD5e classes
 * framework DoD
 * framework release
 * DoD
