@@ -10,11 +10,12 @@
 
 
 # ToDos
-* add tracking
-  * display of equipment screen
-  * selection of starter box equipment option
 * test onCreateCharacter on each screen of character creator manually
 * perform update test manually
+* framework DoD
+* framework release
+* DoD
+* release
 
 
 
