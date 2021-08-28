@@ -10,7 +10,8 @@
 
 
 # ToDos
-* test onCreateCharacter on each screen of character creator manually
+* bug: after storing equipment pack for the first time. The ItemGroups have ids
+  * idea: copy ItemGroup each time
 * perform update test manually
 * framework DoD
 * framework release
