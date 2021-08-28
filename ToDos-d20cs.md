@@ -44,3 +44,6 @@
 //        }
 //    }
 - replace magic number for id -1 with UNSAVED_ID = -1
+* add compose asserts to RaceScreen display test using
+  * composeTestRule.onRoot().printToLog("currentLabelExists") and
+  * composeTestRule.onRoot(useUnmergedTree = true).printToLog("currentLabelExists")
