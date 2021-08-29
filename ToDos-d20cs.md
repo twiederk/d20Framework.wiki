@@ -11,6 +11,7 @@
 
 # ToDos
 * perform update test manually
+* test: create character with DnDv35, switch game system to DnD5e, check if data of DnD5e is displayed in CharacterCreator
 * framework DoD
 * framework release
 * DoD
