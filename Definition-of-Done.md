@@ -22,12 +22,12 @@
 * check release notes in strings.xml
 * all code changes committed
 * all unit and instrumentation tests are green
-  * unit tests: 182 / 182
-  * coverage: Class: 27% | Method: 10% | Line: 9% (com.android.ash.charactersheet)
-  * instrumented tests: 248 passed, 1 skipped / 249
+  * unit tests: 186/ 186
+  * coverage: Class: 25% | Method: 9% | Line: 8% (com.android.ash.charactersheet)
+  * instrumented tests: 258 passed, 1 skipped / 259
 * number of @SuppressWarnings: 11
 * inspect code (scope: No SQL)
-  * Android: 56 warnings
+  * Android: 51 warnings
   * Groovy 2 warnings
   * Java 28 warnings
   * Proofreading 71 typos
