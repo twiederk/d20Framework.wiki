@@ -1,6 +1,6 @@
 # Requirements
 ## Business
-- add equipment to character creator
++ add equipment to character creator
 
 ## Technical
 + update dependencies
