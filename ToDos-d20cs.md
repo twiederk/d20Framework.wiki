@@ -47,3 +47,5 @@
 * add compose asserts to RaceScreen display test using
   * composeTestRule.onRoot().printToLog("currentLabelExists") and
   * composeTestRule.onRoot(useUnmergedTree = true).printToLog("currentLabelExists")
+- add default selection option for starter pack boxes
+
