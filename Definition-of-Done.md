@@ -6,7 +6,7 @@
 * all tests green
 * number of tests: 558 passed, 7 skipped / total: 565
 * check test coverage
-  * Class: 77% | Method: 75% | Line: 68% | Branch: 52%
+  * Class: 77% | Method: 75% | Line: 68% | Branch: 55%
 * checked code with IntelliJ code inspection (scope: noXmlAndnoSql)
 * squashed to one commit
 * merged into master branch
