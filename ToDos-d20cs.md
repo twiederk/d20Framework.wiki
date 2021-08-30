@@ -1,19 +1,13 @@
 # Requirements
 ## Business
-- add equipment to character creator
+
+
 
 ## Technical
-+ update dependencies
-+ replace testImplementation("com.nhaarman.mockitokotlin2:mockito-kotlin:2.2.0") with testImplementation("org.mockito.kotlin:mockito-kotlin:3.2.0")
-- set up funnels to track use of character creator
 
 
 
 # ToDos
-* perform update test manually
-* test: create character with DnDv35, switch game system to DnD5e, check if data of DnD5e is displayed in CharacterCreator
-* framework DoD
-* framework release
 * DoD
 * release
 
@@ -48,4 +42,4 @@
   * composeTestRule.onRoot().printToLog("currentLabelExists") and
   * composeTestRule.onRoot(useUnmergedTree = true).printToLog("currentLabelExists")
 - add default selection option for starter pack boxes
-
+- set up funnels to track use of character creator
