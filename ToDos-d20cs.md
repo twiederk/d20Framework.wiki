@@ -4,6 +4,7 @@
 
 
 ## Technical
+* update dependencies
 * implement DSL for setting up gameSystem and character
 * update Koin to 3.0.1
   * remove Logger.NONE from Application startKoin
