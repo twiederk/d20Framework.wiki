@@ -12,13 +12,10 @@
   * Could not find org.asciidoctor:asciidoctor-gradle-plugin:1.5.12
 
 
-## Marketing
-* set up funnels to track use of character creator
-
-
 
 # ToDos
-* release
+* set up funnels to track use of character creator => backlog
+* remove jcenter dependency (try invalidate caches)
 
 
 
