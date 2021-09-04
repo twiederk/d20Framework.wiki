@@ -19,11 +19,14 @@
 
 
 # Know-How
-* Migrating My App To Android 12 - https://medium.com/tech-takeaways/migrating-my-app-to-android-12-7bafba3ed999
-* Jetpack Compose navigation architecture with ViewModels - https://medium.com/@Syex/jetpack-compose-navigation-architecture-with-viewmodels-1de467f19e1c
+* [Migrating My App To Android 12](https://medium.com/tech-takeaways/migrating-my-app-to-android-12-7bafba3ed999)
+* [Jetpack Compose navigation architecture with ViewModels](https://medium.com/@Syex/jetpack-compose-navigation-architecture-with-viewmodels-1de467f19e1c)
+* [Koin v3](https://insert-koin.io/docs/setup/v3/)
 
 
 
 # Ideas
 * set up funnels to track use of character creator
+* use JUnit5 for tests in Android Studio
+  * try `testImplementation "io.insert-koin:koin-test-junit5:$koin_version"`
 
