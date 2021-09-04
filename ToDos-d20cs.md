@@ -29,4 +29,5 @@
 * set up funnels to track use of character creator
 * use JUnit5 for tests in Android Studio
   * try `testImplementation "io.insert-koin:koin-test-junit5:$koin_version"`
+* replace `@get:Rule    val koinTestRule = KoinTestRule.create { modules(appModule) }` with `@Before fun before() { startKoin { modules(appModule) } }` and `@After fun after() { stopKoin() }`
 
