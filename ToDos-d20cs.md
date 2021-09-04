@@ -4,8 +4,8 @@
 
 
 ## Technical
-* update dependencies
 * implement DSL for setting up gameSystem and character
+* DONE: update dependencies
 * DONE: update Koin to 3.0.1
   * remove Logger.NONE from Application startKoin
 * DONE: jcenter is deprecated
