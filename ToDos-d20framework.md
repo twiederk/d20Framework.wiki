@@ -24,6 +24,8 @@ Modifiers to the Roll
   * Ability Modifier. The ability modifier used for a melee weapon attack is Strength, and the ability modifier used for a ranged weapon attack is Dexterity. Weapons that have the finesse or thrown property break this rule.
   * Proficiency Bonus. You add your proficiency bonus to your attack roll when you attack using a weapon with which you have proficiency, as well as when you attack with a spell.
 * rolling 1 or 20
+  * 1 always a fail => white die
+  * 20 only value for critical => red die
 * critical hit is 2x dice, but only plus 1x damage bonus
 
 
