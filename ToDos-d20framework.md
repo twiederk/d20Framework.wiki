@@ -1,7 +1,7 @@
 # Requirements
 ## Business
 * support weapon attack for DnD5e
-  * critical hit is 2x dice, but only plus 1x damage bonus
+
 
 
 ## Technical
@@ -10,6 +10,13 @@
 
 
 # ToDos
+https://open5e.com/combat/attacking
+Modifiers to the Roll
+* When a character makes an attack roll, the two most common modifiers to the roll are an ability modifier and the character's proficiency bonus. 
+  * Ability Modifier. The ability modifier used for a melee weapon attack is Strength, and the ability modifier used for a ranged weapon attack is Dexterity. Weapons that have the finesse or thrown property break this rule.
+  * Proficiency Bonus. You add your proficiency bonus to your attack roll when you attack using a weapon with which you have proficiency, as well as when you attack with a spell.
+* rolling 1 or 20
+* critical hit is 2x dice, but only plus 1x damage bonus
 
 
 # Kow-How
