@@ -5,6 +5,7 @@
 
 
 ## Technical
+* implement DSL for setting up gameSystem and character
 
 
 
