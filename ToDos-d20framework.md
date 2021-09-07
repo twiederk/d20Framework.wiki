@@ -10,6 +10,14 @@
 
 
 # ToDos
+* implement tests for Belvador
+  * testBelvadorWithQuarterstaff
+  * testBelvadorWithCrossbowLight
+  * testBelvadorWithSilverDagger
+* implement tests for Srio
+  * Longsword
+  * Longbow
+
 https://open5e.com/combat/attacking
 Modifiers to the Roll
 * When a character makes an attack roll, the two most common modifiers to the roll are an ability modifier and the character's proficiency bonus. 
