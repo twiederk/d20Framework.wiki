@@ -14,7 +14,7 @@
   * testBelvadorWithQuarterstaff
   * testBelvadorWithCrossbowLight
   * testBelvadorWithSilverDagger
-* implement tests for Srio
+* implement tests for Serio
   * Longsword
   * Longbow
 
