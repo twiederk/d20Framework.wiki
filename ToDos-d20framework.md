@@ -27,6 +27,7 @@ Modifiers to the Roll
   * 1 always a fail => white die
   * 20 only value for critical => red die
 * critical hit is 2x dice, but only plus 1x damage bonus
+* What about Vertisale weapons
 
 //        weaponAttack.attackBonuses = getAttackBonuses(character, weaponAttack)
 //        weaponAttack.damageBonus =
