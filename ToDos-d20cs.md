@@ -26,6 +26,7 @@
 
 
 # Ideas
+* calculate armor class with character creator
 * set up funnels to track use of character creator
 * use JUnit5 for tests in Android Studio
   * try `testImplementation "io.insert-koin:koin-test-junit5:$koin_version"`
