@@ -11,9 +11,12 @@
 
 # ToDos
 * implement tests for Belvador
+  * implement damage bonus
+  * implement enhancement bonus
   * testBelvadorWithQuarterstaff
   * testBelvadorWithCrossbowLight
   * testBelvadorWithSilverDagger
+  * testBelvadorWithMagicDagger
 * implement tests for Serio
   * Longsword
   * Longbow
