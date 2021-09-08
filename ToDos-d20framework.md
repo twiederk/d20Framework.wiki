@@ -28,6 +28,17 @@ Modifiers to the Roll
   * 20 only value for critical => red die
 * critical hit is 2x dice, but only plus 1x damage bonus
 
+//        weaponAttack.attackBonuses = getAttackBonuses(character, weaponAttack)
+//        weaponAttack.damageBonus =
+//            getDamageBonus(weaponAttack, getAttributeModifier(character, Attribute.STRENGTH), character.characterFeats)
+//        return weaponAttack
+
+//        val weapon = weaponAttack.weapon
+//        val baseAttackBonus = getBaseAttackBonus(character)
+//        val attributeBonus = calculateAttributeModifier(character, weapon)
+//        val enhancementBonus = getAttackEnhancementBonus(weapon)
+//        val featBonus = getFeatAttackBonus(character, weaponAttack)
+//        val attackBonusModifier = weaponAttack.attackBonusModifier
 
 # Kow-How
 
