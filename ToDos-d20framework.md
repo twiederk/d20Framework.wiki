@@ -11,21 +11,17 @@
 
 # ToDos
 * implement tests for Belvador
-  * implement damage bonus
   * implement enhancement bonus
-  * testBelvadorWithQuarterstaff
-  * testBelvadorWithCrossbowLight
-  * testBelvadorWithSilverDagger
-  * testBelvadorWithMagicDagger
-* implement tests for Serio
-  * Longsword
-  * Longbow
-
+    * testBelvadorWithMagicDagger
+* refactor/remove DnD5eRuleServiceWeaponAttackTest.createWeaponAttack because AttackWield is not required
+* remove else from DnD5eRuleServiceImpl.calculateAttributeModifier
 https://open5e.com/combat/attacking
+* Damage:  When attacking with a weapon, you add your ability modifier---the same modifier used for the attack roll---to the damage
 Modifiers to the Roll
 * When a character makes an attack roll, the two most common modifiers to the roll are an ability modifier and the character's proficiency bonus. 
   * Ability Modifier. The ability modifier used for a melee weapon attack is Strength, and the ability modifier used for a ranged weapon attack is Dexterity. Weapons that have the finesse or thrown property break this rule.
   * Proficiency Bonus. You add your proficiency bonus to your attack roll when you attack using a weapon with which you have proficiency, as well as when you attack with a spell.
+* Two-Weapon Fighting
 * rolling 1 or 20
   * 1 always a fail => white die
   * 20 only value for critical => red die
