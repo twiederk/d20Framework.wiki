@@ -10,8 +10,6 @@
 
 
 # ToDos
-* refactor/remove DnD5eRuleServiceWeaponAttackTest.createWeaponAttack because AttackWield is not required
-* remove else from DnD5eRuleServiceImpl.calculateAttributeModifier
 https://open5e.com/combat/attacking
 * Damage:  When attacking with a weapon, you add your ability modifier---the same modifier used for the attack roll---to the damage
 Modifiers to the Roll
