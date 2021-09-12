@@ -10,9 +10,6 @@
 
 
 # ToDos
-* implement tests for Belvador
-  * implement enhancement bonus
-    * testBelvadorWithMagicDagger
 * refactor/remove DnD5eRuleServiceWeaponAttackTest.createWeaponAttack because AttackWield is not required
 * remove else from DnD5eRuleServiceImpl.calculateAttributeModifier
 https://open5e.com/combat/attacking
