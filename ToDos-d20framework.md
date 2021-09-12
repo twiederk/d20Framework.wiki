@@ -11,6 +11,7 @@
 
 # ToDos
 https://open5e.com/combat/attacking
+* support finesse weapons
 * Damage:  When attacking with a weapon, you add your ability modifier---the same modifier used for the attack roll---to the damage
 Modifiers to the Roll
 * When a character makes an attack roll, the two most common modifiers to the roll are an ability modifier and the character's proficiency bonus. 
@@ -21,7 +22,7 @@ Modifiers to the Roll
   * 1 always a fail => white die
   * 20 only value for critical => red die
 * critical hit is 2x dice, but only plus 1x damage bonus
-* What about Vertisale weapons
+
 
 //        weaponAttack.attackBonuses = getAttackBonuses(character, weaponAttack)
 //        weaponAttack.damageBonus =
