@@ -11,7 +11,7 @@
 
 # ToDos
 https://open5e.com/combat/attacking
-* support finesse weapons
+* compare to DnDv35RuleServiceImpl
 * Damage:  When attacking with a weapon, you add your ability modifier---the same modifier used for the attack roll---to the damage
 Modifiers to the Roll
 * When a character makes an attack roll, the two most common modifiers to the roll are an ability modifier and the character's proficiency bonus. 
