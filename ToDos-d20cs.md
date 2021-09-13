@@ -13,7 +13,9 @@
 
 
 # ToDos
-
+* use released version of framework
+* DoD
+* Release
 
 
 # Know-How
