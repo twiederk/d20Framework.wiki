@@ -1,10 +1,9 @@
 # Requirements
 ## Business
-* support weapon attack for DnD5e
+* DONE: support weapon attack for DnD5e
 
 
 ## Technical
-* implement DSL for setting up gameSystem and character
 * DONE: update dependencies
 * DONE: update Koin to 3.0.1
   * remove Logger.NONE from Application startKoin
@@ -14,8 +13,6 @@
 
 
 # ToDos
-* critical hit is 2x dice, but only plus 1x damage bonus
-
 
 
 
