@@ -10,12 +10,14 @@
 
 
 # ToDos
-* add weapon attacks to belvador
+* implement DSL for setting up gameSystem and character
 
 
 
 # Kow-How
-
+* DoD
+* Release
+* implement DSL for setting up gameSystem and character
 
 
 
