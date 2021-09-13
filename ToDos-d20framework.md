@@ -39,3 +39,4 @@ If either weapon has the thrown property, you can throw the weapon, instead of m
 
 
 # Ideas
+* change image of Gnome and dwarf in DnD5e
