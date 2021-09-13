@@ -10,6 +10,7 @@
 
 
 # ToDos
+* add weapon attacks to belvador
 
 
 
