@@ -14,7 +14,6 @@
 
 
 # ToDos
-* enable Weapon Attack Tab
 * critical hit is 2x dice, but only plus 1x damage bonus
 
 
