@@ -11,13 +11,7 @@
 
 # ToDos
 https://open5e.com/combat/attacking
-* compare to DnDv35RuleServiceImpl
 * number of attacks
-* Damage:  When attacking with a weapon, you add your ability modifier---the same modifier used for the attack roll---to the damage
-Modifiers to the Roll
-* When a character makes an attack roll, the two most common modifiers to the roll are an ability modifier and the character's proficiency bonus. 
-  * Ability Modifier. The ability modifier used for a melee weapon attack is Strength, and the ability modifier used for a ranged weapon attack is Dexterity. Weapons that have the finesse or thrown property break this rule.
-  * Proficiency Bonus. You add your proficiency bonus to your attack roll when you attack using a weapon with which you have proficiency, as well as when you attack with a spell.
 * Two-Weapon Fighting
   * When you take the Attack action and attack with a light melee weapon that you’re holding in one hand, you can use a bonus action to attack with a different light melee weapon that you’re holding in the other hand. You don’t add your ability modifier to the damage of the bonus attack, unless that modifier is negative.
 
