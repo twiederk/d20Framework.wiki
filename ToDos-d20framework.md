@@ -11,9 +11,11 @@
 
 # ToDos
 * implement DSL for setting up gameSystem and character
+  * val gameSystem: GameSystem = mock()
+  * val character = Character().apply
 * DoD
 * Release
-* implement DSL for setting up gameSystem and character
+
 
 
 
