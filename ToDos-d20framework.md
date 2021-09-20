@@ -10,8 +10,7 @@
 
 
 # ToDos
-* DoD
-* Release
+
 
 
 
@@ -22,6 +21,4 @@
 
 
 # Ideas
-* change image of Gnome and Dwarf in DnD5e
-* number of attacks: Support Extra Attack ability
-* DSL: add game system (search for: "val gameSystem: GameSystem = mock()")
+
