@@ -13,6 +13,9 @@
 * move ideas to backlog (C:\Daten\projects\DnDFramework\Projektmanagement\d20cs_Backlog.docx)
 * update versions (history.html)
 * upload and CHECK homepage!!!
+* add effort query (C:\Daten\projects\DnDFramework\Projektmanagement\d20cs.mdb)
+* update release plan (C:\Daten\projects\DnDFramework\Marketing\Releaseplan.xlsx)
+* add new version statistics (C:\Daten\projects\DnDFramework\Vertrieb\Statistik.xlsx)
 
 
 
