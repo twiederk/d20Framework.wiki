@@ -1,14 +1,9 @@
 # Requirements
 ## Business
-* DONE: support weapon attack for DnD5e
+
 
 
 ## Technical
-* DONE: update dependencies
-* DONE: update Koin to 3.0.1
-  * remove Logger.NONE from Application startKoin
-* DONE: jcenter is deprecated
-  * Could not find org.asciidoctor:asciidoctor-gradle-plugin:1.5.12
 
 
 
