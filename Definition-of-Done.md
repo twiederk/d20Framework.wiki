@@ -38,5 +38,5 @@
 * released version from master branch (remove -SNAPSHOT from version name in build.gradle(app))
 * pushed to GitHub
 * turned requirements into features of version (C:\Daten\projects\DnDFramework\Projektmanagement\d20cs_Versions.docx)
-* send Know*How links to OnlineKnowHowList project
+* send Know-How links to OnlineKnowHowList project
 * move ideas to backlog (C:\Daten\projects\DnDFramework\Projektmanagement\d20cs_Backlog.docx)
