@@ -25,6 +25,9 @@
 
 # Ideas
 Next versions
-
-
-
+| Feature       | DnD5e | Character Creator  |
+| ------------- |-------| -------------------|
+| class images  | - | * |
+| saving throws | * | - |
+| skills tab    | * | - |
+| spells tabs   | * | - |
