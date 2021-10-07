@@ -24,10 +24,11 @@
 
 
 # Ideas
-Next versions
+* Next versions
 | Feature       | DnD5e | Character Creator  |
 | ------------- |-------| -------------------|
 | class images  | - | * |
 | saving throws | * | - |
 | skills tab    | * | - |
 | spells tabs   | * | - |
+* display image in background of character list (CharacterListActivity)
