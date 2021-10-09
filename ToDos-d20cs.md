@@ -20,6 +20,7 @@
 
 
 # Know-How
+* [Jetpack Navigation Compose Animation](https://google.github.io/accompanist/navigation-animation/)
 
 
 
