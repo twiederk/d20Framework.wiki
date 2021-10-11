@@ -6,17 +6,16 @@
 
 
 ## Technical
-* update dependencies
 * use Compose Navigation
   * remove nav-graph.xml
   * remove Fragments
-* remove one deprecated warning
+* [DONE] update dependencies
+* [DONE] remove one deprecated warning
   * update target version
 
 
 
 # ToDos
-* update dependencies
 
 
 
