@@ -1,7 +1,7 @@
 # Requirements
 ## Business
 * create weapon attacks from character creator
-* create armor class from character creator
+* calculate armor class from character creator
 
 
 
@@ -16,6 +16,7 @@
 
 
 # ToDos
+* calculate armor class from character creator
 
 
 
