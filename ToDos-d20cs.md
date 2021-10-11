@@ -17,6 +17,8 @@
 
 # ToDos
 * calculate armor class from character creator
+* check calculation of armor class for DnD5e
+* check race images of DnD5e
 
 
 
