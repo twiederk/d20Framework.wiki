@@ -1,6 +1,7 @@
 # Requirements
 ## Business
 * create weapon attacks from character creator
+* Bug fix: race images of DnD5e
 
 
 
