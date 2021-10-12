@@ -16,7 +16,9 @@
 
 
 # ToDos
-* check race images of DnD5e
+* add weapon attack tests for
+  * two handed weapon
+  * range weapon
 
 
 
