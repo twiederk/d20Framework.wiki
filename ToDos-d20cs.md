@@ -1,7 +1,6 @@
 # Requirements
 ## Business
 * create weapon attacks from character creator
-* calculate armor class from character creator
 
 
 
@@ -16,8 +15,6 @@
 
 
 # ToDos
-* calculate armor class from character creator
-* check calculation of armor class for DnD5e
 * check race images of DnD5e
 
 
@@ -28,6 +25,7 @@
 * [w3 Schools - SQL Tutorial](https://www.w3schools.com/sql/)
 * [stevdza-san / To-Do-Compose](https://github.com/stevdza-san/To-Do-Compose)
 * [Navigation Basics in Jetpack Compose](https://youtu.be/glyqjzkc4fk)
+* calculate armor class from character creator
 * Live Temlates
   * `comp` to set up a @Composable function
   * `prev `to create a @Preview composable function
