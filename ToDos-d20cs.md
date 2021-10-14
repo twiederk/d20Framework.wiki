@@ -16,7 +16,6 @@
 
 
 # ToDos
-* fix bug: Operation is not supported for read-only collections
 * use latest stable version of d20framework
 
 
