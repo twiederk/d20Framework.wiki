@@ -44,10 +44,10 @@
 * Move Next Versions table and ReleasePlan.xls to wiki
 * display image in background of character list (CharacterListActivity)
 
-|Feature      | DnD5e | Character Creator | Size |
-|-------------|-------|-------------------|------|
-| class images  | - | * | S |
-| saving throws | * | - | M |
-| skills tab    | * | - | M |
-| spells tabs   | * | - | L |
-| body tab      | - | * | L |
+|Feature        | DnD5e | Creator | Sheet |Size |
+|---------------|-------|---------|-------|-----|
+| class images  | -     | *       | -     | S   |
+| saving throws | *     | -       | -     | M   |
+| skills tab    | *     | -       | -     | M   |
+| spells tabs   | *     | -       | -     | L   |
+| body tab      | -     | -       | *     | L   |
