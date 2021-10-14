@@ -1,6 +1,6 @@
 # Requirements
 ## Business
-* don't create weapon attacks for ammunition
+* create weapon attacks for weapons
 * [DONE] Bug fix: race images of DnD5e
 
 
@@ -16,6 +16,7 @@
 
 
 # ToDos
+* don't create weapon attacks for ammunition
 * use latest stable version of d20framework
 
 
