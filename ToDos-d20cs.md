@@ -45,7 +45,6 @@
 
 # Ideas
 * Move Next Versions table and ReleasePlan.xls to wiki
-* Next versions
 * display image in background of character list (CharacterListActivity)
 
 |Feature      | DnD5e | Character Creator | Size |
