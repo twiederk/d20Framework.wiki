@@ -16,9 +16,6 @@
 
 
 # ToDos
-* add weapon attack tests for
-  * two handed weapon
-  * range weapon
 * maybe StarterKitViewModel should offer methods to return weapons, armor and goods
 * use latest stable version of d20framework
 
