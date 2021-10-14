@@ -1,6 +1,6 @@
 # Requirements
 ## Business
-* create weapon attacks from character creator
+* don't create weapon attacks for ammunition
 * [DONE] Bug fix: race images of DnD5e
 
 
