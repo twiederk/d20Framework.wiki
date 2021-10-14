@@ -1,6 +1,6 @@
 # Requirements
 ## Business
-* create weapon attacks for weapons
+* [DONE] create weapon attacks for weapons
 * [DONE] Bug fix: race images of DnD5e
 
 
@@ -10,13 +10,14 @@
   * remove nav-graph.xml
   * remove Fragments
 * [DONE] update dependencies
-* [DONE] remove one deprecated warning
-  * update target version
+* [DONE] update target version 31 (Android 12)
 
 
 
 # ToDos
-* don't create weapon attacks for ammunition
+* use Compose Navigation
+  * remove nav-graph.xml
+  * remove Fragments
 * use latest stable version of d20framework
 
 
