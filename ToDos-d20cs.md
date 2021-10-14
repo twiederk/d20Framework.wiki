@@ -36,7 +36,11 @@
   * `paddp `to add a padding Modifier in dp
   * `weight `to add a weight Modifier
   * `W`, `WR`, `WC` to surround the current composable with a Box, Row, or Column container
-
+* Kotlin Talks
+  * https://www.youtube.com/watch?v=w0kfnydnFWI
+  * https://www.youtube.com/watch?v=tYcqn48SMT8
+  * https://www.youtube.com/watch?v=SIr7mcnVy98
+  * https://www.youtube.com/watch?v=-lVVfxsRjcY
 
 # Ideas
 * Next versions
