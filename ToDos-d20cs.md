@@ -20,6 +20,7 @@
   * two handed weapon
   * range weapon
 * maybe StarterKitViewModel should offer methods to return weapons, armor and goods
+* use latest stable version of d20framework
 
 
 
@@ -43,11 +44,14 @@
   * https://www.youtube.com/watch?v=-lVVfxsRjcY
 
 # Ideas
+* Move Next Versions table and ReleasePlan.xls to wiki
 * Next versions
-|Feature      | DnD5e | Character Creator  |
-|-------------|-------|-------------------|
-| class images  | - | * |
-| saving throws | * | - |
-| skills tab    | * | - |
-| spells tabs   | * | - |
 * display image in background of character list (CharacterListActivity)
+
+|Feature      | DnD5e | Character Creator | Size |
+|-------------|-------|-------------------|------|
+| class images  | - | * | S |
+| saving throws | * | - | M |
+| skills tab    | * | - | M |
+| spells tabs   | * | - | L |
+| body tab      | - | * | L |
