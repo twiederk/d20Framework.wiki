@@ -7,8 +7,6 @@
 
 ## Technical
 * use Compose Navigation
-  * remove nav-graph.xml
-  * remove Fragments
 * [DONE] update dependencies
 * [DONE] update target version 31 (Android 12)
 
