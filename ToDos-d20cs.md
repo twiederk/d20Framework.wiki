@@ -16,6 +16,11 @@
 * use Compose Navigation
   * remove nav-graph.xml
   * remove Fragments
+* try to narrow argument list of character creator screens
+  * `RaceScreen`
+  * `ClassScreen`
+  * `AbilityScoresScreen`
+  * `EquipmentScreen`
 * test firebase screen events with DebugView
   * navigating back and forth in character creator
 * use latest stable version of d20framework
