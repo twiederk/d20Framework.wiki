@@ -6,16 +6,14 @@
 
 
 ## Technical
-* use Compose Navigation
+* use compose navigation
 * [DONE] update dependencies
 * [DONE] update target version 31 (Android 12)
 
 
 
 # ToDos
-* use Compose Navigation
-  * remove nav-graph.xml
-  * remove Fragments
+* run all tests
 * try to narrow argument list of character creator screens
   * `RaceScreen`
   * `ClassScreen`
