@@ -47,6 +47,9 @@
 # Ideas
 * Move Next Versions table and ReleasePlan.xls to wiki
 * display image in background of character list (CharacterListActivity)
+* add tests for logScreenNameAndClassToFirebaseAnalytics for character creator screens
+* make GitHub repo CharacterSheetAndroidClient public
+  * move wiki content from d20Framework repo to repo
 
 |Feature        | DnD5e | Creator | Sheet |Size |
 |---------------|-------|---------|-------|-----|
