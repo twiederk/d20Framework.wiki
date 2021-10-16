@@ -13,6 +13,13 @@
 
 
 # ToDos
+* view models should only contain MutableState variables
+* view models should only be used by composables
+* view models should only be injected in activities
+* view models don't inject dependencies via Koin
+* view models are filled by activities which get dependencies via Koin
+* CharacterCreator should use domain objects not view models
+* extract raceScreenViewModel from characterCreatorViewModel following the rules above
 * try to narrow argument list of character creator screens
   * `RaceScreen`
   * `ClassScreen`
