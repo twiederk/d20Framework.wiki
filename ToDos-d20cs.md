@@ -13,7 +13,6 @@
 
 
 # ToDos
-* run all tests
 * try to narrow argument list of character creator screens
   * `RaceScreen`
   * `ClassScreen`
