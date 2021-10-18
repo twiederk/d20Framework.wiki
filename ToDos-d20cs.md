@@ -59,6 +59,7 @@
 * Move Next Versions table and ReleasePlan.xls to wiki
 * display image in background of character list (CharacterListActivity)
 * add firebase analytics to character creator screens
+* Bug: DnDv35 starter pack of fighter contains shield as weapon, instead it should be shield as armor
 * make GitHub repo CharacterSheetAndroidClient public
   * move wiki content from d20Framework repo to repo
 
