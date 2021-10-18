@@ -6,7 +6,7 @@
 
 
 ## Technical
-* use compose navigation
+* [DONE] use compose navigation
 * [DONE] update dependencies
 * [DONE] update target version 31 (Android 12)
 
