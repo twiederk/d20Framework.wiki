@@ -13,13 +13,12 @@
 
 
 # ToDos
-* extract `ClassScreenViewModel` from `CharacterCreatorViewModel`
-* rename `CharacterCreatorViewModel` to `AbilityScoresScreenViewModel`
 * check view models of character creator only contain properties of MutableState
 * add to Merksätze
   * view models should only contain MutableState variables
   * view models should only be used by composables
   * view models should only be injected in activities
+  * view models should only use constructor injection
   * @Preview must be possible
 * ask Stefan
   * when to use val title by shareViewModel.title.value and when to provide it as argument (shareViewModel.title.value)
