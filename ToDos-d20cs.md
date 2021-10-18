@@ -13,11 +13,12 @@
 
 
 # ToDos
-* ask Stefan
-  * when to use val title by shareViewModel.title.value and when to provide it as argument (shareViewModel.title.value)
-  * check lession when Stefan removes the preview
-* d20framework DoD, Release
+* d20framework
+  * DoD
+  * Release
 * use latest stable version of d20framework
+* DoD
+* Release
 
 
 
