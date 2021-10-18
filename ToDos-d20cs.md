@@ -13,18 +13,14 @@
 
 
 # ToDos
-* view models should only contain MutableState variables => update CharacterCreatorViewModel
-* extract raceScreenViewModel from characterCreatorViewModel
-
-* view models should only be used by composables
-* view models should only be injected in activities
-* CharacterCreator should use domain objects not view models
-* @Preview must be possible
-* try to narrow argument list of character creator screens
-  * `RaceScreen`
-  * `ClassScreen`
-  * `AbilityScoresScreen`
-  * `EquipmentScreen`
+* extract `ClassScreenViewModel` from `CharacterCreatorViewModel`
+* rename `CharacterCreatorViewModel` to `AbilityScoresScreenViewModel`
+* check view models of character creator only contain properties of MutableState
+* add to Merksätze
+  * view models should only contain MutableState variables
+  * view models should only be used by composables
+  * view models should only be injected in activities
+  * @Preview must be possible
 * ask Stefan
   * when to use val title by shareViewModel.title.value and when to provide it as argument (shareViewModel.title.value)
   * check lession when Stefan removes the preview
@@ -51,7 +47,15 @@
   * https://www.youtube.com/watch?v=SIr7mcnVy98
   * https://www.youtube.com/watch?v=-lVVfxsRjcY
 
+
+
 # Ideas
+* CharacterCreator should use domain objects not view models
+* try to narrow argument list of character creator screens
+  * `RaceScreen`
+  * `ClassScreen`
+  * `AbilityScoresScreen`
+  * `EquipmentScreen`
 * Move Next Versions table and ReleasePlan.xls to wiki
 * display image in background of character list (CharacterListActivity)
 * add firebase analytics to character creator screens
