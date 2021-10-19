@@ -1,14 +1,9 @@
 # Requirements
 ## Business
-* [DONE] create weapon attacks for weapons
-* [DONE] Bug fix: race images of DnD5e
 
 
 
 ## Technical
-* [DONE] use compose navigation
-* [DONE] update dependencies
-* [DONE] update target version 31 (Android 12)
 
 
 
@@ -40,14 +35,6 @@
 
 
 # Ideas
-* use by instead of = in RaceScreenViewModel, ClassScreenViewModel and EquipmentScreenViewModel
-* CharacterCreator should use domain objects not view models
-* try to narrow argument list of character creator screens
-  * `RaceScreen`
-  * `ClassScreen`
-  * `AbilityScoresScreen`
-  * `EquipmentScreen`
-* Move Next Versions table and ReleasePlan.xls to wiki
 * display image in background of character list (CharacterListActivity)
 * add firebase analytics to character creator screens
 * Bug: DnDv35 starter pack of fighter contains shield as weapon, instead it should be shield as armor
