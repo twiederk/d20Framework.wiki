@@ -5,9 +5,7 @@
 `install 4.6.0`
 
 * start d20cs on device to run SQL Scripts to create database
-
-= Checks
-*  version
+* check version
 
 = Update to new version
 `createBundle 4.7.0`
