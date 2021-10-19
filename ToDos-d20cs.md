@@ -13,10 +13,6 @@
 
 
 # ToDos
-* d20framework
-  * DoD
-  * Release
-* use latest stable version of d20framework
 * DoD
 * Release
 
