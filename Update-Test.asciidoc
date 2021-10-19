@@ -1,12 +1,3 @@
-= _//Backup database_
-
-* _//Open Backup & Restore_
-* _//Select Dungeons & Dragons v.3.5_
-* _//Select Pathfinder_
-* _//Click Backup to File_
-* _//Send exported back files via email_
-* _//Store them in `E:\projects\DnDFramework\Technik\db\backup\N7_database`_
-
 = Uninstall app
 `uninstall`
 
@@ -15,25 +6,15 @@
 
 = Start d20cs on device to run SQL Scripts to create database
 
-= _//DB restore from last version_
-
-* _//Copy backups of last version from `E:\projects\DnDFramework\Technik\db\backup\Abschlusstest` to Download directory on device_
-* _//Start d20cs_
-* _//Open Backup & Restore_
-* _//Click on db files to import_
-
 = Checks
 *  version
-* _//database_
 
 = Update to new version
 `createBundle 4.7.0`
 
 `install 4.7.0`
 
-
 = Test
-
 * start new version
 * check release notes
 * check logcat
@@ -41,11 +22,3 @@
 * switch game system
 * check new features
 
-= _//Backup database_
-* _//Open Backup & Restore_
-* _//Select Dungeons & Dragons v.3.5_
-* _//Select Pathfinder_
-* _//Click Backup to File_
-* _//Send exported back files via email_
-* _//Copy to character_db to Copy `E:\projects\DnDFramework\Technik\db\backup\Abschlusstest\character_db__<major>_<minor>_<patch>`_
-* _//Copy to pathfinder_db to Copy `E:\projects\DnDFramework\Technik\db\backup\Abschlusstest\pathfinder_db__<major>_<minor>_<patch>`_
