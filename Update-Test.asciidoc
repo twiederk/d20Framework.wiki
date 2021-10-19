@@ -3,8 +3,7 @@
 
 = Install last version
 `install 4.6.0`
-
-= Start d20cs on device to run SQL Scripts to create database
+* start d20cs on device to run SQL Scripts to create database
 
 = Checks
 *  version
