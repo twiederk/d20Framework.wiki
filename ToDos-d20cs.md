@@ -8,7 +8,7 @@
 
 
 # ToDos
-* DoD
+* send Know-How links to OnlineKnowHowList project
 * Release
 
 
@@ -27,20 +27,13 @@
   * `weight `to add a weight Modifier
   * `W`, `WR`, `WC` to surround the current composable with a Box, Row, or Column container
 * Kotlin Talks
-  * https://www.youtube.com/watch?v=w0kfnydnFWI
-  * https://www.youtube.com/watch?v=tYcqn48SMT8
-  * https://www.youtube.com/watch?v=SIr7mcnVy98
+  * [KotlinConf 2019: Coroutines! Gotta catch 'em all! by Florina Muntenescu & Manuel Vivo](https://www.youtube.com/watch?v=w0kfnydnFWI)
+  * [KotlinConf 2019: Asynchronous Data Streams with Kotlin Flow by Roman Elizarov](https://www.youtube.com/watch?v=tYcqn48SMT8)
   * https://www.youtube.com/watch?v=-lVVfxsRjcY
 
 
 
 # Ideas
-* display image in background of character list (CharacterListActivity)
-* add firebase analytics to character creator screens
-* Bug: DnDv35 starter pack of fighter contains shield as weapon, instead it should be shield as armor
-* make GitHub repo CharacterSheetAndroidClient public
-  * move wiki content from d20Framework repo to repo
-
 |Feature        | DnD5e | Creator | Sheet |Size |
 |---------------|-------|---------|-------|-----|
 | class images  | -     | *       | -     | S   |
