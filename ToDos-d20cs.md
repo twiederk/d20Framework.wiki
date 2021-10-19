@@ -9,7 +9,8 @@
 
 # ToDos
 * send Know-How links to OnlineKnowHowList project
-* Release
+* update versions (history.html)
+* upload and CHECK homepage!!!
 
 
 
