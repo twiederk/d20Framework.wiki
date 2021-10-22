@@ -16,7 +16,7 @@
 
 
 # Ideas
-
+* update koinVersion = '3.1.3'
 
 
 # Next releases
