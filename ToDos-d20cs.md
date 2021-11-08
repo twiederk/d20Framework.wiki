@@ -1,13 +1,21 @@
 # Requirements
 ## Business
+* 
+* make GitHub repo CharacterSheetAndroidClient public
+  * move wiki content from d20Framework repo to d20cs repo
+
 
 
 
 ## Technical
 * update dependencies
   * update koinVersion = '3.1.3'
+* remove one deprecation warning per release
 * extend CharacterCreateActivity from ComposeActivity
 * rename CharacterCreateActivity to CharacterCreatorActivity
+* use `by` instead of `=` in `RaceScreenViewModel`, `ClassScreenViewModel `and `EquipmentScreenViewModel`
+* CharacterCreator should use domain objects not view models
+* move createCharacter from AbstractCharacterCreatorComposeFragment to CharacterCreatorViewModel: (activity) -> Unit
 
 
 # ToDos
