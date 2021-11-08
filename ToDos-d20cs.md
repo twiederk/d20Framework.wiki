@@ -4,7 +4,10 @@
 
 
 ## Technical
-
+* update dependencies
+  * update koinVersion = '3.1.3'
+* extend CharacterCreateActivity from ComposeActivity
+* rename CharacterCreateActivity to CharacterCreatorActivity
 
 
 # ToDos
@@ -19,7 +22,5 @@
 
 
 # Ideas
-* update koinVersion = '3.1.3'
-* extend CharacterCreateActivity from ComposeActivity
-* rename CharacterCreateActivity to CharacterCreatorActivity
+
 
