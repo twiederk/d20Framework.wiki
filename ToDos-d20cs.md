@@ -19,6 +19,9 @@
 
 
 # ToDos
+* DoR
+* update dependencies
+* choose deprecation warning to fix
 
 
 
