@@ -1,5 +1,3 @@
-# Definition of Done
-
 * checked code with IntelliJ code inspection (scope: noXmlAndnoSql)
 * all code committed to VCS
 * all tests green
