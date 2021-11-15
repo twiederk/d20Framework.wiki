@@ -1,7 +1,7 @@
 * checked code with IntelliJ code inspection (scope: noXmlAndnoSql)
 * all code committed to VCS
 * all tests green
-* number of tests: 572 passed, 7 skipped / total: 579
+* number of tests: 573 passed, 7 skipped / total: 580
 * check test coverage
   * Class: 78% | Method: 75% | Line: 68% | Branch: 52%
 * squashed to one commit
