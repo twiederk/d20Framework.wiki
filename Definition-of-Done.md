@@ -3,7 +3,7 @@
 * all tests green
 * number of tests: 599 passed, 7 skipped / total: 606
 * check test coverage
-  * Class: 78% | Method: 75% | Line: 68% | Branch: 52%
+  * Class: 78% | Method: 75% | Line: 68% | Branch: 53%
 * squashed to one commit
 * merged into master branch
   * deleted feature branch
