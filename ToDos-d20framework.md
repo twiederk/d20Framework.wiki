@@ -19,6 +19,7 @@
 
 
 # ToDos
+* What about concentration and ritual?
 * tables to fill
   * spell
   * spelllist
