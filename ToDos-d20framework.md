@@ -19,7 +19,8 @@
 
 
 # ToDos
-
+* add one spell (Acid Splash), add it to the Wizard class and check it with a unit test in d20framework
+  ** make it visible in the d20cs app.
 * tables to fill
   * spell
     * column name convert ' to '' (see Melf's Acid Arrow)
@@ -28,7 +29,6 @@
     * column components convert from string (V, S, M) to number
     * What about concentration and ritual?
     * What about empty columns: effect, saving_throw, spellresistance, focus?
-
   * spelllist
   * spelllist_spell
   * known_spells_table
