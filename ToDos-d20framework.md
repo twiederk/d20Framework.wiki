@@ -19,9 +19,16 @@
 
 
 # ToDos
-* What about concentration and ritual?
+
 * tables to fill
   * spell
+    * column name convert ' to '' (see Melf's Acid Arrow)
+    * column school convert first letter to uppercase
+    * column to fill manually: components, range, duration, description, matcomponent
+    * column components convert from string (V, S, M) to number
+    * What about concentration and ritual?
+    * What about empty columns: effect, saving_throw, spellresistance, focus?
+
   * spelllist
   * spelllist_spell
   * known_spells_table
