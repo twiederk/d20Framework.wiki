@@ -20,13 +20,13 @@
 
 # ToDos
 * tables to fill
-  * known_spells_table
-  * known_spells_level
   * spell
-  * spells_per_day_table
-  * spells_per_day_level
   * spelllist
   * spelllist_spell
+  * known_spells_table
+  * known_spells_level
+  * spells_per_day_table
+  * spells_per_day_level
   * ability
     * update column classname with SpelllistAbility
   * ability_property
