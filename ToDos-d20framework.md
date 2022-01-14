@@ -20,7 +20,7 @@
 
 # ToDos
 * add one spell (Acid Splash), add it to the Wizard class and check it with a unit test in d20framework
-  ** make it visible in the d20cs app.
+  * make it visible in the d20cs app.
 * tables to fill
   * spell
     * column name convert ' to '' (see Melf's Acid Arrow)
