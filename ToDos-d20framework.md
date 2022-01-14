@@ -26,6 +26,7 @@
     * column name convert ' to '' (see Melf's Acid Arrow)
     * column school convert first letter to uppercase
     * column casting_time convert to CastingTime enum
+    * column range convert to Range enum
     * column to fill manually: components, range, duration, description, matcomponent
     * column components convert from string (V, S, M) to number
     * What about concentration and ritual?
