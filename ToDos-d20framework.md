@@ -46,7 +46,9 @@
     * attribute_bonus_spell_slots
     * school_id
 
-
+* SQL scripts
+  * copy dnd5e_phb_spell.sql to d20cs app
+  * create update script for DnD5e with content of dnd5e_phb_spell.sql in d20cs app
 
 
 # Know-How
