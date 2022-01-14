@@ -19,8 +19,11 @@
 
 
 # ToDos
-* add one spell (Acid Splash), add it to the Wizard class and check it with a unit test in d20framework
-  * make it visible in the d20cs app.
+* convert spells of Belvador to DnD5e game system and check it with unit tests
+  * Known-Spells => List of prepared spells
+    * Spells to prepare = caster level + attribute modifier
+  * available spell slots depend on spell table of class
+  * spell selection of splell slot contain all spells up to the level of the spell slot
 * tables to fill
   * spell
     * column name convert ' to '' (see Melf's Acid Arrow)
