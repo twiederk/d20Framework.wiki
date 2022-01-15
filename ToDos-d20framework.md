@@ -26,12 +26,15 @@
   * spell selection of splell slot contain all spells up to the level of the spell slot
 * tables to fill
   * spell
-    * column name convert ' to '' (see Melf's Acid Arrow)
-    * column school convert first letter to uppercase
-    * column casting_time convert to CastingTime enum
-    * column range convert to Range enum
     * column to fill manually: components, range, duration, description, matcomponent
+    * column range convert to Range enum
     * column components convert from string (V, S, M) to number
+      * spell.isVerbal = isSet(components, 0)
+      * spell.isSomatic = isSet(components, 1)
+      * spell.isMaterial = isSet(components, 2)
+      * spell.isFocus = isSet(components, 3)
+      * spell.isDivineFocus = isSet(components, 4)
+      * spell.isXpCost = isSet(components, 5)
     * What about concentration and ritual?
     * What about empty columns: effect, saving_throw, spellresistance, focus?
   * spelllist
