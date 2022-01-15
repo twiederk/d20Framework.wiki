@@ -19,14 +19,14 @@
 
 
 # ToDos
-* convert spells of Belvador to DnD5e game system and check it with unit tests
-  * Known-Spells => List of prepared spells
-    * Spells to prepare = caster level + attribute modifier
-  * available spell slots depend on spell table of class
-  * spell selection of splell slot contain all spells up to the level of the spell slot
 * tables to fill
   * spell
     * column to fill manually: components, range, duration, description, matcomponent
+      * SpellExtractor
+        * read spell names from file
+        * extract components, range, duration, description, matcomponent from html
+        * store extracted data
+        * fill table with extracted data
     * column range convert to Range enum
     * column components convert from string (V, S, M) to number
       * spell.isVerbal = isSet(components, 0)
@@ -53,6 +53,12 @@
     * spells_per_day_table_id
     * attribute_bonus_spell_slots
     * school_id
+
+* convert spells of Belvador to DnD5e game system and check it with unit tests
+  * Known-Spells => List of prepared spells
+    * Spells to prepare = caster level + attribute modifier
+  * available spell slots depend on spell table of class
+  * spell selection of spell slot contain all spells up to the level of the spell slot
 
 * SQL scripts
   * copy dnd5e_phb_spell.sql to d20cs app
