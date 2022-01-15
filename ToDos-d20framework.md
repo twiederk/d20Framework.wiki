@@ -23,7 +23,6 @@
   * spell
     * column to fill manually: components, range, duration, description, matcomponent
       * SpellExtractor
-        * read spell names from file
         * extract components, range, duration, description, matcomponent from html
         * store extracted data
         * fill table with extracted data
