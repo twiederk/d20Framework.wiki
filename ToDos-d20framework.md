@@ -24,6 +24,7 @@
     * column to fill manually: components, range, duration, description, matcomponent
       * SpellExtractor
         * improve quality of parsed spells
+        * extract material component from components
         * fill table with extracted data
     * column range convert to Range enum
     * column components convert from string (V, S, M) to number
