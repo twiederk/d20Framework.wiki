@@ -23,9 +23,7 @@
   * spell
     * column to fill manually: components, range, duration, description, matcomponent
       * SpellExtractor
-        * test why Enlarge/Reduce and Melf's Acid Arrow are not parsed properly
-        * extract components, range, duration, description, matcomponent from html
-        * store extracted data
+        * improve quality of parsed spells
         * fill table with extracted data
     * column range convert to Range enum
     * column components convert from string (V, S, M) to number
