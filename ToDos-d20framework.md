@@ -24,6 +24,7 @@
     * column to fill manually: components, range, duration, description, matcomponent
       * SpellExtractor
         * improve quality of parsed spells
+          * fix description of spell Scrying
         * extract material component from components
         * remove links in description
         * fill table with extracted data
