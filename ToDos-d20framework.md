@@ -23,9 +23,6 @@
   * spell
     * column to fill manually: components, range, duration, description, matcomponent
       * SpellExtractor
-        * display number of loaded spell names
-        * display number of parsed spells
-        * display number of errors of each property of spell
         * improve quality of parsed spells
         * extract material component from components
         * fill table with extracted data
