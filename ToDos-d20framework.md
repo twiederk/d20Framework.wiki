@@ -25,6 +25,7 @@
       * SpellExtractor
         * improve quality of parsed spells
         * extract material component from components
+        * remove links in description
         * fill table with extracted data
     * column range convert to Range enum
     * column components convert from string (V, S, M) to number
