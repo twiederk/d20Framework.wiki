@@ -26,6 +26,8 @@
         * improve quality of parsed spells
           * fix description of spell Scrying
         * move code of main to SpellExtractor.extractAndSaveSpells
+        * add to git (*.html)
+        * separate class for cleaning text (.replace statements)
         * extract material component from components
         * remove links in description
         * fill table with extracted data
