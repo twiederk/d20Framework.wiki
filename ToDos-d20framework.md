@@ -23,22 +23,9 @@
   * spell
     * column to fill manually: components, range, duration, description, matcomponent
       * SpellExtractor
-        * improve quality of parsed spells
-          * fix description of spell Scrying
-        * move code of main to SpellExtractor.extractAndSaveSpells
-        * add to git (*.html)
-        * separate class for cleaning text (.replace statements)
-        * extract material component from components
         * remove links in description
         * fill table with extracted data
     * column range convert to Range enum
-    * column components convert from string (V, S, M) to number
-      * spell.isVerbal = isSet(components, 0)
-      * spell.isSomatic = isSet(components, 1)
-      * spell.isMaterial = isSet(components, 2)
-      * spell.isFocus = isSet(components, 3)
-      * spell.isDivineFocus = isSet(components, 4)
-      * spell.isXpCost = isSet(components, 5)
     * What about concentration and ritual?
     * What about empty columns: effect, saving_throw, spellresistance, focus?
   * spelllist
