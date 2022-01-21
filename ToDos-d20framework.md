@@ -21,12 +21,12 @@
 # ToDos
 * tables to fill
   * spell
-    * column to fill manually: components, range, duration, description, matcomponent
-      * SpellExtractor
-        * fill table with extracted data
     * column range convert to Range enum
     * What about concentration and ritual?
     * What about empty columns: effect, saving_throw, spellresistance, focus?
+    * column to fill manually: components, range, duration, description, matcomponent
+      * SpellExtractor
+        * fill table with extracted data
   * spelllist
   * spelllist_spell
   * known_spells_table
