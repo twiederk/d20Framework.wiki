@@ -24,6 +24,7 @@
     * column to fill manually: components, range, duration, description, matcomponent
       * SpellExtractor
         * remove links in description
+        * remove unsupported HTML tags
         * fill table with extracted data
     * column range convert to Range enum
     * What about concentration and ritual?
