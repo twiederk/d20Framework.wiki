@@ -20,11 +20,6 @@
 
 # ToDos
 * tables to fill
-  * spell
-    * column to fill manually: components, range, duration, description, matcomponent
-    * fill table with extracted data
-    * add dnd5e_phb_spells.sql to DnD5eUniverse
-      * test number of spells: 361
   * spelllist
   * spelllist_spell
   * known_spells_table
