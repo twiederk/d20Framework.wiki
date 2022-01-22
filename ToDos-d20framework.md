@@ -20,6 +20,7 @@
 
 # ToDos
 * tables to fill
+  * remove 4x </div> from spell.decription
   * spelllist_spell
     * add bard spells
     * add cleric spells
@@ -53,6 +54,7 @@
   * copy dnd5e_phb_spell.sql to d20cs app
   * create update script for DnD5e with content of dnd5e_phb_spell.sql in d20cs app
 
+* check display of spells containing tables in description
 
 # Know-How
 
