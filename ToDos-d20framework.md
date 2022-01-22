@@ -21,7 +21,6 @@
 # ToDos
 * tables to fill
   * spell
-    * column range convert to Range enum
     * column to fill manually: components, range, duration, description, matcomponent
     * fill table with extracted data
     * add dnd5e_phb_spells.sql to DnD5eUniverse
