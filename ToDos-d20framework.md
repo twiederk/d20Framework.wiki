@@ -20,7 +20,6 @@
 
 # ToDos
 * tables to fill
-  * spelllist
   * spelllist_spell
   * known_spells_table
   * known_spells_level
