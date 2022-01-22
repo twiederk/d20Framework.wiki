@@ -21,6 +21,13 @@
 # ToDos
 * tables to fill
   * spelllist_spell
+    * add bard spells
+    * add cleric spells
+    * add druid spells
+    * add paladin spells
+    * add ranger spells
+    * add sorcerer spells
+    * add wizard spells
   * known_spells_table
   * known_spells_level
   * spells_per_day_table
