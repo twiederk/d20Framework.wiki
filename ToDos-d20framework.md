@@ -19,19 +19,7 @@
 
 
 # ToDos
-* check why spells of bards spell list are missing
-  * are they missing also in other spell lists?
-  * how many are missing?
 * tables to fill
-  * spelllist_spell
-    * [DONE] add bard spells
-    * [DONE] add cleric spells
-    * [DONE] add druid spells
-    * [DONE] add paladin spells
-    * [DONE] add ranger spells
-    * add sorcerer spells
-    * [DONE] add warlock spells
-    * add wizard spells
   * known_spells_table
   * known_spells_level
   * spells_per_day_table
