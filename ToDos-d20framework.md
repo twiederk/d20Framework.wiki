@@ -26,10 +26,11 @@
   * spelllist_spell
     * [DONE] add bard spells
     * [DONE] add cleric spells
-    * add druid spells
-    * add paladin spells
-    * add ranger spells
+    * [DONE] add druid spells
+    * [DONE] add paladin spells
+    * [DONE] add ranger spells
     * add sorcerer spells
+    * [DONE] add warlock spells
     * add wizard spells
   * known_spells_table
   * known_spells_level
