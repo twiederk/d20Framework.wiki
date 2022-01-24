@@ -19,11 +19,13 @@
 
 
 # ToDos
+* check why spells of bards spell list are missing
+  * are they missing also in other spell lists?
+  * how many are missing?
 * tables to fill
-  * remove 4x </div> from spell.decription
   * spelllist_spell
-    * add bard spells
-    * add cleric spells
+    * [DONE] add bard spells
+    * [DONE] add cleric spells
     * add druid spells
     * add paladin spells
     * add ranger spells
