@@ -19,6 +19,15 @@
 
 
 # ToDos
+* add tests for known spell tables (DnD5eSpellTest)
+* add tests for spells per day tables (DnD5eSpellTest)
+
+* convert spells of Belvador to DnD5e game system and check it with unit tests
+  * Known-Spells => List of prepared spells
+    * Spells to prepare = caster level + attribute modifier
+  * available spell slots depend on spell table of class
+  * spell selection of spell slot contain all spells up to the level of the spell slot
+
 * tables to fill
   * known_spells_table
   * known_spells_level
@@ -43,12 +52,6 @@
     * attribute_bonus_spell_slots
     * school_id
 
-* convert spells of Belvador to DnD5e game system and check it with unit tests
-  * Known-Spells => List of prepared spells
-    * Spells to prepare = caster level + attribute modifier
-  * available spell slots depend on spell table of class
-  * spell selection of spell slot contain all spells up to the level of the spell slot
-
 * SQL scripts
   * copy dnd5e_phb_spell.sql to d20cs app
   * create update script for DnD5e
@@ -56,7 +59,7 @@
     * update ability table
       * Wizard: id: 260, name: Spellcasting - Wizard => classname: SpelllistAbility
 
-
+* How to handle cantrips? They can be cast unlimited times
 * check display of spells containing tables in description
 
 # Know-How
