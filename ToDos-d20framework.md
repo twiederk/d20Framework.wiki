@@ -26,6 +26,14 @@
   * spells_per_day_level
   * ability
     * update column classname with SpelllistAbility
+    * bard
+    * cleric
+    * druid
+    * ranger
+    * paladin
+    * sorcerer
+    * warlock
+    * wizard
   * ability_property
     * spell_attribute_id
     * casting_type_id
@@ -52,3 +60,4 @@
 
 
 # Ideas
+- DnD5e: support sub classes which have spell abilities
