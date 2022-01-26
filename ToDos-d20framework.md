@@ -20,9 +20,18 @@
 
 # ToDos
 * convert spells of Belvador to DnD5e game system and check it with unit tests
-  * Known-Spells => List of prepared spells
-    * Spells to prepare = caster level + attribute modifier
-  * available spell slots depend on spell table of class
+  * Wizard level: 5
+  * Intelligence: 18 (+4)
+  * Proficiency Bonus: +3
+  * spells in spell book: 23 (learned through adventuring)
+  * number of prepared spells from spell book: 9 (list of prepared spells)
+    * Intelligence modifier + your wizard level (minimum of one spell)
+    * spells up to level 3 (see spells per day table)
+  * Known cantrips: 4 
+  * Spell Slots (depend on spells per day table of class)
+    * 1st level: 4
+    * 2nd level: 3
+    * 3rd level: 2
   * spell selection of spell slot contain all spells up to the level of the spell slot
 
 * tables to fill
@@ -65,5 +74,8 @@
 
 # Ideas
 * DnD5e: support sub classes which have spell abilities
+* DnD5e: support spell book containing all spells known by the spell caster
+* DnD5e: support list of prepared spells. This contains only spells allowed to prepare out of the spell book
 * Add all magical items which are available for import to game systems
+
 
