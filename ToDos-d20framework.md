@@ -19,9 +19,6 @@
 
 
 # ToDos
-* add tests for known spell tables (DnD5eSpellTest)
-* add tests for spells per day tables (DnD5eSpellTest)
-
 * convert spells of Belvador to DnD5e game system and check it with unit tests
   * Known-Spells => List of prepared spells
     * Spells to prepare = caster level + attribute modifier
