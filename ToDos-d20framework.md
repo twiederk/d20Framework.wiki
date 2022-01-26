@@ -67,4 +67,6 @@
 
 
 # Ideas
-- DnD5e: support sub classes which have spell abilities
+* DnD5e: support sub classes which have spell abilities
+* Add all magical items which are available for import to game systems
+
