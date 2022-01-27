@@ -36,7 +36,7 @@
   * write tests for
     * [DONE] RuleService.getMaxSpellLevel
     * [DONE] RuleService.getNumberOfKnownSpells
-    * RuleService.calculateSpellSlots
+    * [IN PROGRESS] RuleService.calculateSpellSlots
     * RuleService.getSpellcasterLevel
     * RuleService.getSpellSaveDifficultyClass
     * RuleService.getSpellSelection
