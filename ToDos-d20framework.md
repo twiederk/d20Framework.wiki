@@ -59,7 +59,7 @@
     * paladin
     * sorcerer
     * warlock
-    * wizard
+    * [DONE] wizard
   * ability_property
     * spell_attribute_id
     * casting_type_id
