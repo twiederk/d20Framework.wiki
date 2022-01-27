@@ -34,9 +34,9 @@
     * 3rd level: 2
   * spell selection of spell slot contain all spells up to the level of the spell slot
   * write tests for
+    * [DONE] RuleService.getMaxSpellLevel
+    * [DONE] RuleService.getNumberOfKnownSpells
     * RuleService.calculateSpellSlots
-    * RuleService.getMaxSpellLevel
-    * RuleService.getNumberOfKnownSpells
     * RuleService.getSpellcasterLevel
     * RuleService.getSpellSaveDifficultyClass
     * RuleService.getSpellSelection
