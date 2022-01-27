@@ -37,6 +37,8 @@
     * [DONE] RuleService.getMaxSpellLevel
     * [DONE] RuleService.getNumberOfKnownSpells
     * [IN PROGRESS] RuleService.calculateSpellSlots
+      * implement test for each class Cleric, Druid, Paladin and Wizard
+        * add character for Cleric, Druid and Paladin
     * RuleService.getSpellcasterLevel
     * RuleService.getSpellSaveDifficultyClass
     * RuleService.getSpellSelection
