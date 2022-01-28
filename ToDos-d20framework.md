@@ -53,7 +53,7 @@
   * ability
     * update column classname with SpelllistAbility
     * bard
-    * cleric
+    * [DONE] cleric
     * druid
     * ranger
     * paladin
