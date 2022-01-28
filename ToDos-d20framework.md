@@ -74,7 +74,9 @@
   * create update script for DnD5e
     * with content of dnd5e_phb_spell.sql in d20cs app
     * update ability table
+      * Cleric: id: 63, name: Spellcasting - Cleric => classname: SpelllistAbility
       * Wizard: id: 260, name: Spellcasting - Wizard => classname: SpelllistAbility
+    * update ability_property table
 
 * How to handle cantrips? They can be cast unlimited times
 * check display of spells containing tables in description
