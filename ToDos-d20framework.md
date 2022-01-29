@@ -37,7 +37,7 @@
     * [DONE] RuleService.getMaxSpellLevel
     * [DONE] RuleService.getNumberOfKnownSpells
     * [DONE] RuleService.calculateSpellSlots
-    * RuleService.getSpellcasterLevel
+    * [DONE] RuleService.getSpellcasterLevel
     * RuleService.getSpellSaveDifficultyClass
     * RuleService.getSpellSelection
     * RuleService.rest
