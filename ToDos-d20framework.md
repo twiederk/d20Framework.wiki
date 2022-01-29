@@ -36,9 +36,7 @@
   * write tests for
     * [DONE] RuleService.getMaxSpellLevel
     * [DONE] RuleService.getNumberOfKnownSpells
-    * [IN PROGRESS] RuleService.calculateSpellSlots
-      * **add SpellcastingAbility for Durid and Paladin, including ability_property table**
-      * implement test for each class Druid and Paladin
+    * [DONE] RuleService.calculateSpellSlots
     * RuleService.getSpellcasterLevel
     * RuleService.getSpellSaveDifficultyClass
     * RuleService.getSpellSelection
