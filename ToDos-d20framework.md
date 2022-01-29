@@ -75,6 +75,8 @@
     * with content of dnd5e_phb_spell.sql in d20cs app
     * update ability table
       * Cleric: id: 63, name: Spellcasting - Cleric => classname: SpelllistAbility
+      * Druid: id: 77, name: Spellcasting - Druid => classname: SpelllistAbility
+      * Paladin: id: 141, name: Spellcasting - Paladin => classname: SpelllistAbility
       * Wizard: id: 260, name: Spellcasting - Wizard => classname: SpelllistAbility
     * update ability_property table
 
