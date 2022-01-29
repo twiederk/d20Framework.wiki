@@ -33,39 +33,15 @@
     * 2nd level: 3
     * 3rd level: 2
   * spell selection of spell slot contain all spells up to the level of the spell slot
-  * write tests for
-    * [DONE] RuleService.getMaxSpellLevel
-    * [DONE] RuleService.getNumberOfKnownSpells
-    * [DONE] RuleService.calculateSpellSlots
-    * [DONE] RuleService.getSpellcasterLevel
-    * [DONE] RuleService.getSpellSaveDifficultyClass
-    * RuleService.getSpellSelection
-    * RuleService.rest
 
-
-* tables to fill
-  * known_spells_table
-  * known_spells_level
-  * spells_per_day_table
-  * spells_per_day_level
-  * ability
-    * update column classname with SpelllistAbility
-    * bard
-    * [DONE] cleric
-    * druid
-    * ranger
-    * paladin
-    * sorcerer
-    * warlock
-    * [DONE] wizard
-  * ability_property
-    * spell_attribute_id
-    * casting_type_id
-    * spell_source_id
-    * spells_known_table_id
-    * spells_per_day_table_id
-    * attribute_bonus_spell_slots
-    * school_id
+* write tests for
+  * [DONE] RuleService.getMaxSpellLevel
+  * [DONE] RuleService.getNumberOfKnownSpells
+  * [DONE] RuleService.calculateSpellSlots
+  * [DONE] RuleService.getSpellcasterLevel
+  * [DONE] RuleService.getSpellSaveDifficultyClass
+  * **RuleService.getSpellSelection**
+  * RuleService.rest
 
 * SQL scripts
   * copy dnd5e_phb_spell.sql to d20cs app
