@@ -41,6 +41,9 @@
   * [DONE] RuleService.getSpellcasterLevel
   * [DONE] RuleService.getSpellSaveDifficultyClass
   * **RuleService.getSpellSelection**
+    * add test for multi-class character
+    * add tests for add level
+    * add tests for remove level
   * RuleService.rest
 
 * SQL scripts
