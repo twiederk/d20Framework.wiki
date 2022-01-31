@@ -65,6 +65,8 @@
 * DnD5e: support sub classes which have spell abilities
 * DnD5e: support spell book containing all spells known by the spell caster
 * DnD5e: support list of prepared spells. This contains only spells allowed to prepare out of the spell book
+* DnD5e: fill spell slots of Kyra, Miraculix and Pala (charakter_known_spell, charakter_spell_slot, charakter_spell_slot_ability)
 * Add all magical items which are available for import to game systems
+
 
 
