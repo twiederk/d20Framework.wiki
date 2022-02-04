@@ -19,6 +19,7 @@
 
 
 # ToDos
+* fix Proficiency calculation
 * write tests for
   * [DONE] RuleService.getMaxSpellLevel
   * [DONE] RuleService.getNumberOfKnownSpells
