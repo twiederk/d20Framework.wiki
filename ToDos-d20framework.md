@@ -26,8 +26,7 @@
   * [DONE] RuleService.getSpellcasterLevel
   * [DONE] RuleService.getSpellSaveDifficultyClass
   * [DONE] RuleService.getSpellSelection
-  * RuleService.rest
-    * Cleric, Druid, Paladin
+  * [DONE] RuleService.rest
 * SQL scripts
   * copy dnd5e_phb_spell.sql to d20cs app
   * create update script for DnD5e
