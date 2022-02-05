@@ -19,7 +19,9 @@
 
 
 # ToDos
-* fix Proficiency calculation
+* add tests for toc spell slots
+* add ranger spells
+* add sorcerer spells
 * write tests for
   * [DONE] RuleService.getMaxSpellLevel
   * [DONE] RuleService.getNumberOfKnownSpells
