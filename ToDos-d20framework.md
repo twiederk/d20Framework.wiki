@@ -5,7 +5,7 @@
   * [DONE] add cleric spells
   * [DONE] add druid spells
   * [DONE] add paladin spells
-  * add ranger spells
+  * [DONE] add ranger spells
   * add sorcerer spells
   * add warlock spells
   * [DONE] add wizard spells
@@ -19,16 +19,8 @@
 
 
 # ToDos
-* add ranger spells
 * add sorcerer spells
-* write tests for
-  * [DONE] RuleService.getMaxSpellLevel
-  * [DONE] RuleService.getNumberOfKnownSpells
-  * [DONE] RuleService.calculateSpellSlots
-  * [DONE] RuleService.getSpellcasterLevel
-  * [DONE] RuleService.getSpellSaveDifficultyClass
-  * [DONE] RuleService.getSpellSelection
-  * [DONE] RuleService.rest
+
 * SQL scripts
   * copy dnd5e_phb_spell.sql to d20cs app
   * create update script for DnD5e
