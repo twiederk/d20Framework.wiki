@@ -1,7 +1,7 @@
 # Requirements
 ## Business
 * add spells to DnD5e 
-  * add bard spells
+  * [DONE] add bard spells
   * [DONE] add cleric spells
   * [DONE] add druid spells
   * [DONE] add paladin spells
