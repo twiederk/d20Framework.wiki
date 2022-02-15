@@ -31,6 +31,7 @@
       * Druid: id: 77, name: Spellcasting - Druid => classname: SpelllistAbility
       * Paladin: id: 141, name: Spellcasting - Paladin => classname: SpelllistAbility
       * Ranger: id: 157, name: Spellcasting - Ranger => classname: SpelllistAbility
+      * Sorcerer: id: 195, name: Spellcasting - Sorcerer => classname: SpelllistAbility
       * Wizard: id: 260, name: Spellcasting - Wizard => classname: SpelllistAbility
     * update ability_property table
 * check display of spells containing tables in description
