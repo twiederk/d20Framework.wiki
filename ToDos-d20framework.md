@@ -19,8 +19,8 @@
 
 
 # ToDos
-* check Warlock spell casting
-
+* add Warlock spells
+  * fix Warlock test
 * SQL scripts
   * copy dnd5e_phb_spell.sql to d20cs app
   * create update script for DnD5e
