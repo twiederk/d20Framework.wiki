@@ -19,6 +19,7 @@
 
 
 # ToDos
+* check for video about Warlock
 * add Warlock spells
   * fix Warlock test
 * SQL scripts
