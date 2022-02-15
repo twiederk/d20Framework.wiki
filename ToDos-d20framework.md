@@ -6,7 +6,7 @@
   * [DONE] add druid spells
   * [DONE] add paladin spells
   * [DONE] add ranger spells
-  * add sorcerer spells
+  * [DONE] add sorcerer spells
   * add warlock spells
   * [DONE] add wizard spells
   * [DONE] update of rules in SpellService and RuleService
@@ -19,7 +19,7 @@
 
 
 # ToDos
-* add sorcerer spells
+* check Warlock spell casting
 
 * SQL scripts
   * copy dnd5e_phb_spell.sql to d20cs app
