@@ -7,7 +7,7 @@
   * [DONE] add paladin spells
   * [DONE] add ranger spells
   * [DONE] add sorcerer spells
-  * add warlock spells
+  * [DONE] add warlock spells
   * [DONE] add wizard spells
   * [DONE] update of rules in SpellService and RuleService
 
@@ -19,9 +19,6 @@
 
 
 # ToDos
-* check for video about Warlock
-* add Warlock spells
-  * fix Warlock test
 * SQL scripts
   * copy dnd5e_phb_spell.sql to d20cs app
   * create update script for DnD5e
@@ -36,7 +33,6 @@
       * Warlock: id: 215, name: Pact Magic => classname: SpelllistAbility
       * Wizard: id: 260, name: Spellcasting - Wizard => classname: SpelllistAbility
     * update ability_property table
-* check display of spells containing tables in description
 
 # Know-How
 
