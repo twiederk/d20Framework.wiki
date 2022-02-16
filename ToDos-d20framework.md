@@ -19,19 +19,10 @@
 
 
 # ToDos
-* SQL scripts
-  * create update script for DnD5e
-    * with content of dnd5e_phb_spell.sql in d20cs app
-    * update ability table
-      * Bard: id: 48, name: Spellcasting - Bard => classname: SpelllistAbility
-      * Cleric: id: 63, name: Spellcasting - Cleric => classname: SpelllistAbility
-      * Druid: id: 77, name: Spellcasting - Druid => classname: SpelllistAbility
-      * Paladin: id: 141, name: Spellcasting - Paladin => classname: SpelllistAbility
-      * Ranger: id: 157, name: Spellcasting - Ranger => classname: SpelllistAbility
-      * Sorcerer: id: 195, name: Spellcasting - Sorcerer => classname: SpelllistAbility
-      * Warlock: id: 215, name: Pact Magic => classname: SpelllistAbility
-      * Wizard: id: 260, name: Spellcasting - Wizard => classname: SpelllistAbility
-    * update ability_property table
+* DoD
+* Release
+
+
 
 # Know-How
 
