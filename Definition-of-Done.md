@@ -1,9 +1,9 @@
 * checked code with IntelliJ code inspection (scope: noXmlAndnoSql)
 * all code committed to VCS
 * all tests green
-* number of tests: 599 passed, 7 skipped / total: 606
+* number of tests: 683 passed, 7 skipped / total: 690
 * check test coverage
-  * Class: 78% | Method: 75% | Line: 68% | Branch: 54%
+  * Class: 78% | Method: 75% | Line: 68% | Branch: 57%
 * squashed to one commit
 * merged into master branch
   * deleted feature branch
