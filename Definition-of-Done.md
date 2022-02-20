@@ -1,4 +1,5 @@
-* checked code with IntelliJ code inspection (scope: noXmlAndnoSql)
+* inspect code (scope: noXmlAndnoSql)
+* number of @SuppressWarnings: 6
 * all code committed to VCS
 * all tests green
 * number of tests: 683 passed, 7 skipped / total: 690
