@@ -1,6 +1,5 @@
 # Requirements
 ## Business
-* add spells to DnD5e 
 
 
 
@@ -9,8 +8,6 @@
 
 
 # ToDos
-* DoD
-* Release
 
 
 
@@ -19,7 +16,3 @@
 
 
 # Ideas
-
-
-
-
