@@ -12,7 +12,7 @@
 * pushed to GitHub
 * maven install
 * turned requirements into features of [version](https://github.com/twiederk/CharacterSheetAndroidClient/wiki/Versions)
-* moved ideas to backlog (C:\Daten\projects\DnDFramework\Projektmanagement\d20Framework_Backlog.docx)
+* moved ideas to [backlog](https://github.com/twiederk/CharacterSheetAndroidClient/wiki/Backlog)
 * sent Know-How links to OnlineKnowHowList project
 
 
