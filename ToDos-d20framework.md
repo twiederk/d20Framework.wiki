@@ -22,9 +22,11 @@
     * rank
     * misc_modifier
     * favorite
-* skills have no Rank, they have proficiency instead
-* skills (ordered by attribute)
-* 
+* add tests to DnD5eUniverse
+* create DnD5eSkillTest
+* implement business logic for skills
+  * skills have no Rank, they have proficiency instead
+  * skills (ordered by attribute)
 
 
 
