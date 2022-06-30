@@ -9,7 +9,7 @@
 
 
 # ToDos
-* DoR
+* update dependencies
 * store skills in existing tables
   * skill
     * id| name | attribute_id | untained | description
