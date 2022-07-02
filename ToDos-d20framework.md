@@ -10,8 +10,6 @@
 
 # ToDos
 * store skills in existing tables
-  * skill
-    * id| name | attribute_id | untained | description
   * class_skill
     * Why is this table empty for DnDv35?
     * class_id, skill_id
@@ -26,6 +24,8 @@
 * implement business logic for skills
   * skills have no Rank, they have proficiency instead
   * skills (ordered by attribute)
+* copy dnd5e_phb_data.sql to app project
+* create and copy update script for app project
 
 
 
