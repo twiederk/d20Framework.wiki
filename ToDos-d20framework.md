@@ -4,12 +4,11 @@
 
 
 ## Technical
-* update dependencies
+* [DONE} update dependencies
 
 
 
 # ToDos
-* update dependencies
 * store skills in existing tables
   * skill
     * id| name | attribute_id | untained | description
