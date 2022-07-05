@@ -9,13 +9,6 @@
 
 
 # ToDos
-* store skills in existing tables
-  * charakter_skill
-    * skill_id
-    * character_id
-    * rank
-    * misc_modifier
-    * favorite
 * implement business logic for skills
   * skills have no Rank, they have proficiency instead
     * idea: use rank field as flag for proficiency
