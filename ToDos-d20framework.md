@@ -11,6 +11,7 @@
 # ToDos
 * implement business logic for skills
   * skills have no Rank, they have proficiency instead
+    * idea: use rank field as flag for proficiency
   * skills (ordered by attribute)
 * store skills in existing tables
   * charakter_skill
