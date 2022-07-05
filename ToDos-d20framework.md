@@ -13,6 +13,15 @@
   * skills have no Rank, they have proficiency instead
     * idea: use rank field as flag for proficiency
   * skills (ordered by attribute)
+  * RuleService
+    * getMaxClassSkillRank
+    * getMaxCrossClassSkillRank
+    * getSkillModifier
+    * getSkillPoints
+    * getSpendSkillPoints
+    * isClassSkill
+    * isTrained
+    * rollSkill
 * store skills in existing tables
   * charakter_skill
     * skill_id
