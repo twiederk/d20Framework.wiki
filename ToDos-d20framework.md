@@ -14,11 +14,11 @@
     * idea: use rank field as flag for proficiency
   * skills (ordered by attribute)
   * RuleService
-    * getMaxClassSkillRank
-    * getMaxCrossClassSkillRank
+    * [DONE] getMaxClassSkillRank
+    * [DONE] getMaxCrossClassSkillRank
+    * [DONE] getSkillPoints
+    * [DONE] getSpendSkillPoints
     * getSkillModifier
-    * getSkillPoints
-    * getSpendSkillPoints
     * isClassSkill
     * isTrained
     * rollSkill
@@ -30,6 +30,7 @@
     * misc_modifier
     * favorite
 * copy dnd5e_phb_data.sql to app project
+* copy dnd5e_character.sql to app project
 * create and copy update script for app project
 
 
