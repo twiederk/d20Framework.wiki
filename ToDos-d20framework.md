@@ -1,6 +1,6 @@
 # Requirements
 ## Business
-* add skills to DnD 5e
+* [DONE] add skills to DnD 5e
 
 
 ## Technical
