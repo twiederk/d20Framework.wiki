@@ -9,7 +9,8 @@
 
 
 # ToDos
-* create and copy update script for app project
+* DoD
+* Release
 
 
 
