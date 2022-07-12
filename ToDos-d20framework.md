@@ -19,4 +19,4 @@
 
 
 # Ideas
-* fix IntelliJ code analysis warnings
+
