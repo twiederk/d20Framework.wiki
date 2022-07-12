@@ -2,7 +2,7 @@
 * number of @SuppressWarnings: 6
 * all code committed to VCS
 * all tests green
-* number of tests: 683 passed, 7 skipped / total: 690
+* number of tests: 707 passed, 7 skipped / total: 714
 * check test coverage
   * Class: 78% | Method: 75% | Line: 68% | Branch: 57%
 * squashed to one commit
