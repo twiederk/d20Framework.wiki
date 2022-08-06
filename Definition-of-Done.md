@@ -11,7 +11,6 @@
 * released version from master branch  (remove -SNAPSHOT from version in pom.xml)
 * pushed to GitHub
 * maven install
-* turned requirements into features of [version](https://github.com/twiederk/CharacterSheetAndroidClient/wiki/Versions)
 * moved ideas to [backlog](https://github.com/twiederk/d20Framework/wiki/Backlog)
 * sent Know-How links to OnlineKnowHowList project
 
