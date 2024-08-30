@@ -1,17 +1,20 @@
 # Fuchsspiel
-Entwickler: Torsten
-Tester: Laura, Tobias
-Input: Controller
+* Entwickler: Torsten
+* Tester: Laura, Tobias
+* Input: Controller
+
 
 # Platform Game
-Entwickler: Torsten, Jonas
-Tester: Laura, Tobias
-Input: Controller
+* Entwickler: Torsten, Jonas
+* Tester: Laura, Tobias
+* Input: Controller
+
 
 # Dungeon Crawler
-Entwickler: Torsten
-Tester: Laura
-Input: Tastatur
+* Entwickler: Torsten
+* Tester: Laura
+* Input: Tastatur
+
 
 # Warhammer Armeelisten
 Entwickler: Torsten
@@ -22,6 +25,7 @@ Tester: Markus
      => Login
   3. Web-Client der Armeen im Web/Mobile darstellt
 
+
 # D&D Abenteuer
 Entwickler: Torsten
-Tester: Markus
+Tester: Laura, Tobias, Zoe, Emelie
