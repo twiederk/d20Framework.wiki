@@ -9,7 +9,7 @@
 * Entwickler: Torsten
 * Tester: Laura
 * Input: Tastatur
-* Idee: Stetige Weiterentwicklung. Focus auf Kampf. 
+* Idee: Zauberspruch für Linda, Stetige Weiterentwicklung. Focus auf Kampf. Zauberspruch für Linda.
 
 
 # [Fuchsspiel](https://github.com/twiederk/ActionPRG/wiki/Backlog)
