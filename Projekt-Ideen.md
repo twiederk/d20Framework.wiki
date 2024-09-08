@@ -29,3 +29,8 @@
 * Entwickler: Torsten
 * Tester: Laura, Tobias, Zoe, Emelie
 * Idee: Abenteuer basierend auf einer Sage aus der Gegend
+
+# Finanzen
+* Entwickler: Torsten
+* Tester: Torsten
+* Idee: Adapter für Volksbank programmieren
