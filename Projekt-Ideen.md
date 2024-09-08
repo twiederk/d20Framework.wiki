@@ -28,7 +28,7 @@
 # D&D Abenteuer
 * Entwickler: Torsten
 * Tester: Laura, Tobias, Zoe, Emelie
-* Idee: Abenteuer basierend auf einer Sage aus der Gegend
+* Idee: Abenteuer basierend auf einer Sage aus der Gegend (Sagen und Geschichten vom fränkischen Untermain)
 
 # Finanzen
 * Entwickler: Torsten
